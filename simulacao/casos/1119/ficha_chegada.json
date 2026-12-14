@@ -1,0 +1,14 @@
+{
+  "caso": 1119,
+  "sexo": "masculino",
+  "idade": 73,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+    "PA": "130/90 mmHg",
+    "FC": "96 bpm",
+    "FR": "20 irpm",
+    "temperatura": "36.7 °C",
+    "SpO2": "96%"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "caso": 159,
+  "sexo": "feminino",
+  "idade": 72,
+  "chegada": "a pé",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+    "PA": "161/69 mmHg",
+    "FC": "86 bpm",
+    "FR": "18 irpm",
+    "temperatura": "36.5 °C",
+    "SpO2": "não medida"
+  }
+}

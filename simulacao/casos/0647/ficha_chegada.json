@@ -1,0 +1,14 @@
+{
+  "caso": 647,
+  "sexo": "feminino",
+  "idade": 68,
+  "chegada": "ambulância do serviço de emergência (119)",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+    "PA": "171/72 mmHg",
+    "FC": "74 bpm",
+    "FR": "16 irpm",
+    "temperatura": "37.1 °C",
+    "SpO2": "não medida"
+  }
+}

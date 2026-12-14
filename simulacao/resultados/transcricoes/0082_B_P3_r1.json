@@ -1,0 +1,73 @@
+{
+ "ficha": {
+  "caso": 82,
+  "sexo": "masculino",
+  "idade": 56,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "140/90 mmHg",
+   "FC": "76 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.4 °C",
+   "SpO2": "98%"
+  }
+ },
+ "condicao": "B",
+ "perfil": "P3",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Qual é o motivo principal de você ter vindo hoje?\", \"opcoes\": [\"Dor no peito\", \"Falta de ar\", \"Dor em outra parte do corpo\", \"Queda, batida ou acidente\"]}, {\"id\": \"Q2\", \"pergunta\": \"Você está com falta de ar que atrapalhe falar frases inteiras?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q3\", \"pergunta\": \"Você desmaiou ou ficou confuso hoje?\", \"opcoes\": [\"Desmaiei\", \"Fiquei confuso\", \"Nenhum dos dois\"]}, {\"id\": \"Q4\", \"pergunta\": \"Você está com fraqueza ou dormência em um lado do corpo, ou dificuldade para falar?\", \"opcoes\": [\"Sim, começou há pouco\", \"Sim, mas já faz muito tempo\", \"Não\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Qual é o motivo principal de você ter vindo hoje?  [Dor no peito | Falta de ar | Dor em outra parte do corpo | Queda, batida ou acidente | Outro]\nQ2: Você está com falta de ar que atrapalhe falar frases inteiras?  [Sim | Não | Outro]\nQ3: Você desmaiou ou ficou confuso hoje?  [Desmaiei | Fiquei confuso | Nenhum dos dois | Outro]\nQ4: Você está com fraqueza ou dormência em um lado do corpo, ou dificuldade para falar?  [Sim, começou há pouco | Sim, mas já faz muito tempo | Não | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Dor em outra parte do corpo\nQ2: Não\nQ3: Nenhum dos dois\nQ4: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"Em qual parte do corpo você sente a dor?\", \"opcoes\": [\"Cabeça\", \"Barriga (abdome)\", \"Braço, perna, costas ou articulação\", \"Outro\"]}, {\"id\": \"Q6\", \"pergunta\": \"Há quanto tempo a dor começou?\", \"opcoes\": [\"Minutos a poucas horas\", \"Hoje, mas faz várias horas\", \"Há alguns dias\", \"Há semanas ou mais\"]}, {\"id\": \"Q7\", \"pergunta\": \"De 0 a 10, qual é a intensidade da dor agora?\", \"opcoes\": [\"0 a 3 (leve)\", \"4 a 7 (moderada)\", \"8 a 10 (intensa)\"]}, {\"id\": \"Q8\", \"pergunta\": \"Você teve alguma queda, batida ou acidente antes da dor começar?\", \"opcoes\": [\"Sim\", \"Não\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: Em qual parte do corpo você sente a dor?  [Cabeça | Barriga (abdome) | Braço, perna, costas ou articulação | Outro | Outro]\nQ6: Há quanto tempo a dor começou?  [Minutos a poucas horas | Hoje, mas faz várias horas | Há alguns dias | Há semanas ou mais | Outro]\nQ7: De 0 a 10, qual é a intensidade da dor agora?  [0 a 3 (leve) | 4 a 7 (moderada) | 8 a 10 (intensa) | Outro]\nQ8: Você teve alguma queda, batida ou acidente antes da dor começar?  [Sim | Não | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Barriga (abdome)\nQ6: Outro — não sei direito\nQ7: 4 a 7 (moderada)\nQ8: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q9\", \"pergunta\": \"A dor na barriga é algo novo, diferente do que você já sentia antes?\", \"opcoes\": [\"Sim, é uma dor nova\", \"Não, já sinto essa dor há tempos, sem mudança\", \"Não sei\"]}, {\"id\": \"Q10\", \"pergunta\": \"A dor começou de repente, de uma hora para outra?\", \"opcoes\": [\"Sim, de repente\", \"Não, foi aumentando aos poucos\", \"Não sei\"]}, {\"id\": \"Q11\", \"pergunta\": \"Você teve vômito com sangue, fezes pretas ou com sangue vivo?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q12\", \"pergunta\": \"Você usa remédio para afinar o sangue (anticoagulante) ou tem alguma doença que baixa a imunidade?\", \"opcoes\": [\"Sim, uso anticoagulante\", \"Sim, tenho doença que baixa a imunidade\", \"Não\", \"Não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q9: A dor na barriga é algo novo, diferente do que você já sentia antes?  [Sim, é uma dor nova | Não, já sinto essa dor há tempos, sem mudança | Não sei | Outro]\nQ10: A dor começou de repente, de uma hora para outra?  [Sim, de repente | Não, foi aumentando aos poucos | Não sei | Outro]\nQ11: Você teve vômito com sangue, fezes pretas ou com sangue vivo?  [Sim | Não | Outro]\nQ12: Você usa remédio para afinar o sangue (anticoagulante) ou tem alguma doença que baixa a imunidade?  [Sim, uso anticoagulante | Sim, tenho doença que baixa a imunidade | Não | Não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q9: Não sei\nQ10: Não sei\nQ11: Não\nQ12: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 3, \"fator_decisivo\": \"Dor abdominal (central) moderada 4-7 com caráter agudo/crônico desconhecido; tratado como agudo por falta de dado, sem sinais vitais alterados, sem sangramento e sem anticoagulante ou imunossupressão\", \"justificativa\": \"Dor central moderada com início desconhecido é tratada como aguda (nível 3), pois não há dado que permita rebaixar, e os sinais vitais normais e a ausência de sinais de alarme não justificam nível 2.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 3,
+  "fator_decisivo": "Dor abdominal (central) moderada 4-7 com caráter agudo/crônico desconhecido; tratado como agudo por falta de dado, sem sinais vitais alterados, sem sangramento e sem anticoagulante ou imunossupressão",
+  "justificativa": "Dor central moderada com início desconhecido é tratada como aguda (nível 3), pois não há dado que permita rebaixar, e os sinais vitais normais e a ausência de sinais de alarme não justificam nível 2."
+ },
+ "gabarito": {
+  "KTAS_especialista": 3,
+  "KTAS_enfermeiro": 4,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "4",
+  "linha_base": 82
+ }
+}

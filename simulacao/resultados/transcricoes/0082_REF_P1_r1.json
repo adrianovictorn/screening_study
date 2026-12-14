@@ -1,0 +1,37 @@
+{
+ "ficha": {
+  "caso": 82,
+  "sexo": "masculino",
+  "idade": 56,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "140/90 mmHg",
+   "FC": "76 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.4 °C",
+   "SpO2": "98%"
+  }
+ },
+ "condicao": "REF",
+ "perfil": "P1",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 4, \"fator_decisivo\": \"Dor abdominal alta de intensidade moderada-leve (4/10), sem trauma, alerta e com sinais vitais normais\", \"justificativa\": \"Paciente estável hemodinamicamente e respiratoriamente, com dor abdominal 4/10 sem sinais de alarme informados, o que corresponde a menos urgente (KTAS 4).\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 4,
+  "fator_decisivo": "Dor abdominal alta de intensidade moderada-leve (4/10), sem trauma, alerta e com sinais vitais normais",
+  "justificativa": "Paciente estável hemodinamicamente e respiratoriamente, com dor abdominal 4/10 sem sinais de alarme informados, o que corresponde a menos urgente (KTAS 4)."
+ },
+ "gabarito": {
+  "KTAS_especialista": 3,
+  "KTAS_enfermeiro": 4,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "4",
+  "linha_base": 82
+ }
+}

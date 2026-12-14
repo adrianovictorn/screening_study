@@ -1,0 +1,73 @@
+{
+ "ficha": {
+  "caso": 70,
+  "sexo": "masculino",
+  "idade": 77,
+  "chegada": "carro próprio",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "144/86 mmHg",
+   "FC": "81 bpm",
+   "FR": "16 irpm",
+   "temperatura": "36.8 °C",
+   "SpO2": "não medida"
+  }
+ },
+ "condicao": "B",
+ "perfil": "P2",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"O senhor está com falta de ar?\", \"opcoes\": [\"Não\", \"Sim, mas consigo falar frases inteiras\", \"Sim, só consigo falar palavras ou frases curtas\"]}, {\"id\": \"Q2\", \"pergunta\": \"O senhor está com dor no peito ou sensação de aperto no peito agora?\", \"opcoes\": [\"Não\", \"Sim, dor ou aperto no peito\"]}, {\"id\": \"Q3\", \"pergunta\": \"O senhor desmaiou ou quase desmaiou hoje?\", \"opcoes\": [\"Não\", \"Sim, desmaiei\", \"Quase desmaiei, tive tontura forte\"]}, {\"id\": \"Q4\", \"pergunta\": \"O senhor tem fraqueza, formigamento ou dificuldade para falar, de um lado do corpo ou do rosto?\", \"opcoes\": [\"Não\", \"Sim, fraqueza em um lado do corpo\", \"Sim, rosto torto ou dificuldade para falar\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: O senhor está com falta de ar?  [Não | Sim, mas consigo falar frases inteiras | Sim, só consigo falar palavras ou frases curtas | Outro]\nQ2: O senhor está com dor no peito ou sensação de aperto no peito agora?  [Não | Sim, dor ou aperto no peito | Outro]\nQ3: O senhor desmaiou ou quase desmaiou hoje?  [Não | Sim, desmaiei | Quase desmaiei, tive tontura forte | Outro]\nQ4: O senhor tem fraqueza, formigamento ou dificuldade para falar, de um lado do corpo ou do rosto?  [Não | Sim, fraqueza em um lado do corpo | Sim, rosto torto ou dificuldade para falar | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Não\nQ2: Não\nQ3: Não\nQ4: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"O que trouxe o senhor ao pronto-socorro hoje?\", \"opcoes\": [\"Dor\", \"Febre ou sintomas de infecção\", \"Queda ou pancada (trauma)\", \"Outro\"]}, {\"id\": \"Q6\", \"pergunta\": \"Há quanto tempo o senhor está com esse problema?\", \"opcoes\": [\"Começou de repente, nas últimas horas\", \"Começou há alguns dias\", \"Já tenho há semanas ou mais\"]}, {\"id\": \"Q7\", \"pergunta\": \"O senhor está com algum sangramento que não para?\", \"opcoes\": [\"Não\", \"Sim, sangramento que não para\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: O que trouxe o senhor ao pronto-socorro hoje?  [Dor | Febre ou sintomas de infecção | Queda ou pancada (trauma) | Outro | Outro]\nQ6: Há quanto tempo o senhor está com esse problema?  [Começou de repente, nas últimas horas | Começou há alguns dias | Já tenho há semanas ou mais | Outro]\nQ7: O senhor está com algum sangramento que não para?  [Não | Sim, sangramento que não para | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Outro — meu pulso esquerdo tá inchado, e dói\nQ6: Outro — não sei direito\nQ7: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q8\", \"pergunta\": \"De 0 a 10, qual a intensidade da dor no pulso agora?\", \"opcoes\": [\"0 a 3 (leve)\", \"4 a 7 (moderada)\", \"8 a 10 (intensa)\"]}, {\"id\": \"Q9\", \"pergunta\": \"O senhor sofreu uma queda ou pancada no pulso?\", \"opcoes\": [\"Não\", \"Sim, queda da própria altura\", \"Sim, queda de altura maior ou pancada forte\", \"Não lembro\"]}, {\"id\": \"Q10\", \"pergunta\": \"O pulso ou a mão está com formato torto ou deformado?\", \"opcoes\": [\"Não\", \"Sim, está torto ou deformado\", \"Não sei\"]}, {\"id\": \"Q11\", \"pergunta\": \"O senhor tem febre ou o pulso está vermelho e quente?\", \"opcoes\": [\"Não\", \"Sim, vermelho e quente\", \"Sim, tive febre\", \"Não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q8: De 0 a 10, qual a intensidade da dor no pulso agora?  [0 a 3 (leve) | 4 a 7 (moderada) | 8 a 10 (intensa) | Outro]\nQ9: O senhor sofreu uma queda ou pancada no pulso?  [Não | Sim, queda da própria altura | Sim, queda de altura maior ou pancada forte | Não lembro | Outro]\nQ10: O pulso ou a mão está com formato torto ou deformado?  [Não | Sim, está torto ou deformado | Não sei | Outro]\nQ11: O senhor tem febre ou o pulso está vermelho e quente?  [Não | Sim, vermelho e quente | Sim, tive febre | Não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q8: Outro — dói mais ou menos, nem pouquinho nem muito\nQ9: Não\nQ10: Não\nQ11: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 4, \"fator_decisivo\": \"Dor periférica aguda moderada no pulso esquerdo (inchaço, sem trauma, sem deformidade, sem febre ou sinais de infecção) com sinais vitais normais e sem sintomas de risco\", \"justificativa\": \"Dor moderada em partes moles/esqueleto (periférica aguda) corresponde ao nível 4, sem outro modificador que eleve a gravidade.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 4,
+  "fator_decisivo": "Dor periférica aguda moderada no pulso esquerdo (inchaço, sem trauma, sem deformidade, sem febre ou sinais de infecção) com sinais vitais normais e sem sintomas de risco",
+  "justificativa": "Dor moderada em partes moles/esqueleto (periférica aguda) corresponde ao nível 4, sem outro modificador que eleve a gravidade."
+ },
+ "gabarito": {
+  "KTAS_especialista": 4,
+  "KTAS_enfermeiro": 5,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "4",
+  "linha_base": 70
+ }
+}

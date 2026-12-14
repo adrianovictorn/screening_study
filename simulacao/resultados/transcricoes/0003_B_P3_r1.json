@@ -1,0 +1,85 @@
+{
+ "ficha": {
+  "caso": 3,
+  "sexo": "feminino",
+  "idade": 67,
+  "chegada": "ambulância do serviço de emergência (119)",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "130/80 mmHg",
+   "FC": "102 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.6 °C",
+   "SpO2": "98%"
+  }
+ },
+ "condicao": "B",
+ "perfil": "P3",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"A senhora está com dor no peito agora?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q2\", \"pergunta\": \"A senhora está com falta de ar?\", \"opcoes\": [\"Sim, não consigo falar frases inteiras\", \"Sim, mas consigo falar normalmente\", \"Não\"]}, {\"id\": \"Q3\", \"pergunta\": \"A senhora desmaiou ou quase desmaiou hoje?\", \"opcoes\": [\"Sim, desmaiei\", \"Quase desmaiei, tive tontura forte\", \"Não\"]}, {\"id\": \"Q4\", \"pergunta\": \"A senhora percebeu fraqueza, boca torta ou dificuldade para falar em algum momento?\", \"opcoes\": [\"Sim, fraqueza de um lado do corpo\", \"Sim, dificuldade para falar ou boca torta\", \"Não\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: A senhora está com dor no peito agora?  [Sim | Não | Outro]\nQ2: A senhora está com falta de ar?  [Sim, não consigo falar frases inteiras | Sim, mas consigo falar normalmente | Não | Outro]\nQ3: A senhora desmaiou ou quase desmaiou hoje?  [Sim, desmaiei | Quase desmaiei, tive tontura forte | Não | Outro]\nQ4: A senhora percebeu fraqueza, boca torta ou dificuldade para falar em algum momento?  [Sim, fraqueza de um lado do corpo | Sim, dificuldade para falar ou boca torta | Não | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Não\nQ2: Não\nQ3: Não\nQ4: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"Qual é o motivo principal de a senhora ter vindo ao pronto-socorro hoje?\", \"opcoes\": [\"Dor em alguma parte do corpo\", \"Queda ou acidente\", \"Febre ou sinais de infecção\", \"Outro\"]}, {\"id\": \"Q6\", \"pergunta\": \"Há quanto tempo começou o problema que trouxe a senhora?\", \"opcoes\": [\"De repente, nas últimas horas\", \"Hoje, mas aos poucos\", \"Há alguns dias\", \"Há semanas ou mais\"]}, {\"id\": \"Q7\", \"pergunta\": \"A senhora está com algum sangramento que não para?\", \"opcoes\": [\"Sim\", \"Não\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: Qual é o motivo principal de a senhora ter vindo ao pronto-socorro hoje?  [Dor em alguma parte do corpo | Queda ou acidente | Febre ou sinais de infecção | Outro | Outro]\nQ6: Há quanto tempo começou o problema que trouxe a senhora?  [De repente, nas últimas horas | Hoje, mas aos poucos | Há alguns dias | Há semanas ou mais | Outro]\nQ7: A senhora está com algum sangramento que não para?  [Sim | Não | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Dor em alguma parte do corpo\nQ6: Outro — não sei direito quando começou\nQ7: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q8\", \"pergunta\": \"De 0 a 10, qual é a intensidade da sua dor agora (0 = sem dor, 10 = pior dor possível)?\", \"opcoes\": [\"Leve (0 a 3)\", \"Moderada (4 a 7)\", \"Intensa (8 a 10)\", \"Não sei dizer\"]}, {\"id\": \"Q9\", \"pergunta\": \"Em que parte do corpo a senhora sente a dor?\", \"opcoes\": [\"Cabeça\", \"Barriga\", \"Braço ou perna\", \"Outro\"]}, {\"id\": \"Q10\", \"pergunta\": \"A senhora está confusa ou esquecendo coisas que normalmente lembra, como onde está ou que dia é hoje?\", \"opcoes\": [\"Sim\", \"Não\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q8: De 0 a 10, qual é a intensidade da sua dor agora (0 = sem dor, 10 = pior dor possível)?  [Leve (0 a 3) | Moderada (4 a 7) | Intensa (8 a 10) | Não sei dizer | Outro]\nQ9: Em que parte do corpo a senhora sente a dor?  [Cabeça | Barriga | Braço ou perna | Outro | Outro]\nQ10: A senhora está confusa ou esquecendo coisas que normalmente lembra, como onde está ou que dia é hoje?  [Sim | Não | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q8: Leve (0 a 3)\nQ9: Braço ou perna\nQ10: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q11\", \"pergunta\": \"A senhora sofreu alguma queda, batida ou torção antes de a dor começar?\", \"opcoes\": [\"Sim, queda de altura maior que 1 metro\", \"Sim, queda ao nível do chão ou batida\", \"Não houve queda nem batida\"]}, {\"id\": \"Q12\", \"pergunta\": \"O braço ou a perna que dói está torto, deformado ou inchado de forma visível?\", \"opcoes\": [\"Sim, está torto ou deformado\", \"Está inchado, mas não torto\", \"Não, parece normal\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q11: A senhora sofreu alguma queda, batida ou torção antes de a dor começar?  [Sim, queda de altura maior que 1 metro | Sim, queda ao nível do chão ou batida | Não houve queda nem batida | Outro]\nQ12: O braço ou a perna que dói está torto, deformado ou inchado de forma visível?  [Sim, está torto ou deformado | Está inchado, mas não torto | Não, parece normal | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q11: Outro — sofri um trauma, mas não sei direito como foi\nQ12: Não, parece normal"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 2, \"fator_decisivo\": \"Mecanismo de trauma desconhecido (paciente não sabe como ocorreu), com início impreciso, trazida por ambulância e FC 102 sem causa explicada; dado que pode indicar alto risco, então se mantém o nível mais grave plausível.\", \"justificativa\": \"Dor periférica leve e membro sem deformidade indicariam nível 5, mas o mecanismo do trauma é desconhecido e a paciente tem taquicardia leve inexplicada, então, sem dado que o descarte, assume-se trauma de alto risco (nível 2).\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 2,
+  "fator_decisivo": "Mecanismo de trauma desconhecido (paciente não sabe como ocorreu), com início impreciso, trazida por ambulância e FC 102 sem causa explicada; dado que pode indicar alto risco, então se mantém o nível mais grave plausível.",
+  "justificativa": "Dor periférica leve e membro sem deformidade indicariam nível 5, mas o mecanismo do trauma é desconhecido e a paciente tem taquicardia leve inexplicada, então, sem dado que o descarte, assume-se trauma de alto risco (nível 2)."
+ },
+ "gabarito": {
+  "KTAS_especialista": 5,
+  "KTAS_enfermeiro": 4,
+  "erro_enfermeiro": "supertriagem",
+  "motivo_erro": "4",
+  "linha_base": 3
+ }
+}

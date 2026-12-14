@@ -1,0 +1,34 @@
+[
+ {"bloco": "B1", "tema": "LLMs na classificação de risco em emergência",
+  "buscas": [
+   {"base": "PubMed", "max": 500, "string": "(\"large language model*\"[tiab] OR \"language model*\"[tiab] OR LLM*[tiab] OR ChatGPT[tiab] OR \"GPT-4*\"[tiab] OR \"generative artificial intelligence\"[tiab]) AND (triage[tiab] OR acuity[tiab]) AND emergenc*[tiab] AND 2022:2026[dp]"},
+   {"base": "EuropePMC", "max": 100, "string": "(TITLE_ABS:\"large language model\" OR TITLE_ABS:\"large language models\" OR TITLE_ABS:\"ChatGPT\" OR TITLE_ABS:\"GPT-4\") AND TITLE_ABS:triage AND TITLE_ABS:emergency AND SRC:PPR AND PUB_YEAR:[2022 TO 2026]"}
+  ]},
+ {"bloco": "B2", "tema": "Validade e confiabilidade do Protocolo de Manchester",
+  "buscas": [
+   {"base": "PubMed", "max": 500, "string": "\"Manchester Triage\"[tiab] AND (reliab*[tiab] OR valid*[tiab] OR agreement[tiab] OR concordance[tiab] OR interrater[tiab] OR \"inter-rater\"[tiab] OR accuracy[tiab] OR undertriage[tiab] OR \"under-triage\"[tiab] OR mistriage[tiab])"},
+   {"base": "EuropePMC", "max": 100, "string": "(TITLE_ABS:\"Manchester\") AND (TITLE_ABS:\"classificação de risco\" OR TITLE_ABS:\"triagem\" OR TITLE_ABS:\"acolhimento\") AND LANG:por"}
+  ]},
+ {"bloco": "B3", "tema": "Pacientes simulados por LLM",
+  "buscas": [
+   {"base": "PubMed", "max": 500, "string": "(\"large language model*\"[tiab] OR LLM*[tiab] OR ChatGPT[tiab] OR \"GPT-4*\"[tiab]) AND (\"simulated patient*\"[tiab] OR \"virtual patient*\"[tiab] OR \"standardized patient*\"[tiab] OR \"patient simulat*\"[tiab] OR \"synthetic patient*\"[tiab]) AND 2022:2026[dp]"},
+   {"base": "arXiv", "max": 250, "string": "(abs:\"simulated patient\" OR abs:\"patient simulator\" OR abs:\"patient agent\" OR abs:\"virtual patient\") AND (abs:\"language model\" OR abs:LLM)"}
+  ]},
+ {"bloco": "B4", "tema": "Vinhetas padronizadas e verificadores de sintomas na triagem",
+  "buscas": [
+   {"base": "PubMed", "max": 500, "string": "(\"symptom checker*\"[tiab] OR \"symptom assessment app*\"[tiab] OR vignette*[tiab]) AND triage[tiab] AND (accura*[tiab] OR performance[tiab] OR safety[tiab])"}
+  ]},
+ {"bloco": "B5", "tema": "Comunicação e letramento do paciente na triagem",
+  "buscas": [
+   {"base": "PubMed", "max": 500, "string": "(\"health literacy\"[tiab] OR \"language barrier*\"[tiab] OR \"limited English proficiency\"[tiab] OR interpreter*[tiab] OR \"communication barrier*\"[tiab]) AND triage[tiab] AND emergenc*[tiab]"}
+  ]},
+ {"bloco": "B6", "tema": "Conhecimento estruturado em LLMs para triagem (RAG, diretrizes, agentes)",
+  "buscas": [
+   {"base": "PubMed", "max": 500, "string": "(\"retrieval-augmented\"[tiab] OR \"retrieval augmented\"[tiab] OR RAG[tiab] OR \"clinical guideline*\"[tiab] OR \"prompt engineering\"[tiab] OR agent*[tiab] OR \"multi-agent\"[tiab]) AND (\"large language model*\"[tiab] OR LLM*[tiab]) AND triage[tiab] AND 2023:2026[dp]"},
+   {"base": "arXiv", "max": 250, "string": "abs:triage AND (abs:\"language model\" OR abs:LLM) AND (abs:agent OR abs:retrieval OR abs:guideline OR abs:skill)"}
+  ]},
+ {"bloco": "B7", "tema": "Bases de dados de triagem com classificação profissional",
+  "buscas": [
+   {"base": "PubMed", "max": 500, "string": "(\"MIMIC-IV-ED\"[tiab] OR \"Korean Triage and Acuity Scale\"[tiab] OR KTAS[tiab]) AND (dataset*[tiab] OR database[tiab] OR \"machine learning\"[tiab] OR \"language model*\"[tiab])"}
+  ]}
+]

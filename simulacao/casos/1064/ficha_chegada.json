@@ -1,0 +1,14 @@
+{
+  "caso": 1064,
+  "sexo": "feminino",
+  "idade": 67,
+  "chegada": "carro próprio",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+    "PA": "191/97 mmHg",
+    "FC": "62 bpm",
+    "FR": "16 irpm",
+    "temperatura": "36.9 °C",
+    "SpO2": "não medida"
+  }
+}

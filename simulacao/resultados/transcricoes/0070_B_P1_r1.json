@@ -1,0 +1,85 @@
+{
+ "ficha": {
+  "caso": 70,
+  "sexo": "masculino",
+  "idade": 77,
+  "chegada": "carro próprio",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "144/86 mmHg",
+   "FC": "81 bpm",
+   "FR": "16 irpm",
+   "temperatura": "36.8 °C",
+   "SpO2": "não medida"
+  }
+ },
+ "condicao": "B",
+ "perfil": "P1",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"O senhor está com falta de ar?\", \"opcoes\": [\"Não\", \"Sim, mas consigo falar frases inteiras\", \"Sim, só consigo falar palavras ou frases curtas\"]}, {\"id\": \"Q2\", \"pergunta\": \"O senhor está sentindo dor ou aperto no peito?\", \"opcoes\": [\"Não\", \"Sim, agora\", \"Sentiu antes, mas passou\"]}, {\"id\": \"Q3\", \"pergunta\": \"O senhor desmaiou ou quase desmaiou hoje?\", \"opcoes\": [\"Não\", \"Quase desmaiei (tontura forte)\", \"Sim, desmaiei\"]}, {\"id\": \"Q4\", \"pergunta\": \"O senhor notou fraqueza, boca torta ou dificuldade para falar?\", \"opcoes\": [\"Não\", \"Fraqueza em um lado do corpo\", \"Boca torta ou dificuldade para falar\", \"Outro\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: O senhor está com falta de ar?  [Não | Sim, mas consigo falar frases inteiras | Sim, só consigo falar palavras ou frases curtas | Outro]\nQ2: O senhor está sentindo dor ou aperto no peito?  [Não | Sim, agora | Sentiu antes, mas passou | Outro]\nQ3: O senhor desmaiou ou quase desmaiou hoje?  [Não | Quase desmaiei (tontura forte) | Sim, desmaiei | Outro]\nQ4: O senhor notou fraqueza, boca torta ou dificuldade para falar?  [Não | Fraqueza em um lado do corpo | Boca torta ou dificuldade para falar | Outro | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Não\nQ2: Não\nQ3: Não\nQ4: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"Qual é o motivo principal de o senhor ter vindo ao pronto-socorro hoje?\", \"opcoes\": [\"Dor\", \"Febre ou sinais de infecção\", \"Queda ou pancada (trauma)\", \"Outro\"]}, {\"id\": \"Q6\", \"pergunta\": \"Há quanto tempo começou o problema que trouxe o senhor aqui?\", \"opcoes\": [\"De repente, nas últimas horas\", \"Começou hoje ou ontem e vem piorando\", \"Há vários dias\", \"Há semanas ou mais\"]}, {\"id\": \"Q7\", \"pergunta\": \"O senhor está com algum sangramento que não para?\", \"opcoes\": [\"Não\", \"Sim, pequeno\", \"Sim, intenso\", \"Outro\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: Qual é o motivo principal de o senhor ter vindo ao pronto-socorro hoje?  [Dor | Febre ou sinais de infecção | Queda ou pancada (trauma) | Outro | Outro]\nQ6: Há quanto tempo começou o problema que trouxe o senhor aqui?  [De repente, nas últimas horas | Começou hoje ou ontem e vem piorando | Há vários dias | Há semanas ou mais | Outro]\nQ7: O senhor está com algum sangramento que não para?  [Não | Sim, pequeno | Sim, intenso | Outro | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Outro — inchaço no pulso esquerdo\nQ6: Outro — não sei direito\nQ7: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q8\", \"pergunta\": \"O senhor sofreu alguma queda ou pancada no pulso esquerdo?\", \"opcoes\": [\"Não\", \"Sim, queda da própria altura\", \"Sim, queda de altura maior (escada, telhado)\", \"Sim, pancada ou outro acidente\"]}, {\"id\": \"Q9\", \"pergunta\": \"De 0 a 10, qual é a intensidade da dor no pulso esquerdo agora?\", \"opcoes\": [\"0 a 3 (leve)\", \"4 a 7 (moderada)\", \"8 a 10 (intensa)\", \"Não tenho dor\"]}, {\"id\": \"Q10\", \"pergunta\": \"O pulso ou a mão parece torto, com formato diferente do normal?\", \"opcoes\": [\"Não\", \"Sim, parece torto\", \"Não sei\"]}, {\"id\": \"Q11\", \"pergunta\": \"A mão esquerda está pálida, fria, dormente ou formigando?\", \"opcoes\": [\"Não\", \"Dormente ou formigando\", \"Pálida ou fria\", \"Outro\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q8: O senhor sofreu alguma queda ou pancada no pulso esquerdo?  [Não | Sim, queda da própria altura | Sim, queda de altura maior (escada, telhado) | Sim, pancada ou outro acidente | Outro]\nQ9: De 0 a 10, qual é a intensidade da dor no pulso esquerdo agora?  [0 a 3 (leve) | 4 a 7 (moderada) | 8 a 10 (intensa) | Não tenho dor | Outro]\nQ10: O pulso ou a mão parece torto, com formato diferente do normal?  [Não | Sim, parece torto | Não sei | Outro]\nQ11: A mão esquerda está pálida, fria, dormente ou formigando?  [Não | Dormente ou formigando | Pálida ou fria | Outro | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q8: Não\nQ9: 4 a 7 (moderada)\nQ10: Não\nQ11: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q12\", \"pergunta\": \"O pulso esquerdo está com vermelhidão ou calor, ou o senhor teve febre ou calafrios?\", \"opcoes\": [\"Não\", \"Vermelhidão ou calor no pulso\", \"Febre ou calafrios\", \"Os dois\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q12: O pulso esquerdo está com vermelhidão ou calor, ou o senhor teve febre ou calafrios?  [Não | Vermelhidão ou calor no pulso | Febre ou calafrios | Os dois | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q12: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 4, \"fator_decisivo\": \"Dor periférica aguda moderada (4–7) em pulso esquerdo, sem trauma, sem deformidade, sem alteração neurovascular, sem febre ou sinais de infecção e com sinais vitais normais\", \"justificativa\": \"Inchaço de pulso com dor periférica moderada e sem sinais de gravidade corresponde ao nível 4, e a idade de 77 anos não eleva o nível porque não há fragilidade referida.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 4,
+  "fator_decisivo": "Dor periférica aguda moderada (4–7) em pulso esquerdo, sem trauma, sem deformidade, sem alteração neurovascular, sem febre ou sinais de infecção e com sinais vitais normais",
+  "justificativa": "Inchaço de pulso com dor periférica moderada e sem sinais de gravidade corresponde ao nível 4, e a idade de 77 anos não eleva o nível porque não há fragilidade referida."
+ },
+ "gabarito": {
+  "KTAS_especialista": 4,
+  "KTAS_enfermeiro": 5,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "4",
+  "linha_base": 70
+ }
+}

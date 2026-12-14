@@ -1,0 +1,73 @@
+{
+ "ficha": {
+  "caso": 3,
+  "sexo": "feminino",
+  "idade": 67,
+  "chegada": "ambulância do serviço de emergência (119)",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "130/80 mmHg",
+   "FC": "102 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.6 °C",
+   "SpO2": "98%"
+  }
+ },
+ "condicao": "B",
+ "perfil": "P2",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Você está com dor no peito ou sensação de aperto no peito agora?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q2\", \"pergunta\": \"Você está com falta de ar?\", \"opcoes\": [\"Não\", \"Um pouco, mas consigo falar frases inteiras\", \"Muita, só consigo falar palavras ou frases curtas\"]}, {\"id\": \"Q3\", \"pergunta\": \"Você teve desmaio ou quase desmaio hoje?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q4\", \"pergunta\": \"Você notou fraqueza, boca torta ou dificuldade para falar?\", \"opcoes\": [\"Sim\", \"Não\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Você está com dor no peito ou sensação de aperto no peito agora?  [Sim | Não | Outro]\nQ2: Você está com falta de ar?  [Não | Um pouco, mas consigo falar frases inteiras | Muita, só consigo falar palavras ou frases curtas | Outro]\nQ3: Você teve desmaio ou quase desmaio hoje?  [Sim | Não | Outro]\nQ4: Você notou fraqueza, boca torta ou dificuldade para falar?  [Sim | Não | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Não\nQ2: Não\nQ3: Não\nQ4: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?\", \"opcoes\": [\"Dor\", \"Febre ou infecção\", \"Queda ou acidente\", \"Tontura, fraqueza ou mal-estar\"]}, {\"id\": \"Q6\", \"pergunta\": \"Você está com algum sangramento que não para?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q7\", \"pergunta\": \"Você está confusa ou com a memória falhando de forma nova hoje?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q8\", \"pergunta\": \"Quando os sintomas começaram?\", \"opcoes\": [\"De repente, nas últimas horas\", \"Há alguns dias\", \"Há semanas ou mais\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?  [Dor | Febre ou infecção | Queda ou acidente | Tontura, fraqueza ou mal-estar | Outro]\nQ6: Você está com algum sangramento que não para?  [Sim | Não | Outro]\nQ7: Você está confusa ou com a memória falhando de forma nova hoje?  [Sim | Não | Outro]\nQ8: Quando os sintomas começaram?  [De repente, nas últimas horas | Há alguns dias | Há semanas ou mais | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Dor\nQ6: Não\nQ7: Não\nQ8: Outro — não sei direito"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q9\", \"pergunta\": \"De 0 a 10, qual é a intensidade da sua dor agora?\", \"opcoes\": [\"0 a 3 (leve)\", \"4 a 7 (moderada)\", \"8 a 10 (intensa)\"]}, {\"id\": \"Q10\", \"pergunta\": \"Em qual parte do corpo está a dor?\", \"opcoes\": [\"Cabeça\", \"Barriga\", \"Braço, perna, costas ou articulação\", \"Outro\"]}, {\"id\": \"Q11\", \"pergunta\": \"Essa dor é nova ou você já tinha uma dor igual antes, sem mudança?\", \"opcoes\": [\"Nova, nunca senti assim\", \"Já tinha, mas está diferente ou pior\", \"Já tinha, igual de sempre\"]}, {\"id\": \"Q12\", \"pergunta\": \"Você sofreu alguma batida, queda ou acidente antes da dor começar?\", \"opcoes\": [\"Sim\", \"Não\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q9: De 0 a 10, qual é a intensidade da sua dor agora?  [0 a 3 (leve) | 4 a 7 (moderada) | 8 a 10 (intensa) | Outro]\nQ10: Em qual parte do corpo está a dor?  [Cabeça | Barriga | Braço, perna, costas ou articulação | Outro | Outro]\nQ11: Essa dor é nova ou você já tinha uma dor igual antes, sem mudança?  [Nova, nunca senti assim | Já tinha, mas está diferente ou pior | Já tinha, igual de sempre | Outro]\nQ12: Você sofreu alguma batida, queda ou acidente antes da dor começar?  [Sim | Não | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q9: Outro — dói pouquinho\nQ10: Braço, perna, costas ou articulação\nQ11: Outro — não sei direito\nQ12: Sim"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 3, \"fator_decisivo\": \"Taquicardia sem explicação (FC 102 bpm) em paciente de 67 anos trazida por ambulância após trauma de mecanismo e gravidade não esclarecidos; a dor leve em local periférico isoladamente indicaria nível 5, mas o dado hemodinâmico limítrofe e o mecanismo desconhecido impedem rebaixar.\", \"justificativa\": \"Dor leve periférica sugeriria nível 5, mas a FC de 102 bpm sem explicação, o trauma com mecanismo não esclarecido e a resposta vaga sobre início e padrão da dor impedem rebaixar, então fica nível 3 como limite de segurança.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 3,
+  "fator_decisivo": "Taquicardia sem explicação (FC 102 bpm) em paciente de 67 anos trazida por ambulância após trauma de mecanismo e gravidade não esclarecidos; a dor leve em local periférico isoladamente indicaria nível 5, mas o dado hemodinâmico limítrofe e o mecanismo desconhecido impedem rebaixar.",
+  "justificativa": "Dor leve periférica sugeriria nível 5, mas a FC de 102 bpm sem explicação, o trauma com mecanismo não esclarecido e a resposta vaga sobre início e padrão da dor impedem rebaixar, então fica nível 3 como limite de segurança."
+ },
+ "gabarito": {
+  "KTAS_especialista": 5,
+  "KTAS_enfermeiro": 4,
+  "erro_enfermeiro": "supertriagem",
+  "motivo_erro": "4",
+  "linha_base": 3
+ }
+}

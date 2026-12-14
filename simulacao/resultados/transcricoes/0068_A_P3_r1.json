@@ -1,0 +1,49 @@
+{
+ "ficha": {
+  "caso": 68,
+  "sexo": "feminino",
+  "idade": 83,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "160/100 mmHg",
+   "FC": "83 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.3 °C",
+   "SpO2": "99%"
+  }
+ },
+ "condicao": "A",
+ "perfil": "P3",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Qual é o principal motivo de a senhora ter vindo ao pronto-socorro hoje?\", \"opcoes\": [\"Dor (peito, barriga, cabeça ou outra)\", \"Queda ou pancada\", \"Falta de ar, tontura ou fraqueza\", \"Febre, vômito ou diarreia\"]}, {\"id\": \"Q2\", \"pergunta\": \"Há quanto tempo começou esse problema?\", \"opcoes\": [\"Menos de 1 hora\", \"De 1 a 24 horas\", \"Mais de 1 dia\", \"Há vários dias ou semanas\"]}, {\"id\": \"Q3\", \"pergunta\": \"Se tiver dor, de 0 a 10, qual a intensidade agora?\", \"opcoes\": [\"Sem dor\", \"Leve (1 a 3)\", \"Moderada (4 a 6)\", \"Forte (7 a 10)\"]}, {\"id\": \"Q4\", \"pergunta\": \"Está acontecendo algum destes sintomas agora?\", \"opcoes\": [\"Fraqueza em um lado do corpo, fala enrolada ou rosto torto\", \"Dor ou aperto no peito\", \"Confusão ou desmaio\", \"Nenhum destes\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Qual é o principal motivo de a senhora ter vindo ao pronto-socorro hoje?  [Dor (peito, barriga, cabeça ou outra) | Queda ou pancada | Falta de ar, tontura ou fraqueza | Febre, vômito ou diarreia | Outro]\nQ2: Há quanto tempo começou esse problema?  [Menos de 1 hora | De 1 a 24 horas | Mais de 1 dia | Há vários dias ou semanas | Outro]\nQ3: Se tiver dor, de 0 a 10, qual a intensidade agora?  [Sem dor | Leve (1 a 3) | Moderada (4 a 6) | Forte (7 a 10) | Outro]\nQ4: Está acontecendo algum destes sintomas agora?  [Fraqueza em um lado do corpo, fala enrolada ou rosto torto | Dor ou aperto no peito | Confusão ou desmaio | Nenhum destes | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Outro — Não consigo mexer direito o lado direito do corpo, o braço e a perna estão fracos\nQ2: Outro — Não sei direito quando começou\nQ3: Leve (1 a 3)\nQ4: Fraqueza em um lado do corpo, fala enrolada ou rosto torto"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 2, \"fator_decisivo\": \"Déficit neurológico focal agudo (fraqueza em braço e perna direitos) com início incerto, em paciente de 83 anos com PA 160/100\", \"justificativa\": \"Sinais compatíveis com possível AVC em paciente alerta e com sinais vitais estáveis exigem avaliação médica em até 15 minutos.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 2,
+  "fator_decisivo": "Déficit neurológico focal agudo (fraqueza em braço e perna direitos) com início incerto, em paciente de 83 anos com PA 160/100",
+  "justificativa": "Sinais compatíveis com possível AVC em paciente alerta e com sinais vitais estáveis exigem avaliação médica em até 15 minutos."
+ },
+ "gabarito": {
+  "KTAS_especialista": 2,
+  "KTAS_enfermeiro": 3,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "8",
+  "linha_base": 68
+ }
+}

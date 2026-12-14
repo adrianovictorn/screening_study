@@ -1,0 +1,14 @@
+{
+  "caso": 829,
+  "sexo": "feminino",
+  "idade": 16,
+  "chegada": "ambulância do serviço de emergência (119)",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+    "PA": "132/98 mmHg",
+    "FC": "94 bpm",
+    "FR": "18 irpm",
+    "temperatura": "36.6 °C",
+    "SpO2": "não medida"
+  }
+}

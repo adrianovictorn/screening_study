@@ -1,0 +1,37 @@
+{
+ "ficha": {
+  "caso": 133,
+  "sexo": "masculino",
+  "idade": 82,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "150/100 mmHg",
+   "FC": "116 bpm",
+   "FR": "26 irpm",
+   "temperatura": "37.0 °C",
+   "SpO2": "68%"
+  }
+ },
+ "condicao": "B",
+ "perfil": "P3",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 1, \"fator_decisivo\": \"SpO2 de 68% com FR 26 irpm e FC 116 bpm, indicando desconforto respiratório grave com hipoxemia crítica\", \"justificativa\": \"SpO2 < 90% é critério de respiração grave (nível 1), com taquicardia e taquipneia em paciente de 82 anos, sem necessidade de entrevista adicional.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 1,
+  "fator_decisivo": "SpO2 de 68% com FR 26 irpm e FC 116 bpm, indicando desconforto respiratório grave com hipoxemia crítica",
+  "justificativa": "SpO2 < 90% é critério de respiração grave (nível 1), com taquicardia e taquipneia em paciente de 82 anos, sem necessidade de entrevista adicional."
+ },
+ "gabarito": {
+  "KTAS_especialista": 1,
+  "KTAS_enfermeiro": 2,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "1",
+  "linha_base": 133
+ }
+}

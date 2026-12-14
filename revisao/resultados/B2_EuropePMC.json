@@ -1,0 +1,35 @@
+[
+ {
+  "base": "EuropePMC",
+  "id": "36929920",
+  "titulo": "[Evaluation of the Manchester Triage System in Patients with Acute Primary Angle Closure Attack: A Retrospective Study].",
+  "ano": "2023",
+  "revista": "Acta medica portuguesa",
+  "doi": "10.20344/amp.19170",
+  "pmcid": "",
+  "tipos": "MED",
+  "resumo": "<h4>Introduction</h4>Acute primary angle closure attack is an ophthalmological emergency. The aim of this study was to describe the cases diagnosed in the Emergency Department, by correlating the initial complaint with the Manchester triage level and ultimately the time needed until ophthalmological evaluation and iridotomy.<h4>Material and methods</h4>Retrospective analysis of the electronic medical records of patients with acute primary angle closure attack that attended the Ophthalmology Emergency Department of our tertiary center between January 2010 and December 2020. Overall, 2228 Emergency Department episodes coded with the diagnoses glaucoma or ocular hypertension were retrieved, followed by screening of each episode for correct identification of true acute primary angle closure attacks. Clinical data was gathered, including Manchester triage level, presenting complaint, intraocular pressure at presentation, first medical specialty that observed the patient, time until observation by Ophthalmology and time until laser iridotomy.<h4>Results</h4>Among the 120 patients identified, 84 (70%) were female and the mean age was 68 ± 12 years. Mean intraocular pressure at admission was 53.4 ± 12.4 mmHg, and 9.2% of patients presented only non-ocular complaints, while 9.2% presented mixed complaints (ocular and non-ocular). Most patients (68.1%) with only non-ocular or mixed complaints were triaged to a non-ophthalmologist (p < 0.001). Concerning the triage system, at admission, most patients (66.7%) were labelled yellow (urgent), while 9.2% and none were labelled as orange (very urgent) or red (emergent), respectively. Most patients (83.3%) were directly sent to Ophthalmology (properly triaged), while the remaining were incorrectly assigned to a non-ophthalmologist. Median time until observation by Ophthalmology was 49 minutes in the properly triaged group (min. 15, max. 404), while it was 288 minutes (min. 45, max. 871) in those who were incorrectly triaged (p < 0.001). Likewise, median time until treatment with laser iridotomy was 203 minutes in the properly triaged group (min. 22, max. 1440) and 353 minutes in the incorrectly triaged group (min.112, max. 947) (p < 0.001).<h4>Conclusion</h4>Most patients with acute primary angle closure attack were not properly triaged according to the level of the Manchester triage system. There was a significant delay in the diagnosis and treatment of those patients who were first assigned to non-ophthalmologists. There is a need to raise awareness regarding the presenting signs and symptoms of an acute primary angle closure attack in order to avoid preventable vision loss."
+ },
+ {
+  "base": "EuropePMC",
+  "id": "28273254",
+  "titulo": "Manchester System: time spent on risk classification and priority of care at an emergency medical service.",
+  "ano": "2017",
+  "revista": "Revista gaucha de enfermagem",
+  "doi": "10.1590/1983-1447.2016.04.64753",
+  "pmcid": "",
+  "tipos": "MED",
+  "resumo": "<h4>Objective</h4>To assess the time before and time spent on risk classification, priority of care, and destination of patients within 24 hours after their admission to an emergency medical service.<h4>Methods</h4>Retrospective cohort study that included adults classified by the Manchester Triage System at the largest emergency medical service in the south of the country in 2012. The data were made available in the form of an electronic sheet and analyzed according to their characteristics and distribution.<h4>Results</h4>Of the 139,556 admissions, half of the patients arrived at classification within the time recommended (7; IQR: 2-20 minutes), and were classified within two (IQR: 1-3) minutes. Lower priority classifications and hospital discharges (88.4%) were more frequent than hospitalizations (11.4%) and deaths (0.2%).<h4>Conclusion</h4>The time involved in activities that precede the first medical care remained within the recommendation. The proportion of lower priority classifications and hospital discharges within 24 hours after classification was high."
+ },
+ {
+  "base": "EuropePMC",
+  "id": "30088602",
+  "titulo": "Association between Manchester Triage System discriminators and nursing diagnoses.",
+  "ano": "2018",
+  "revista": "Revista gaucha de enfermagem",
+  "doi": "10.1590/1983-1447.2018.2017-0131",
+  "pmcid": "",
+  "tipos": "MED",
+  "resumo": "<h4>Objective</h4>To analyze the association between Manchester Triage System flowchart discriminators and nursing diagnoses in adult patients classified as clinical priority I (emergency) and II (very urgent).<h4>Method</h4>Cross-sectional study conducted in an emergency department in southern Brazil between April and August 2014. The sample included 219 patients. Data were collected from online patient medical records and data analysis was performed using Fisher's exact test or the chi-square test.<h4>Results</h4>16 discriminators and 14 nursing diagnoses were identified. Associations were found between seven discriminators and five problem-focused nursing diagnoses, including the discriminator Cardiac pain and the diagnosis Acute pain. Three discriminators were associated with four risk nursing diagnoses, among these Acute neurological deficit with the diagnosis Risk of ineffective cerebral tissue perfusion.<h4>Conclusion</h4>Significant associations were found between Manchester Triage System discriminators and the nursing diagnoses most frequently established in the emergency department."
+ }
+]

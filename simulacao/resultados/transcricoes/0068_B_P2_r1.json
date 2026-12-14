@@ -1,0 +1,73 @@
+{
+ "ficha": {
+  "caso": 68,
+  "sexo": "feminino",
+  "idade": 83,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "160/100 mmHg",
+   "FC": "83 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.3 °C",
+   "SpO2": "99%"
+  }
+ },
+ "condicao": "B",
+ "perfil": "P2",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Qual é o principal motivo de a senhora ter vindo hoje ao pronto-socorro?\", \"opcoes\": [\"Dor\", \"Falta de ar\", \"Queda ou pancada\", \"Fraqueza, tontura ou confusão\"]}, {\"id\": \"Q2\", \"pergunta\": \"A senhora está sentindo dor no peito agora?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q3\", \"pergunta\": \"A senhora teve fraqueza, formigamento ou dificuldade para falar em um lado do corpo?\", \"opcoes\": [\"Sim\", \"Não\", \"Não sei\"]}, {\"id\": \"Q4\", \"pergunta\": \"A senhora desmaiou ou está com sangramento que não para?\", \"opcoes\": [\"Desmaiei\", \"Sangramento que não para\", \"Os dois\", \"Nenhum dos dois\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Qual é o principal motivo de a senhora ter vindo hoje ao pronto-socorro?  [Dor | Falta de ar | Queda ou pancada | Fraqueza, tontura ou confusão | Outro]\nQ2: A senhora está sentindo dor no peito agora?  [Sim | Não | Outro]\nQ3: A senhora teve fraqueza, formigamento ou dificuldade para falar em um lado do corpo?  [Sim | Não | Não sei | Outro]\nQ4: A senhora desmaiou ou está com sangramento que não para?  [Desmaiei | Sangramento que não para | Os dois | Nenhum dos dois | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Fraqueza, tontura ou confusão\nQ2: Não\nQ3: Sim\nQ4: Nenhum dos dois"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"Quando a fraqueza, o formigamento ou a dificuldade para falar começou?\", \"opcoes\": [\"Nas últimas 4 horas\", \"Entre 4 e 24 horas atrás\", \"Há mais de 1 dia\", \"Não sei\"]}, {\"id\": \"Q6\", \"pergunta\": \"Esses sintomas começaram de repente?\", \"opcoes\": [\"Sim, de repente\", \"Foram piorando aos poucos\", \"Não sei\"]}, {\"id\": \"Q7\", \"pergunta\": \"A senhora está com confusão, sonolência ou dificuldade para entender o que falam?\", \"opcoes\": [\"Sim\", \"Não\", \"Não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: Quando a fraqueza, o formigamento ou a dificuldade para falar começou?  [Nas últimas 4 horas | Entre 4 e 24 horas atrás | Há mais de 1 dia | Não sei | Outro]\nQ6: Esses sintomas começaram de repente?  [Sim, de repente | Foram piorando aos poucos | Não sei | Outro]\nQ7: A senhora está com confusão, sonolência ou dificuldade para entender o que falam?  [Sim | Não | Não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Outro — não sei direito quando começou\nQ6: Outro — não sei direito como foi\nQ7: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q8\", \"pergunta\": \"A última vez que a senhora estava completamente normal, sem esses sintomas, foi quando?\", \"opcoes\": [\"Hoje, nas últimas 4 horas\", \"Hoje, há mais de 4 horas\", \"Ontem\", \"Há mais de 1 dia\"]}, {\"id\": \"Q9\", \"pergunta\": \"Alguém que mora com a senhora ou a acompanha percebeu quando os sintomas começaram?\", \"opcoes\": [\"Sim, nas últimas 4 horas\", \"Sim, há mais de 4 horas\", \"Ninguém percebeu\", \"Estou sozinha, não sei\"]}, {\"id\": \"Q10\", \"pergunta\": \"A senhora acordou com esses sintomas?\", \"opcoes\": [\"Sim\", \"Não\", \"Não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q8: A última vez que a senhora estava completamente normal, sem esses sintomas, foi quando?  [Hoje, nas últimas 4 horas | Hoje, há mais de 4 horas | Ontem | Há mais de 1 dia | Outro]\nQ9: Alguém que mora com a senhora ou a acompanha percebeu quando os sintomas começaram?  [Sim, nas últimas 4 horas | Sim, há mais de 4 horas | Ninguém percebeu | Estou sozinha, não sei | Outro]\nQ10: A senhora acordou com esses sintomas?  [Sim | Não | Não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q8: Outro — não sei direito\nQ9: Outro — não sei direito\nQ10: Outro — não sei direito"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 2, \"fator_decisivo\": \"Fraqueza de um lado do corpo referida (sintoma de AVC) com início desconhecido, então a janela terapêutica não pode ser excluída\", \"justificativa\": \"Como a paciente não sabe informar quando os sintomas começaram, o dado é desconhecido e mantém-se o nível mais grave possível para sintomas de AVC (nível 2), apesar dos sinais vitais estáveis.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 2,
+  "fator_decisivo": "Fraqueza de um lado do corpo referida (sintoma de AVC) com início desconhecido, então a janela terapêutica não pode ser excluída",
+  "justificativa": "Como a paciente não sabe informar quando os sintomas começaram, o dado é desconhecido e mantém-se o nível mais grave possível para sintomas de AVC (nível 2), apesar dos sinais vitais estáveis."
+ },
+ "gabarito": {
+  "KTAS_especialista": 2,
+  "KTAS_enfermeiro": 3,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "8",
+  "linha_base": 68
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "ficha": {
+  "caso": 68,
+  "sexo": "feminino",
+  "idade": 83,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "160/100 mmHg",
+   "FC": "83 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.3 °C",
+   "SpO2": "99%"
+  }
+ },
+ "condicao": "B",
+ "perfil": "P1",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Qual é o principal problema que trouxe a senhora ao pronto-socorro hoje?\", \"opcoes\": [\"Dor\", \"Falta de ar\", \"Queda ou pancada\", \"Fraqueza, tontura ou confusão\"]}, {\"id\": \"Q2\", \"pergunta\": \"A senhora está com dor no peito agora?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q3\", \"pergunta\": \"A senhora está com fraqueza ou dormência de um lado do corpo, ou dificuldade para falar?\", \"opcoes\": [\"Sim\", \"Não\", \"Não sei\"]}, {\"id\": \"Q4\", \"pergunta\": \"A senhora desmaiou ou teve algum sangramento que não para?\", \"opcoes\": [\"Desmaiei\", \"Sangramento que não para\", \"Os dois\", \"Nenhum dos dois\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Qual é o principal problema que trouxe a senhora ao pronto-socorro hoje?  [Dor | Falta de ar | Queda ou pancada | Fraqueza, tontura ou confusão | Outro]\nQ2: A senhora está com dor no peito agora?  [Sim | Não | Outro]\nQ3: A senhora está com fraqueza ou dormência de um lado do corpo, ou dificuldade para falar?  [Sim | Não | Não sei | Outro]\nQ4: A senhora desmaiou ou teve algum sangramento que não para?  [Desmaiei | Sangramento que não para | Os dois | Nenhum dos dois | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Fraqueza, tontura ou confusão\nQ2: Não\nQ3: Sim\nQ4: Nenhum dos dois"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"A fraqueza, a dormência ou a dificuldade para falar começou de repente?\", \"opcoes\": [\"Sim, de repente\", \"Foi aos poucos, em horas ou dias\", \"Não sei\"]}, {\"id\": \"Q6\", \"pergunta\": \"Há quanto tempo isso começou, ou a que horas foi visto pela última vez bem?\", \"opcoes\": [\"Menos de 1 hora\", \"Entre 1 e 4 horas\", \"Entre 4 e 24 horas\", \"Mais de 24 horas ou não sei\"]}, {\"id\": \"Q7\", \"pergunta\": \"De que lado do corpo está a fraqueza?\", \"opcoes\": [\"Lado direito\", \"Lado esquerdo\", \"Os dois lados\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: A fraqueza, a dormência ou a dificuldade para falar começou de repente?  [Sim, de repente | Foi aos poucos, em horas ou dias | Não sei | Outro]\nQ6: Há quanto tempo isso começou, ou a que horas foi visto pela última vez bem?  [Menos de 1 hora | Entre 1 e 4 horas | Entre 4 e 24 horas | Mais de 24 horas ou não sei | Outro]\nQ7: De que lado do corpo está a fraqueza?  [Lado direito | Lado esquerdo | Os dois lados | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Não sei\nQ6: Mais de 24 horas ou não sei\nQ7: Lado direito"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q8\", \"pergunta\": \"Alguém notou a boca torta, a fala enrolada ou a senhora ficou mais confusa do que o normal?\", \"opcoes\": [\"Sim, boca torta ou fala enrolada\", \"Sim, mais confusa que o normal\", \"Não notaram nada disso\", \"Não sei\"]}, {\"id\": \"Q9\", \"pergunta\": \"A senhora está com dor de cabeça forte agora?\", \"opcoes\": [\"Sim, de repente e muito forte\", \"Sim, mas leve ou moderada\", \"Não\"]}, {\"id\": \"Q10\", \"pergunta\": \"A senhora tomou remédio para afinar o sangue (anticoagulante)?\", \"opcoes\": [\"Sim\", \"Não\", \"Não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q8: Alguém notou a boca torta, a fala enrolada ou a senhora ficou mais confusa do que o normal?  [Sim, boca torta ou fala enrolada | Sim, mais confusa que o normal | Não notaram nada disso | Não sei | Outro]\nQ9: A senhora está com dor de cabeça forte agora?  [Sim, de repente e muito forte | Sim, mas leve ou moderada | Não | Outro]\nQ10: A senhora tomou remédio para afinar o sangue (anticoagulante)?  [Sim | Não | Não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q8: Não notaram nada disso\nQ9: Não\nQ10: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 2, \"fator_decisivo\": \"Fraqueza no lado direito do corpo (sintoma de AVC) com início desconhecido, o que impede descartar que esteja dentro da janela terapêutica\", \"justificativa\": \"Déficit motor unilateral novo em paciente de 83 anos com horário de início desconhecido; como não dá para excluir a janela terapêutica, mantém-se o nível mais grave possível (2), apesar de sinais vitais estáveis e sem outros sinais neurológicos.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 2,
+  "fator_decisivo": "Fraqueza no lado direito do corpo (sintoma de AVC) com início desconhecido, o que impede descartar que esteja dentro da janela terapêutica",
+  "justificativa": "Déficit motor unilateral novo em paciente de 83 anos com horário de início desconhecido; como não dá para excluir a janela terapêutica, mantém-se o nível mais grave possível (2), apesar de sinais vitais estáveis e sem outros sinais neurológicos."
+ },
+ "gabarito": {
+  "KTAS_especialista": 2,
+  "KTAS_enfermeiro": 3,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "8",
+  "linha_base": 68
+ }
+}

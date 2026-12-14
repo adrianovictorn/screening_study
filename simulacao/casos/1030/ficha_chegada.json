@@ -1,0 +1,14 @@
+{
+  "caso": 1030,
+  "sexo": "feminino",
+  "idade": 61,
+  "chegada": "a pé",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+    "PA": "122/68 mmHg",
+    "FC": "67 bpm",
+    "FR": "16 irpm",
+    "temperatura": "36.2 °C",
+    "SpO2": "não medida"
+  }
+}

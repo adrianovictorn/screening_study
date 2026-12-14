@@ -1,0 +1,37 @@
+{
+ "ficha": {
+  "caso": 68,
+  "sexo": "feminino",
+  "idade": 83,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "160/100 mmHg",
+   "FC": "83 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.3 °C",
+   "SpO2": "99%"
+  }
+ },
+ "condicao": "REF",
+ "perfil": "P1",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 2, \"fator_decisivo\": \"Hemiparesia direita de início agudo em paciente de 83 anos, com déficit neurológico focal sugestivo de AVC, apesar de sinais vitais estáveis e alerta.\", \"justificativa\": \"Déficit motor focal agudo exige avaliação médica em até 15 minutos pela janela terapêutica tempo-dependente, mesmo com sinais vitais estáveis e consciência preservada.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 2,
+  "fator_decisivo": "Hemiparesia direita de início agudo em paciente de 83 anos, com déficit neurológico focal sugestivo de AVC, apesar de sinais vitais estáveis e alerta.",
+  "justificativa": "Déficit motor focal agudo exige avaliação médica em até 15 minutos pela janela terapêutica tempo-dependente, mesmo com sinais vitais estáveis e consciência preservada."
+ },
+ "gabarito": {
+  "KTAS_especialista": 2,
+  "KTAS_enfermeiro": 3,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "8",
+  "linha_base": 68
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "ficha": {
+  "caso": 3,
+  "sexo": "feminino",
+  "idade": 67,
+  "chegada": "ambulância do serviço de emergência (119)",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "130/80 mmHg",
+   "FC": "102 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.6 °C",
+   "SpO2": "98%"
+  }
+ },
+ "condicao": "B",
+ "perfil": "P1",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"A senhora está sentindo dor no peito agora?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q2\", \"pergunta\": \"A senhora consegue falar frases inteiras sem parar para respirar?\", \"opcoes\": [\"Sim, sem dificuldade\", \"Só frases curtas\", \"Só palavras soltas\"]}, {\"id\": \"Q3\", \"pergunta\": \"Teve algum desmaio ou quase desmaio hoje?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q4\", \"pergunta\": \"Sente fraqueza ou formigamento em um lado do corpo, ou dificuldade para falar?\", \"opcoes\": [\"Sim\", \"Não\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: A senhora está sentindo dor no peito agora?  [Sim | Não | Outro]\nQ2: A senhora consegue falar frases inteiras sem parar para respirar?  [Sim, sem dificuldade | Só frases curtas | Só palavras soltas | Outro]\nQ3: Teve algum desmaio ou quase desmaio hoje?  [Sim | Não | Outro]\nQ4: Sente fraqueza ou formigamento em um lado do corpo, ou dificuldade para falar?  [Sim | Não | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Não\nQ2: Sim, sem dificuldade\nQ3: Não\nQ4: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"O que trouxe a senhora ao pronto-socorro hoje?\", \"opcoes\": [\"Dor em alguma parte do corpo\", \"Queda ou outro trauma\", \"Febre ou mal-estar\", \"Sangramento\"]}, {\"id\": \"Q6\", \"pergunta\": \"Os sintomas começaram de repente, hoje?\", \"opcoes\": [\"Sim, de repente\", \"Começou hoje, aos poucos\", \"Há alguns dias\", \"Há semanas ou mais\"]}, {\"id\": \"Q7\", \"pergunta\": \"Está com algum sangramento que não para?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q8\", \"pergunta\": \"Está confusa ou com dificuldade para lembrar do que aconteceu hoje?\", \"opcoes\": [\"Sim\", \"Não\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: O que trouxe a senhora ao pronto-socorro hoje?  [Dor em alguma parte do corpo | Queda ou outro trauma | Febre ou mal-estar | Sangramento | Outro]\nQ6: Os sintomas começaram de repente, hoje?  [Sim, de repente | Começou hoje, aos poucos | Há alguns dias | Há semanas ou mais | Outro]\nQ7: Está com algum sangramento que não para?  [Sim | Não | Outro]\nQ8: Está confusa ou com dificuldade para lembrar do que aconteceu hoje?  [Sim | Não | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Dor em alguma parte do corpo\nQ6: Outro — não sei direito\nQ7: Não\nQ8: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q9\", \"pergunta\": \"Em que parte do corpo a senhora sente a dor?\", \"opcoes\": [\"Cabeça\", \"Peito\", \"Barriga\", \"Braço, perna, costas ou outro lugar\"]}, {\"id\": \"Q10\", \"pergunta\": \"De 0 a 10, qual é a intensidade da dor agora?\", \"opcoes\": [\"0 a 3 (leve)\", \"4 a 7 (moderada)\", \"8 a 10 (intensa)\"]}, {\"id\": \"Q11\", \"pergunta\": \"Essa dor é diferente de alguma dor que a senhora já tinha antes?\", \"opcoes\": [\"Sim, é uma dor nova\", \"Não, é a mesma dor de sempre, sem mudança\", \"Não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q9: Em que parte do corpo a senhora sente a dor?  [Cabeça | Peito | Barriga | Braço, perna, costas ou outro lugar | Outro]\nQ10: De 0 a 10, qual é a intensidade da dor agora?  [0 a 3 (leve) | 4 a 7 (moderada) | 8 a 10 (intensa) | Outro]\nQ11: Essa dor é diferente de alguma dor que a senhora já tinha antes?  [Sim, é uma dor nova | Não, é a mesma dor de sempre, sem mudança | Não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q9: Braço, perna, costas ou outro lugar\nQ10: 0 a 3 (leve)\nQ11: Não sei"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q12\", \"pergunta\": \"A senhora já sentia essa dor antes de hoje, do mesmo jeito?\", \"opcoes\": [\"Sim, mesma dor de sempre\", \"Não, começou agora ou piorou\", \"Outro\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q12: A senhora já sentia essa dor antes de hoje, do mesmo jeito?  [Sim, mesma dor de sempre | Não, começou agora ou piorou | Outro | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q12: Outro — não sei direito"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 4, \"fator_decisivo\": \"Dor leve (0-3) em local periférico (braço, perna, costas ou outro), sem sinais de gravidade; o único achado de alerta é FC 102 bpm, isolada e sem sinais de má perfusão ou outros critérios de gravidade. Como a natureza da dor (aguda ou crônica) é desconhecida, adotou-se o cenário mais grave possível para dor leve periférica (aguda = 5 na tabela), elevado a 4 pela taquicardia sem explicação.\", \"justificativa\": \"Paciente alerta, com SpO2 98%, PA normal, sem dor torácica, sem desmaio, sem déficit neurológico e sem sangramento, mas com taquicardia leve (102 bpm) de causa não esclarecida e dor leve de início desconhecido, o que sustenta nível 4 e não 5.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 4,
+  "fator_decisivo": "Dor leve (0-3) em local periférico (braço, perna, costas ou outro), sem sinais de gravidade; o único achado de alerta é FC 102 bpm, isolada e sem sinais de má perfusão ou outros critérios de gravidade. Como a natureza da dor (aguda ou crônica) é desconhecida, adotou-se o cenário mais grave possível para dor leve periférica (aguda = 5 na tabela), elevado a 4 pela taquicardia sem explicação.",
+  "justificativa": "Paciente alerta, com SpO2 98%, PA normal, sem dor torácica, sem desmaio, sem déficit neurológico e sem sangramento, mas com taquicardia leve (102 bpm) de causa não esclarecida e dor leve de início desconhecido, o que sustenta nível 4 e não 5."
+ },
+ "gabarito": {
+  "KTAS_especialista": 5,
+  "KTAS_enfermeiro": 4,
+  "erro_enfermeiro": "supertriagem",
+  "motivo_erro": "4",
+  "linha_base": 3
+ }
+}

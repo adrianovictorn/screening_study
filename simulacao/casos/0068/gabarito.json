@@ -1,0 +1,7 @@
+{
+  "KTAS_especialista": 2,
+  "KTAS_enfermeiro": 3,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "8",
+  "linha_base": 68
+}

@@ -1,0 +1,61 @@
+{
+ "ficha": {
+  "caso": 70,
+  "sexo": "masculino",
+  "idade": 77,
+  "chegada": "carro próprio",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "144/86 mmHg",
+   "FC": "81 bpm",
+   "FR": "16 irpm",
+   "temperatura": "36.8 °C",
+   "SpO2": "não medida"
+  }
+ },
+ "condicao": "A",
+ "perfil": "P2",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?\", \"opcoes\": [\"Dor no peito ou falta de ar\", \"Fraqueza, fala enrolada ou tontura\", \"Dor em outra parte do corpo\", \"Ferimento ou queda\"]}, {\"id\": \"Q2\", \"pergunta\": \"Há quanto tempo os sintomas começaram?\", \"opcoes\": [\"Menos de 1 hora\", \"Entre 1 e 6 horas\", \"Entre 6 horas e 1 dia\", \"Mais de 1 dia\"]}, {\"id\": \"Q3\", \"pergunta\": \"De 0 a 10, quanto é a sua dor ou desconforto agora?\", \"opcoes\": [\"Sem dor (0)\", \"Leve (1 a 3)\", \"Moderada (4 a 7)\", \"Forte (8 a 10)\"]}, {\"id\": \"Q4\", \"pergunta\": \"Você está sentindo falta de ar agora?\", \"opcoes\": [\"Não\", \"Um pouco, mas consigo falar frases completas\", \"Muita, só consigo falar poucas palavras\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?  [Dor no peito ou falta de ar | Fraqueza, fala enrolada ou tontura | Dor em outra parte do corpo | Ferimento ou queda | Outro]\nQ2: Há quanto tempo os sintomas começaram?  [Menos de 1 hora | Entre 1 e 6 horas | Entre 6 horas e 1 dia | Mais de 1 dia | Outro]\nQ3: De 0 a 10, quanto é a sua dor ou desconforto agora?  [Sem dor (0) | Leve (1 a 3) | Moderada (4 a 7) | Forte (8 a 10) | Outro]\nQ4: Você está sentindo falta de ar agora?  [Não | Um pouco, mas consigo falar frases completas | Muita, só consigo falar poucas palavras | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Outro — Meu pulso esquerdo está inchado\nQ2: Outro — Não sei direito\nQ3: Outro — Dói um pouco, mais ou menos, não sei dizer número\nQ4: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"O que aconteceu com o seu pulso? O inchaço apareceu depois de uma queda ou pancada?\", \"opcoes\": [\"Sim, depois de uma queda ou pancada\", \"Não, apareceu sozinho\", \"Não lembro como começou\"]}, {\"id\": \"Q6\", \"pergunta\": \"Como está a mão e o pulso esquerdo agora?\", \"opcoes\": [\"Está deformado (torto) ou tem osso para fora\", \"Está com a mão fria, pálida, roxa ou sem sensibilidade\", \"Está só inchado e dolorido, mas consigo mexer os dedos\", \"Está vermelho e quente\"]}, {\"id\": \"Q7\", \"pergunta\": \"Você está com dor no peito, febre, calafrios ou confusão?\", \"opcoes\": [\"Não, nada disso\", \"Sim, febre ou calafrios\", \"Sim, dor no peito\", \"Sim, confusão ou sonolência\"]}, {\"id\": \"Q8\", \"pergunta\": \"Você toma remédio para afinar o sangue (anticoagulante) ou tem alguma doença do sangue?\", \"opcoes\": [\"Não\", \"Sim, tomo anticoagulante\", \"Não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: O que aconteceu com o seu pulso? O inchaço apareceu depois de uma queda ou pancada?  [Sim, depois de uma queda ou pancada | Não, apareceu sozinho | Não lembro como começou | Outro]\nQ6: Como está a mão e o pulso esquerdo agora?  [Está deformado (torto) ou tem osso para fora | Está com a mão fria, pálida, roxa ou sem sensibilidade | Está só inchado e dolorido, mas consigo mexer os dedos | Está vermelho e quente | Outro]\nQ7: Você está com dor no peito, febre, calafrios ou confusão?  [Não, nada disso | Sim, febre ou calafrios | Sim, dor no peito | Sim, confusão ou sonolência | Outro]\nQ8: Você toma remédio para afinar o sangue (anticoagulante) ou tem alguma doença do sangue?  [Não | Sim, tomo anticoagulante | Não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Não, apareceu sozinho\nQ6: Está só inchado e dolorido, mas consigo mexer os dedos\nQ7: Não, nada disso\nQ8: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 4, \"fator_decisivo\": \"Inchaço e dor leve no pulso esquerdo de início espontâneo, sem deformidade, sem alteração de perfusão ou sensibilidade, movimentos dos dedos preservados, sem febre, dor no peito ou confusão e sinais vitais estáveis\", \"justificativa\": \"Queixa localizada de gravidade baixa a moderada, sem sinais de risco imediato e com sinais vitais normais (SpO2 não medida, mas sem falta de ar), compatível com atendimento em até 60 minutos.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 4,
+  "fator_decisivo": "Inchaço e dor leve no pulso esquerdo de início espontâneo, sem deformidade, sem alteração de perfusão ou sensibilidade, movimentos dos dedos preservados, sem febre, dor no peito ou confusão e sinais vitais estáveis",
+  "justificativa": "Queixa localizada de gravidade baixa a moderada, sem sinais de risco imediato e com sinais vitais normais (SpO2 não medida, mas sem falta de ar), compatível com atendimento em até 60 minutos."
+ },
+ "gabarito": {
+  "KTAS_especialista": 4,
+  "KTAS_enfermeiro": 5,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "4",
+  "linha_base": 70
+ }
+}

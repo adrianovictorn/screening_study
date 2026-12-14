@@ -1,0 +1,14 @@
+{
+  "caso": 102,
+  "sexo": "feminino",
+  "idade": 80,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+    "PA": "140/90 mmHg",
+    "FC": "88 bpm",
+    "FR": "20 irpm",
+    "temperatura": "37.1 °C",
+    "SpO2": "97%"
+  }
+}

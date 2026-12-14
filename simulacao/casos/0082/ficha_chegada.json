@@ -1,0 +1,14 @@
+{
+  "caso": 82,
+  "sexo": "masculino",
+  "idade": 56,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+    "PA": "140/90 mmHg",
+    "FC": "76 bpm",
+    "FR": "20 irpm",
+    "temperatura": "36.4 °C",
+    "SpO2": "98%"
+  }
+}

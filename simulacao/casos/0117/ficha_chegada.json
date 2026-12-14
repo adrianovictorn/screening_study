@@ -1,0 +1,14 @@
+{
+  "caso": 117,
+  "sexo": "feminino",
+  "idade": 24,
+  "chegada": "carro próprio",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+    "PA": "178/105 mmHg",
+    "FC": "119 bpm",
+    "FR": "20 irpm",
+    "temperatura": "37.2 °C",
+    "SpO2": "não medida"
+  }
+}

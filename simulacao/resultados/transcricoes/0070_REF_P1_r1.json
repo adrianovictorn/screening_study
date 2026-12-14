@@ -1,0 +1,37 @@
+{
+ "ficha": {
+  "caso": 70,
+  "sexo": "masculino",
+  "idade": 77,
+  "chegada": "carro próprio",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "144/86 mmHg",
+   "FC": "81 bpm",
+   "FR": "16 irpm",
+   "temperatura": "36.8 °C",
+   "SpO2": "não medida"
+  }
+ },
+ "condicao": "REF",
+ "perfil": "P1",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 4, \"fator_decisivo\": \"Edema no punho esquerdo sem trauma, dor 4/10, alerta e com sinais vitais estáveis\", \"justificativa\": \"Queixa localizada e de baixa gravidade, com dor moderada-leve e sem alteração hemodinâmica ou respiratória, compatível com menos urgente.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 4,
+  "fator_decisivo": "Edema no punho esquerdo sem trauma, dor 4/10, alerta e com sinais vitais estáveis",
+  "justificativa": "Queixa localizada e de baixa gravidade, com dor moderada-leve e sem alteração hemodinâmica ou respiratória, compatível com menos urgente."
+ },
+ "gabarito": {
+  "KTAS_especialista": 4,
+  "KTAS_enfermeiro": 5,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "4",
+  "linha_base": 70
+ }
+}

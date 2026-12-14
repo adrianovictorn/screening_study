@@ -1,0 +1,73 @@
+{
+ "ficha": {
+  "caso": 3,
+  "sexo": "feminino",
+  "idade": 67,
+  "chegada": "ambulância do serviço de emergência (119)",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "130/80 mmHg",
+   "FC": "102 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.6 °C",
+   "SpO2": "98%"
+  }
+ },
+ "condicao": "A",
+ "perfil": "P3",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Qual é o principal motivo de a senhora ter vindo ao pronto-socorro hoje?\", \"opcoes\": [\"Dor no peito\", \"Falta de ar\", \"Dor na barriga\", \"Queda ou trauma\", \"Fraqueza ou tontura\"]}, {\"id\": \"Q2\", \"pergunta\": \"Há quanto tempo começou o problema?\", \"opcoes\": [\"Menos de 1 hora\", \"Entre 1 e 6 horas\", \"Entre 6 horas e 1 dia\", \"Mais de 1 dia\"]}, {\"id\": \"Q3\", \"pergunta\": \"Se tiver dor, de 0 a 10, qual a intensidade agora?\", \"opcoes\": [\"Sem dor\", \"Leve (1 a 3)\", \"Moderada (4 a 6)\", \"Forte (7 a 10)\"]}, {\"id\": \"Q4\", \"pergunta\": \"Teve algum destes sintomas junto?\", \"opcoes\": [\"Suor frio ou desmaio\", \"Fala enrolada, boca torta ou fraqueza de um lado\", \"Sangramento\", \"Nenhum destes\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Qual é o principal motivo de a senhora ter vindo ao pronto-socorro hoje?  [Dor no peito | Falta de ar | Dor na barriga | Queda ou trauma | Fraqueza ou tontura | Outro]\nQ2: Há quanto tempo começou o problema?  [Menos de 1 hora | Entre 1 e 6 horas | Entre 6 horas e 1 dia | Mais de 1 dia | Outro]\nQ3: Se tiver dor, de 0 a 10, qual a intensidade agora?  [Sem dor | Leve (1 a 3) | Moderada (4 a 6) | Forte (7 a 10) | Outro]\nQ4: Teve algum destes sintomas junto?  [Suor frio ou desmaio | Fala enrolada, boca torta ou fraqueza de um lado | Sangramento | Nenhum destes | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Queda ou trauma\nQ2: Outro — não sei direito, acho que foi hoje, mas não tenho certeza\nQ3: Leve (1 a 3)\nQ4: Nenhum destes"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"A senhora bateu a cabeça na queda?\", \"opcoes\": [\"Sim\", \"Não\", \"Não lembro\"]}, {\"id\": \"Q6\", \"pergunta\": \"Onde está a dor ou o machucado?\", \"opcoes\": [\"Cabeça ou pescoço\", \"Quadril ou perna\", \"Braço, ombro ou punho\", \"Costas, tórax ou barriga\"]}, {\"id\": \"Q7\", \"pergunta\": \"A senhora consegue mexer e apoiar o membro machucado ou andar?\", \"opcoes\": [\"Sim, normalmente\", \"Sim, com dificuldade ou dor\", \"Não consigo\"]}, {\"id\": \"Q8\", \"pergunta\": \"A senhora usa remédio para afinar o sangue (anticoagulante)?\", \"opcoes\": [\"Sim\", \"Não\", \"Não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: A senhora bateu a cabeça na queda?  [Sim | Não | Não lembro | Outro]\nQ6: Onde está a dor ou o machucado?  [Cabeça ou pescoço | Quadril ou perna | Braço, ombro ou punho | Costas, tórax ou barriga | Outro]\nQ7: A senhora consegue mexer e apoiar o membro machucado ou andar?  [Sim, normalmente | Sim, com dificuldade ou dor | Não consigo | Outro]\nQ8: A senhora usa remédio para afinar o sangue (anticoagulante)?  [Sim | Não | Não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Não\nQ6: Braço, ombro ou punho\nQ7: Outro — não sei direito, o braço esquerdo dói um pouco, não sei explicar se mexo normal\nQ8: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q9\", \"pergunta\": \"O braço ou o punho está com alguma deformidade (torto, inchado de forma evidente)?\", \"opcoes\": [\"Sim, está torto ou deformado\", \"Está inchado, mas não torto\", \"Aparência normal\"]}, {\"id\": \"Q10\", \"pergunta\": \"A senhora sente formigamento, dormência ou os dedos estão frios ou arroxeados?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q11\", \"pergunta\": \"A senhora sente algum desconforto no peito, falta de ar, ou o coração batendo rápido agora?\", \"opcoes\": [\"Dor ou aperto no peito\", \"Falta de ar\", \"Coração acelerado\", \"Nenhum destes\"]}, {\"id\": \"Q12\", \"pergunta\": \"A senhora lembra como e por que caiu (tropeçou, escorregou, tontura, desmaio)?\", \"opcoes\": [\"Tropecei ou escorreguei\", \"Senti tontura ou fraqueza antes de cair\", \"Desmaiei\", \"Não lembro\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q9: O braço ou o punho está com alguma deformidade (torto, inchado de forma evidente)?  [Sim, está torto ou deformado | Está inchado, mas não torto | Aparência normal | Outro]\nQ10: A senhora sente formigamento, dormência ou os dedos estão frios ou arroxeados?  [Sim | Não | Outro]\nQ11: A senhora sente algum desconforto no peito, falta de ar, ou o coração batendo rápido agora?  [Dor ou aperto no peito | Falta de ar | Coração acelerado | Nenhum destes | Outro]\nQ12: A senhora lembra como e por que caiu (tropeçou, escorregou, tontura, desmaio)?  [Tropecei ou escorreguei | Senti tontura ou fraqueza antes de cair | Desmaiei | Não lembro | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q9: Outro — não sei direito, não reparei se está torto ou inchado\nQ10: Não\nQ11: Nenhum destes\nQ12: Outro — não sei direito como foi, só sei que machuquei o braço esquerdo"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 3, \"fator_decisivo\": \"Mulher de 67 anos trazida por ambulância após queda com mecanismo e causa desconhecidos, com taquicardia leve (FC 102) e relato vago e inconsistente (não sabe quando foi nem como caiu), o que sugere possível alteração cognitiva ou síncope não esclarecida; dor leve no braço esquerdo, sem déficit neurovascular, sem trauma craniano referido e sem sinais de instabilidade.\", \"justificativa\": \"Dor leve em membro, sinais vitais estáveis e sem sinais de gravidade imediata, mas idade, taquicardia leve e amnésia do evento tornam prudente atendimento em até 30 minutos (KTAS 3).\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 3,
+  "fator_decisivo": "Mulher de 67 anos trazida por ambulância após queda com mecanismo e causa desconhecidos, com taquicardia leve (FC 102) e relato vago e inconsistente (não sabe quando foi nem como caiu), o que sugere possível alteração cognitiva ou síncope não esclarecida; dor leve no braço esquerdo, sem déficit neurovascular, sem trauma craniano referido e sem sinais de instabilidade.",
+  "justificativa": "Dor leve em membro, sinais vitais estáveis e sem sinais de gravidade imediata, mas idade, taquicardia leve e amnésia do evento tornam prudente atendimento em até 30 minutos (KTAS 3)."
+ },
+ "gabarito": {
+  "KTAS_especialista": 5,
+  "KTAS_enfermeiro": 4,
+  "erro_enfermeiro": "supertriagem",
+  "motivo_erro": "4",
+  "linha_base": 3
+ }
+}

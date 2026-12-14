@@ -1,0 +1,61 @@
+{
+ "ficha": {
+  "caso": 3,
+  "sexo": "feminino",
+  "idade": 67,
+  "chegada": "ambulância do serviço de emergência (119)",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "130/80 mmHg",
+   "FC": "102 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.6 °C",
+   "SpO2": "98%"
+  }
+ },
+ "condicao": "A",
+ "perfil": "P2",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Qual é o principal motivo de a senhora ter vindo ao pronto-socorro hoje?\", \"opcoes\": [\"Dor no peito\", \"Falta de ar\", \"Fraqueza, fala enrolada ou tontura\", \"Dor em outra parte do corpo ou queda/trauma\"]}, {\"id\": \"Q2\", \"pergunta\": \"Há quanto tempo os sintomas começaram?\", \"opcoes\": [\"Menos de 1 hora\", \"Entre 1 e 6 horas\", \"Entre 6 e 24 horas\", \"Mais de 1 dia\"]}, {\"id\": \"Q3\", \"pergunta\": \"De 0 a 10, qual é a intensidade da sua dor ou do desconforto agora?\", \"opcoes\": [\"Nenhum (0)\", \"Leve (1 a 3)\", \"Moderado (4 a 6)\", \"Intenso (7 a 10)\"]}, {\"id\": \"Q4\", \"pergunta\": \"Neste momento, a senhora está com algum destes sinais?\", \"opcoes\": [\"Suor frio ou sensação de desmaio\", \"Vômitos ou sangramento\", \"Perda de força ou dormência de um lado do corpo\", \"Nenhum desses\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Qual é o principal motivo de a senhora ter vindo ao pronto-socorro hoje?  [Dor no peito | Falta de ar | Fraqueza, fala enrolada ou tontura | Dor em outra parte do corpo ou queda/trauma | Outro]\nQ2: Há quanto tempo os sintomas começaram?  [Menos de 1 hora | Entre 1 e 6 horas | Entre 6 e 24 horas | Mais de 1 dia | Outro]\nQ3: De 0 a 10, qual é a intensidade da sua dor ou do desconforto agora?  [Nenhum (0) | Leve (1 a 3) | Moderado (4 a 6) | Intenso (7 a 10) | Outro]\nQ4: Neste momento, a senhora está com algum destes sinais?  [Suor frio ou sensação de desmaio | Vômitos ou sangramento | Perda de força ou dormência de um lado do corpo | Nenhum desses | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Dor em outra parte do corpo ou queda/trauma\nQ2: Outro — não sei direito\nQ3: Outro — dói pouquinho\nQ4: Nenhum desses"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"Onde a senhora sente a dor ou onde se machucou?\", \"opcoes\": [\"Cabeça ou pescoço\", \"Barriga ou costas\", \"Braço, perna, quadril ou outra articulação\", \"Não sei dizer\"]}, {\"id\": \"Q6\", \"pergunta\": \"A senhora sofreu uma queda ou batida hoje?\", \"opcoes\": [\"Sim, bati a cabeça\", \"Sim, mas não bati a cabeça\", \"Não houve queda nem batida\", \"Não lembro\"]}, {\"id\": \"Q7\", \"pergunta\": \"A senhora toma remédio para afinar o sangue (anticoagulante, AAS, clopidogrel)?\", \"opcoes\": [\"Sim\", \"Não\", \"Não sei\"]}, {\"id\": \"Q8\", \"pergunta\": \"A senhora consegue andar ou mexer a parte do corpo que dói?\", \"opcoes\": [\"Sim, normalmente\", \"Sim, mas com dificuldade\", \"Não consigo\", \"Outro\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: Onde a senhora sente a dor ou onde se machucou?  [Cabeça ou pescoço | Barriga ou costas | Braço, perna, quadril ou outra articulação | Não sei dizer | Outro]\nQ6: A senhora sofreu uma queda ou batida hoje?  [Sim, bati a cabeça | Sim, mas não bati a cabeça | Não houve queda nem batida | Não lembro | Outro]\nQ7: A senhora toma remédio para afinar o sangue (anticoagulante, AAS, clopidogrel)?  [Sim | Não | Não sei | Outro]\nQ8: A senhora consegue andar ou mexer a parte do corpo que dói?  [Sim, normalmente | Sim, mas com dificuldade | Não consigo | Outro | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Braço, perna, quadril ou outra articulação\nQ6: Outro — não sei direito, só sei que machuquei o braço\nQ7: Não\nQ8: Sim, normalmente"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 4, \"fator_decisivo\": \"Lesão no braço com dor leve, movimenta normalmente, sem anticoagulante, sem sinais de alarme e sinais vitais estáveis (FC 102 levemente elevada, SpO2 98%)\", \"justificativa\": \"Paciente alerta, hemodinamicamente estável, com trauma isolado de membro superior e dor leve, compatível com menos urgente.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 4,
+  "fator_decisivo": "Lesão no braço com dor leve, movimenta normalmente, sem anticoagulante, sem sinais de alarme e sinais vitais estáveis (FC 102 levemente elevada, SpO2 98%)",
+  "justificativa": "Paciente alerta, hemodinamicamente estável, com trauma isolado de membro superior e dor leve, compatível com menos urgente."
+ },
+ "gabarito": {
+  "KTAS_especialista": 5,
+  "KTAS_enfermeiro": 4,
+  "erro_enfermeiro": "supertriagem",
+  "motivo_erro": "4",
+  "linha_base": 3
+ }
+}

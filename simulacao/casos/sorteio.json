@@ -1,0 +1,21 @@
+{
+  "semente": 20261212,
+  "por_nivel": 9,
+  "elegiveis": {
+    "1": 2,
+    "2": 196,
+    "3": 480,
+    "4": 454,
+    "5": 72
+  },
+  "excluidos": {
+    "dor sem nota": 3,
+    "responde só à dor ou inconsciente": 41,
+    "SBP ausente": 13,
+    "Age implausível": 2,
+    "SBP implausível": 1,
+    "DBP ausente": 2,
+    "saturação implausível": 1
+  },
+  "sorteados": 38
+}

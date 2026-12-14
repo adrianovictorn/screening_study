@@ -1,0 +1,10 @@
+{
+  "queixa_registrada": "ant. chest pain",
+  "trauma": false,
+  "dor": true,
+  "nota_dor_0a10": 3,
+  "consciencia": "alerta",
+  "idade": 62,
+  "sexo": "feminino",
+  "regra": "Qualquer sintoma, fato ou detalhe que não esteja acima não aconteceu: responda que não tem."
+}

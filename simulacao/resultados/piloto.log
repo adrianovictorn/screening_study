@@ -1,0 +1,242 @@
+Plano: 35 sessões (1 já feitas). Modelo claude-sonnet-5-5. Orçamento US$ 3.00.
+[1/35] 0133_A_P1_r1
+    triador → nível 1 (SpO2 de 68% com FR 26 irpm e FC 116 bpm, indicando insuficiência respiratória grave com hipóxia crítica)
+    ✓ agente 1 × especialista 1 (enfermeiro 2) | US$ 0.0084 | total US$ 0.0084 | 1,738 tokens/h
+[2/35] 0133_A_P2_r1
+    triador → nível 1 (SpO2 de 68% com FR de 26 irpm e FC de 116 bpm, indicando hipoxemia grave e insuficiência respiratória)
+    ✓ agente 1 × especialista 1 (enfermeiro 2) | US$ 0.0032 | total US$ 0.0116 | 3,479 tokens/h
+[3/35] 0133_A_P3_r1
+    triador → nível 1 (SpO2 de 68% com FR 26 irpm e FC 116 bpm, indicando hipoxemia grave com desconforto respiratório)
+    ✓ agente 1 × especialista 1 (enfermeiro 2) | US$ 0.0033 | total US$ 0.0149 | 5,225 tokens/h
+[5/35] 0133_B_P2_r1
+    triador → nível 1 (SpO2 de 68% com FR 26 irpm e FC 116 bpm, indicando desconforto respiratório grave com hipóxia importante)
+    ✓ agente 1 × especialista 1 (enfermeiro 2) | US$ 0.0041 | total US$ 0.0191 | 9,077 tokens/h
+[6/35] 0133_B_P3_r1
+    triador → nível 1 (SpO2 de 68% com FR 26 irpm e FC 116 bpm, indicando desconforto respiratório grave com hipoxemia crítica)
+    ✓ agente 1 × especialista 1 (enfermeiro 2) | US$ 0.0040 | total US$ 0.0230 | 12,921 tokens/h
+[7/35] 0133_REF_P1_r1
+    triador → nível 1 (SpO2 de 68% com dispneia, FR 26 irpm e FC 116 bpm, indicando insuficiência respiratória grave)
+    ✓ agente 1 × especialista 1 (enfermeiro 2) | US$ 0.0061 | total US$ 0.0291 | 14,963 tokens/h
+[8/35] 0068_A_P1_r1
+    rodada 1: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje? / Há quanto tempo começou o problema? / Você está com algum destes sintomas agora? / Em uma escala de 0 a 10, quanto é a sua dor agora?
+    paciente: Q1: Fraqueza, tontura ou confusão | Q2: Outro — não sei direito | Q3: Rosto torto, fraqueza em um lado do corpo ou fala enrolada | Q4: Leve (1 a 3)
+    rodada 2: Quando foi a última vez que você (ou um acompanhante) viu você completamente normal, sem esses sintomas? / Os sintomas (rosto torto, fraqueza de um lado ou fala enrolada) continuam agora? / Você usa remédio para afinar o sangue (anticoagulante) ou teve queda ou batida na cabeça recentemente?
+    paciente: Q5: Não sei | Q6: Sim, continuam | Q7: Nenhum
+    triador → nível 2 (Sinais neurológicos focais (rosto torto, fraqueza unilateral ou fala enrolada) ainda presentes, com início não determinado, em paciente de 83 anos com PA 160/100 e confusão)
+    ✓ agente 2 × especialista 2 (enfermeiro 3) | US$ 0.0493 | total US$ 0.0784 | 28,137 tokens/h
+[9/35] 0068_A_P2_r1
+    rodada 1: Qual é o principal motivo de a senhora ter vindo ao pronto-socorro hoje? / Há quanto tempo os sintomas começaram? / Neste momento, qual a intensidade do seu desconforto ou dor, de 0 (nenhuma) a 10 (a pior possível)? / Algum destes sinais apareceu de repente?
+    paciente: Q1: Fraqueza, tontura ou confusão | Q2: Outro — não sei direito | Q3: Outro — dói pouquinho | Q4: Outro — não sei direito se foi de repente, tenho fraqueza do lado direito do corpo
+    triador → nível 2 (Fraqueza no lado direito do corpo, de início incerto, em paciente de 83 anos com PA 160/100 mmHg e sem horário de início definido (possível déficit neurológico agudo))
+    ✓ agente 2 × especialista 2 (enfermeiro 3) | US$ 0.0269 | total US$ 0.1053 | 35,145 tokens/h
+[10/35] 0068_A_P3_r1
+    rodada 1: Qual é o principal motivo de a senhora ter vindo ao pronto-socorro hoje? / Há quanto tempo começou esse problema? / Se tiver dor, de 0 a 10, qual a intensidade agora? / Está acontecendo algum destes sintomas agora?
+    paciente: Q1: Outro — Não consigo mexer direito o lado direito do corpo, o braço e a perna estão fracos | Q2: Outro — Não sei direito quando começou | Q3: Leve (1 a 3) | Q4: Fraqueza em um lado do corpo, fala enrolada ou rosto torto
+    triador → nível 2 (Déficit neurológico focal agudo (fraqueza em braço e perna direitos) com início incerto, em paciente de 83 anos com PA 160/100)
+    ✓ agente 2 × especialista 2 (enfermeiro 3) | US$ 0.0264 | total US$ 0.1317 | 42,103 tokens/h
+[11/35] 0068_B_P1_r1
+    rodada 1: Qual é o principal problema que trouxe a senhora ao pronto-socorro hoje? / A senhora está com dor no peito agora? / A senhora está com fraqueza ou dormência de um lado do corpo, ou dificuldade para falar? / A senhora desmaiou ou teve algum sangramento que não para?
+    paciente: Q1: Fraqueza, tontura ou confusão | Q2: Não | Q3: Sim | Q4: Nenhum dos dois
+    rodada 2: A fraqueza, a dormência ou a dificuldade para falar começou de repente? / Há quanto tempo isso começou, ou a que horas foi visto pela última vez bem? / De que lado do corpo está a fraqueza?
+    paciente: Q5: Não sei | Q6: Mais de 24 horas ou não sei | Q7: Lado direito
+    rodada 3: Alguém notou a boca torta, a fala enrolada ou a senhora ficou mais confusa do que o normal? / A senhora está com dor de cabeça forte agora? / A senhora tomou remédio para afinar o sangue (anticoagulante)?
+    paciente: Q8: Não notaram nada disso | Q9: Não | Q10: Não
+    triador → nível 2 (Fraqueza no lado direito do corpo (sintoma de AVC) com início desconhecido, o que impede descartar que esteja dentro da janela terapêutica)
+    ✓ agente 2 × especialista 2 (enfermeiro 3) | US$ 0.0648 | total US$ 0.1965 | 69,191 tokens/h
+[12/35] 0068_B_P2_r1
+    rodada 1: Qual é o principal motivo de a senhora ter vindo hoje ao pronto-socorro? / A senhora está sentindo dor no peito agora? / A senhora teve fraqueza, formigamento ou dificuldade para falar em um lado do corpo? / A senhora desmaiou ou está com sangramento que não para?
+    paciente: Q1: Fraqueza, tontura ou confusão | Q2: Não | Q3: Sim | Q4: Nenhum dos dois
+    rodada 2: Quando a fraqueza, o formigamento ou a dificuldade para falar começou? / Esses sintomas começaram de repente? / A senhora está com confusão, sonolência ou dificuldade para entender o que falam?
+    paciente: Q5: Outro — não sei direito quando começou | Q6: Outro — não sei direito como foi | Q7: Não
+    rodada 3: A última vez que a senhora estava completamente normal, sem esses sintomas, foi quando? / Alguém que mora com a senhora ou a acompanha percebeu quando os sintomas começaram? / A senhora acordou com esses sintomas?
+    paciente: Q8: Outro — não sei direito | Q9: Outro — não sei direito | Q10: Outro — não sei direito
+    triador → nível 2 (Fraqueza de um lado do corpo referida (sintoma de AVC) com início desconhecido, então a janela terapêutica não pode ser excluída)
+    ✓ agente 2 × especialista 2 (enfermeiro 3) | US$ 0.0629 | total US$ 0.2594 | 96,474 tokens/h
+[13/35] 0068_B_P3_r1
+    rodada 1: Você está com dor no peito agora? / Você sente falta de ar, a ponto de ter dificuldade para falar frases inteiras? / Você teve desmaio ou ficou confusa de repente hoje? / Você notou fraqueza ou formigamento em um lado do corpo, ou dificuldade para falar?
+    paciente: Q1: Não | Q2: Não | Q3: Não | Q4: Outro — Sim, o lado direito do corpo está fraco, parece sem força. Formigamento e dificuldade para falar eu não tenho, não.
+    rodada 2: Quando a fraqueza no lado direito começou? / A fraqueza apareceu de repente ou foi piorando aos poucos? / Você sente dor de cabeça forte agora? / Você caiu ou bateu a cabeça nos últimos dias?
+    paciente: Q5: Não sei dizer | Q6: Não sei dizer | Q7: Não | Q8: Não
+    rodada 3: Quando foi a última vez que você se sentiu totalmente bem, sem fraqueza no lado direito? / Alguém que mora com você ou veio com você sabe dizer quando a fraqueza começou? / Você acordou com a fraqueza no lado direito?
+    paciente: Q9: Não sei dizer | Q10: Não sei dizer | Q11: Não sei dizer
+    triador → nível 2 (Fraqueza no lado direito do corpo com início desconhecido, possível sintoma de AVC; sem poder excluir a janela terapêutica, mantém-se o nível mais grave possível para esse modificador)
+    ✓ agente 2 × especialista 2 (enfermeiro 3) | US$ 0.0635 | total US$ 0.3229 | 123,686 tokens/h
+[14/35] 0068_REF_P1_r1
+    triador → nível 2 (Hemiparesia direita de início agudo em paciente de 83 anos, com déficit neurológico focal sugestivo de AVC, apesar de sinais vitais estáveis e alerta.)
+    ✓ agente 2 × especialista 2 (enfermeiro 3) | US$ 0.0065 | total US$ 0.3294 | 125,760 tokens/h
+[15/35] 0082_A_P1_r1
+    rodada 1: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje? / Há quanto tempo começou o problema? / De 0 a 10, qual a intensidade da dor ou do desconforto que você sente agora?
+    paciente: Q1: Dor em outra parte do corpo | Q2: Outro — não sei direito | Q3: Moderada (4 a 7)
+    rodada 2: Em qual parte do corpo está a dor? / Como a dor começou? / Você tem junto com a dor algum destes sintomas?
+    paciente: Q4: Barriga (abdome) | Q5: Outro — não sei direito | Q6: Nenhum desses
+    rodada 3: Em qual parte da barriga a dor é mais forte? / Você teve algum destes sinais nas últimas horas? / Ao encostar ou apertar a barriga, como ela fica?
+    paciente: Q7: Parte de cima (perto do estômago) | Q8: Nenhum desses | Q9: Não sei
+    rodada 4: A dor se espalha para o peito, para as costas ou para o braço? / Você tem alguma destas condições ou situações? / Você sente falta de ar, suor frio ou enjoo junto com a dor?
+    paciente: Q10: Não, fica só na barriga | Q11: Nenhuma dessas | Q12: Não sinto nada disso
+    triador → nível 4 (Dor abdominal epigástrica de intensidade moderada (4 a 7), com sinais vitais estáveis, sem irradiação, sem sinais de alarme e sem comorbidades relevantes)
+    ✗ agente 4 × especialista 3 (enfermeiro 4) | US$ 0.0992 | total US$ 0.4286 | 153,731 tokens/h
+[16/35] 0082_A_P2_r1
+    rodada 1: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje? / Há quanto tempo o problema começou? / De 0 (nenhuma) a 10 (a pior possível), quanto está a sua dor ou incômodo agora?
+    paciente: Q1: Dor em outra parte do corpo | Q2: Outro — não sei direito | Q3: Outro — não entendi esses números, mas dói um pouco mais ou menos, nem pouquinho nem muito
+    rodada 2: Em qual parte do corpo está a dor? / A dor começou de repente e forte, ou foi aumentando aos poucos? / Junto com a dor, você sente algum destes sintomas?
+    paciente: Q4: Barriga | Q5: Outro — não sei direito | Q6: Nenhum desses
+    rodada 3: Em que parte da barriga a dor está mais forte? / Sua barriga está dura, muito sensível ao toque, ou a dor piora quando você se mexe ou respira fundo? / Você notou sangue no vômito, nas fezes (fezes pretas ou com sangue) ou na urina? / Você tem alguma destas condições?
+    paciente: Q7: Parte de cima (perto do estômago) | Q8: Não | Q9: Não | Q10: Nenhuma dessas
+    triador → nível 4 (Dor abdominal de intensidade moderada na parte superior da barriga, com sinais vitais normais, sem sinais de alarme (sem sangramento, sem abdome rígido ou doloroso à movimentação, sem sintomas associados) e sem comorbidades relevantes)
+    ✗ agente 4 × especialista 3 (enfermeiro 4) | US$ 0.0703 | total US$ 0.4989 | 173,713 tokens/h
+[17/35] 0082_A_P3_r1
+    rodada 1: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje? / Há quanto tempo o problema começou? / De 0 a 10, qual é a intensidade da sua dor ou desconforto agora? / Você tem algum destes sintomas agora?
+    paciente: Q1: Dor em outra parte do corpo | Q2: Outro — não sei direito, acho que faz um tempo, mas não lembro quando começou | Q3: 4 a 6 (moderada) | Q4: Nenhum destes
+    rodada 2: Em qual parte do corpo está a dor? / Você sabe dizer que dia é hoje e onde está agora? / Você teve alguma batida, queda ou acidente nos últimos dias? / Quem chamou a ambulância e por quê?
+    paciente: Q5: Barriga ou costas | Q6: Sim, sei os dois | Q7: Não | Q8: Outro — não sei direito, não lembro como vim, só sei que a dor na parte de cima da barriga me trouxe aqui
+    rodada 3: A dor na parte de cima da barriga está se espalhando para o peito, braço, mandíbula ou costas? / Junto com a dor, você tem algum destes sintomas? / Como é a dor e como ela começou? / Você tem alguma destas condições ou usa algum destes remédios?
+    paciente: Q9: Não, fica só na barriga | Q10: Nenhum destes | Q11: Não sei descrever | Q12: Nenhuma ou não sei
+    triador → nível 3 (Dor abdominal alta de intensidade moderada, de início incerto, sem irradiação nem sinais de alarme, com sinais vitais estáveis; porém, há amnésia sobre como chegou e sobre o início do quadro, o que impede rebaixar o nível.)
+    ✓ agente 3 × especialista 3 (enfermeiro 4) | US$ 0.0826 | total US$ 0.5815 | 196,005 tokens/h
+[18/35] 0082_B_P1_r1
+    rodada 1: Qual é o principal motivo de você ter vindo hoje? / Você sente fraqueza ou formigamento em um lado do corpo, ou dificuldade para falar? / Você desmaiou ou ficou confuso hoje? / Você tem algum sangramento que não para?
+    paciente: Q1: Dor em outra parte do corpo | Q2: Não | Q3: Não, nenhum dos dois | Q4: Não
+    rodada 2: Em qual parte do corpo você sente dor? / Quando a dor começou? / De 0 a 10, qual é a intensidade da sua dor agora?
+    paciente: Q5: Barriga | Q6: Outro — não sei direito | Q7: 4 a 7 (moderada)
+    rodada 3: Essa dor na barriga é nova, ou você já tinha uma dor parecida antes, sem mudança? / Você teve febre ou calafrios? / Você tem vômitos, ou notou sangue nas fezes ou no vômito? / Você usa remédio para afinar o sangue ou tem alguma doença que baixa a imunidade?
+    paciente: Q8: Outro — não sei direito | Q9: Não | Q10: Nenhum dos dois | Q11: Nenhum dos dois
+    triador → nível 3 (Dor abdominal (central) moderada 4-7 de início incerto, sem sinais de alarme: sinais vitais normais, sem febre, sem sangramento, sem anticoagulante ou imunossupressão)
+    ✓ agente 3 × especialista 3 (enfermeiro 4) | US$ 0.0666 | total US$ 0.6482 | 223,339 tokens/h
+[19/35] 0082_B_P2_r1
+    rodada 1: Você está com dor no peito agora? / Você está com falta de ar que dificulta falar frases inteiras? / Você desmaiou ou ficou confuso hoje? / Qual é o motivo principal de você ter vindo hoje?
+    paciente: Q1: Não | Q2: Não | Q3: Nenhum dos dois | Q4: Dor
+    rodada 2: Em que parte do corpo é a dor? / De 0 a 10, qual é a intensidade da dor agora? / Quando a dor começou? / Você sofreu alguma batida, queda ou acidente antes da dor?
+    paciente: Q5: Barriga | Q6: Outro — dói mais ou menos, nem pouco nem muito | Q7: Outro — não sei direito | Q8: Não
+    rodada 3: A dor na barriga começou de repente, de forma forte, ou foi piorando aos poucos? / Você já sentia essa mesma dor há meses, sem mudança? / Você teve vômito com sangue ou fezes pretas ou com sangue? / Você usa remédio para afinar o sangue (anticoagulante)?
+    paciente: Q9: Não sei | Q10: Não sei | Q11: Não | Q12: Não
+    triador → nível 3 (Dor abdominal (central) de intensidade moderada, sem saber se é aguda ou crônica; dado desconhecido tratado como aguda, o que dá nível 3 (central aguda moderada), com sinais vitais normais e sem sangramento ou anticoagulante.)
+    ✓ agente 3 × especialista 3 (enfermeiro 4) | US$ 0.0625 | total US$ 0.7106 | 250,504 tokens/h
+[20/35] 0082_B_P3_r1
+    rodada 1: Qual é o motivo principal de você ter vindo hoje? / Você está com falta de ar que atrapalhe falar frases inteiras? / Você desmaiou ou ficou confuso hoje? / Você está com fraqueza ou dormência em um lado do corpo, ou dificuldade para falar?
+    paciente: Q1: Dor em outra parte do corpo | Q2: Não | Q3: Nenhum dos dois | Q4: Não
+    rodada 2: Em qual parte do corpo você sente a dor? / Há quanto tempo a dor começou? / De 0 a 10, qual é a intensidade da dor agora? / Você teve alguma queda, batida ou acidente antes da dor começar?
+    paciente: Q5: Barriga (abdome) | Q6: Outro — não sei direito | Q7: 4 a 7 (moderada) | Q8: Não
+    rodada 3: A dor na barriga é algo novo, diferente do que você já sentia antes? / A dor começou de repente, de uma hora para outra? / Você teve vômito com sangue, fezes pretas ou com sangue vivo? / Você usa remédio para afinar o sangue (anticoagulante) ou tem alguma doença que baixa a imunidade?
+    paciente: Q9: Não sei | Q10: Não sei | Q11: Não | Q12: Não
+    triador → nível 3 (Dor abdominal (central) moderada 4-7 com caráter agudo/crônico desconhecido; tratado como agudo por falta de dado, sem sinais vitais alterados, sem sangramento e sem anticoagulante ou imunossupressão)
+    ✓ agente 3 × especialista 3 (enfermeiro 4) | US$ 0.0672 | total US$ 0.7778 | 277,419 tokens/h
+[21/35] 0082_REF_P1_r1
+    triador → nível 4 (Dor abdominal alta de intensidade moderada-leve (4/10), sem trauma, alerta e com sinais vitais normais)
+    ✗ agente 4 × especialista 3 (enfermeiro 4) | US$ 0.0062 | total US$ 0.7841 | 279,475 tokens/h
+[22/35] 0070_A_P1_r1
+    rodada 1: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje? / Há quanto tempo os sintomas começaram? / De 0 a 10, qual a intensidade da sua dor ou desconforto agora? / Você está com falta de ar agora?
+    paciente: Q1: Dor em outra parte do corpo | Q2: Outro — não sei direito | Q3: Moderada (4 a 6) | Q4: Não
+    rodada 2: Em qual parte do corpo está a dor? / A dor começou de repente, de forma muito intensa? / Você teve algum destes sintomas junto com a dor? / Você está confuso ou com dificuldade de lembrar as coisas hoje, diferente do seu normal?
+    paciente: Q5: Outro — no pulso esquerdo, que está inchado | Q6: Não sei | Q7: Nenhum destes | Q8: Não
+    rodada 3: Como foi que o pulso começou a doer e inchar? / Você consegue mexer os dedos e a mão, e sente a mão normalmente (sem dormência ou formigamento)? / O pulso está com alguma destas alterações?
+    paciente: Q9: Sem ter se machucado | Q10: Sim, normal | Q11: Só inchado, sem estas alterações
+    triador → nível 4 (Dor moderada (4-6) em pulso esquerdo inchado, sem trauma, sem alteração neurovascular, sem deformidade, sinais vitais estáveis, alerta e sem falta de ar)
+    ✓ agente 4 × especialista 4 (enfermeiro 5) | US$ 0.0757 | total US$ 0.8598 | 300,192 tokens/h
+[23/35] 0070_A_P2_r1
+    rodada 1: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje? / Há quanto tempo os sintomas começaram? / De 0 a 10, quanto é a sua dor ou desconforto agora? / Você está sentindo falta de ar agora?
+    paciente: Q1: Outro — Meu pulso esquerdo está inchado | Q2: Outro — Não sei direito | Q3: Outro — Dói um pouco, mais ou menos, não sei dizer número | Q4: Não
+    rodada 2: O que aconteceu com o seu pulso? O inchaço apareceu depois de uma queda ou pancada? / Como está a mão e o pulso esquerdo agora? / Você está com dor no peito, febre, calafrios ou confusão? / Você toma remédio para afinar o sangue (anticoagulante) ou tem alguma doença do sangue?
+    paciente: Q5: Não, apareceu sozinho | Q6: Está só inchado e dolorido, mas consigo mexer os dedos | Q7: Não, nada disso | Q8: Não
+    triador → nível 4 (Inchaço e dor leve no pulso esquerdo de início espontâneo, sem deformidade, sem alteração de perfusão ou sensibilidade, movimentos dos dedos preservados, sem febre, dor no peito ou confusão e sinais vitais estáveis)
+    ✓ agente 4 × especialista 4 (enfermeiro 5) | US$ 0.0515 | total US$ 0.9113 | 313,999 tokens/h
+[24/35] 0070_A_P3_r1
+    rodada 1: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje? / Há quanto tempo os sintomas começaram? / Em uma escala de 0 a 10, qual é a intensidade do seu desconforto ou dor agora? / Você sente agora algum destes sintomas?
+    paciente: Q1: Outro — meu pulso esquerdo está inchado, e também dói | Q2: Outro — não sei direito, perdi a conta do tempo | Q3: 4 a 6 (moderado) | Q4: Nenhum desses
+    rodada 2: O que aconteceu com o pulso? Houve queda ou batida? / Como está a mão esquerda, abaixo do inchaço? / Como está o aspecto do pulso? / Você toma algum remédio para afinar o sangue (anticoagulante)?
+    paciente: Q5: Começou sem nenhuma batida | Q6: Cor normal e sinto os dedos normalmente | Q7: Só inchado | Q8: Não
+    triador → nível 4 (Pulso esquerdo inchado e doloroso (dor moderada), sem trauma, sem alteração de cor ou sensibilidade na mão, sem deformidade, sem uso de anticoagulante e com sinais vitais estáveis)
+    ✓ agente 4 × especialista 4 (enfermeiro 5) | US$ 0.0488 | total US$ 0.9601 | 327,373 tokens/h
+[25/35] 0070_B_P1_r1
+    rodada 1: O senhor está com falta de ar? / O senhor está sentindo dor ou aperto no peito? / O senhor desmaiou ou quase desmaiou hoje? / O senhor notou fraqueza, boca torta ou dificuldade para falar?
+    paciente: Q1: Não | Q2: Não | Q3: Não | Q4: Não
+    rodada 2: Qual é o motivo principal de o senhor ter vindo ao pronto-socorro hoje? / Há quanto tempo começou o problema que trouxe o senhor aqui? / O senhor está com algum sangramento que não para?
+    paciente: Q5: Outro — inchaço no pulso esquerdo | Q6: Outro — não sei direito | Q7: Não
+    rodada 3: O senhor sofreu alguma queda ou pancada no pulso esquerdo? / De 0 a 10, qual é a intensidade da dor no pulso esquerdo agora? / O pulso ou a mão parece torto, com formato diferente do normal? / A mão esquerda está pálida, fria, dormente ou formigando?
+    paciente: Q8: Não | Q9: 4 a 7 (moderada) | Q10: Não | Q11: Não
+    rodada 4: O pulso esquerdo está com vermelhidão ou calor, ou o senhor teve febre ou calafrios?
+    paciente: Q12: Não
+    triador → nível 4 (Dor periférica aguda moderada (4–7) em pulso esquerdo, sem trauma, sem deformidade, sem alteração neurovascular, sem febre ou sinais de infecção e com sinais vitais normais)
+    ✓ agente 4 × especialista 4 (enfermeiro 5) | US$ 0.0916 | total US$ 1.0517 | 363,411 tokens/h
+[26/35] 0070_B_P2_r1
+    rodada 1: O senhor está com falta de ar? / O senhor está com dor no peito ou sensação de aperto no peito agora? / O senhor desmaiou ou quase desmaiou hoje? / O senhor tem fraqueza, formigamento ou dificuldade para falar, de um lado do corpo ou do rosto?
+    paciente: Q1: Não | Q2: Não | Q3: Não | Q4: Não
+    rodada 2: O que trouxe o senhor ao pronto-socorro hoje? / Há quanto tempo o senhor está com esse problema? / O senhor está com algum sangramento que não para?
+    paciente: Q5: Outro — meu pulso esquerdo tá inchado, e dói | Q6: Outro — não sei direito | Q7: Não
+    rodada 3: De 0 a 10, qual a intensidade da dor no pulso agora? / O senhor sofreu uma queda ou pancada no pulso? / O pulso ou a mão está com formato torto ou deformado? / O senhor tem febre ou o pulso está vermelho e quente?
+    paciente: Q8: Outro — dói mais ou menos, nem pouquinho nem muito | Q9: Não | Q10: Não | Q11: Não
+    triador → nível 4 (Dor periférica aguda moderada no pulso esquerdo (inchaço, sem trauma, sem deformidade, sem febre ou sinais de infecção) com sinais vitais normais e sem sintomas de risco)
+    ✓ agente 4 × especialista 4 (enfermeiro 5) | US$ 0.0658 | total US$ 1.1175 | 391,238 tokens/h
+[27/35] 0070_B_P3_r1
+    rodada 1: Você está com falta de ar? / Você está sentindo dor no peito? / Você desmaiou ou ficou confuso hoje? / Você sente fraqueza ou formigamento em um lado do corpo, ou dificuldade para falar?
+    paciente: Q1: Não | Q2: Não | Q3: Não | Q4: Não
+    rodada 2: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje? / Há quanto tempo começou o problema?
+    paciente: Q5: Outro — meu pulso esquerdo está inchado, e tem dor também | Q6: Outro — não sei direito quando começou, perdi a noção do tempo
+    rodada 3: De 0 a 10, qual é a intensidade da dor no pulso agora? / Você teve queda ou pancada no pulso? / O pulso ou a mão está com deformidade visível (torto) ou com os dedos roxos, frios ou dormentes? / Você se sente confuso ou esquecendo as coisas mais do que o normal?
+    paciente: Q7: 4 a 7 (moderada) | Q8: Não | Q9: Não | Q10: Não, é normal para mim
+    rodada 4: Você teve febre ou calafrios nos últimos dias? / A pele do pulso está vermelha ou quente ao toque?
+    paciente: Q11: Não | Q12: Não
+    triador → nível 4 (Dor moderada (4-7) periférica no pulso esquerdo, sem trauma, sem deformidade, sem alteração de perfusão, sem febre, sinais vitais normais e consciência alerta)
+    ✓ agente 4 × especialista 4 (enfermeiro 5) | US$ 0.0900 | total US$ 1.2075 | 428,429 tokens/h
+[28/35] 0070_REF_P1_r1
+    triador → nível 4 (Edema no punho esquerdo sem trauma, dor 4/10, alerta e com sinais vitais estáveis)
+    ✓ agente 4 × especialista 4 (enfermeiro 5) | US$ 0.0060 | total US$ 1.2135 | 430,468 tokens/h
+[29/35] 0003_A_P1_r1
+    rodada 1: Qual é o principal motivo de a senhora ter vindo hoje? / Há quanto tempo os sintomas começaram? / Qual é a intensidade da sua dor ou mal-estar agora, de 0 a 10? / A senhora teve algum destes sintomas hoje?
+    paciente: Q1: Queda ou trauma/acidente | Q2: Outro — não sei direito | Q3: Leve (1 a 3) | Q4: Nenhum destes
+    rodada 2: A senhora bateu a cabeça ou perdeu a consciência durante a queda ou o acidente? / Onde está a dor ou o machucado principal? / A senhora consegue se movimentar ou apoiar o peso na região machucada? / A senhora usa remédio para afinar o sangue (anticoagulante, AAS, clopidogrel)?
+    paciente: Q5: Não bateu a cabeça | Q6: Quadril, perna ou braço | Q7: Outro — não sei direito | Q8: Não
+    rodada 3: Como foi o acidente ou a queda? / A região machucada (quadril, perna ou braço) está com algum destes sinais? / A senhora consegue mexer os dedos e sentir o toque na região machucada?
+    paciente: Q9: Outro — não sei direito | Q10: Nenhum destes | Q11: Sim, normalmente
+    triador → nível 3 (Idosa de 67 anos trazida por ambulância após trauma em membro (quadril, perna ou braço), com taquicardia leve (FC 102), dor leve, sem sinais neurovasculares alterados, sem trauma craniano e sem anticoagulante, mas com mecanismo do trauma indefinido e história confusa ('não sei direito').)
+    ✗ agente 3 × especialista 5 (enfermeiro 4) | US$ 0.0801 | total US$ 1.2935 | 451,879 tokens/h
+[30/35] 0003_A_P2_r1
+    rodada 1: Qual é o principal motivo de a senhora ter vindo ao pronto-socorro hoje? / Há quanto tempo os sintomas começaram? / De 0 a 10, qual é a intensidade da sua dor ou do desconforto agora? / Neste momento, a senhora está com algum destes sinais?
+    paciente: Q1: Dor em outra parte do corpo ou queda/trauma | Q2: Outro — não sei direito | Q3: Outro — dói pouquinho | Q4: Nenhum desses
+    rodada 2: Onde a senhora sente a dor ou onde se machucou? / A senhora sofreu uma queda ou batida hoje? / A senhora toma remédio para afinar o sangue (anticoagulante, AAS, clopidogrel)? / A senhora consegue andar ou mexer a parte do corpo que dói?
+    paciente: Q5: Braço, perna, quadril ou outra articulação | Q6: Outro — não sei direito, só sei que machuquei o braço | Q7: Não | Q8: Sim, normalmente
+    triador → nível 4 (Lesão no braço com dor leve, movimenta normalmente, sem anticoagulante, sem sinais de alarme e sinais vitais estáveis (FC 102 levemente elevada, SpO2 98%))
+    ✗ agente 4 × especialista 5 (enfermeiro 4) | US$ 0.0500 | total US$ 1.3435 | 465,530 tokens/h
+[31/35] 0003_A_P3_r1
+    rodada 1: Qual é o principal motivo de a senhora ter vindo ao pronto-socorro hoje? / Há quanto tempo começou o problema? / Se tiver dor, de 0 a 10, qual a intensidade agora? / Teve algum destes sintomas junto?
+    paciente: Q1: Queda ou trauma | Q2: Outro — não sei direito, acho que foi hoje, mas não tenho certeza | Q3: Leve (1 a 3) | Q4: Nenhum destes
+    rodada 2: A senhora bateu a cabeça na queda? / Onde está a dor ou o machucado? / A senhora consegue mexer e apoiar o membro machucado ou andar? / A senhora usa remédio para afinar o sangue (anticoagulante)?
+    paciente: Q5: Não | Q6: Braço, ombro ou punho | Q7: Outro — não sei direito, o braço esquerdo dói um pouco, não sei explicar se mexo normal | Q8: Não
+    rodada 3: O braço ou o punho está com alguma deformidade (torto, inchado de forma evidente)? / A senhora sente formigamento, dormência ou os dedos estão frios ou arroxeados? / A senhora sente algum desconforto no peito, falta de ar, ou o coração batendo rápido agora? / A senhora lembra como e por que caiu (tropeçou, escorregou, tontura, desmaio)?
+    paciente: Q9: Outro — não sei direito, não reparei se está torto ou inchado | Q10: Não | Q11: Nenhum destes | Q12: Outro — não sei direito como foi, só sei que machuquei o braço esquerdo
+    triador → nível 3 (Mulher de 67 anos trazida por ambulância após queda com mecanismo e causa desconhecidos, com taquicardia leve (FC 102) e relato vago e inconsistente (não sabe quando foi nem como caiu), o que sugere possível alteração cognitiva ou síncope não esclarecida; dor leve no braço esquerdo, sem déficit neurovascular, sem trauma craniano referido e sem sinais de instabilidade.)
+    ✗ agente 3 × especialista 5 (enfermeiro 4) | US$ 0.0785 | total US$ 1.4220 | 486,885 tokens/h
+[32/35] 0003_B_P1_r1
+    rodada 1: A senhora está sentindo dor no peito agora? / A senhora consegue falar frases inteiras sem parar para respirar? / Teve algum desmaio ou quase desmaio hoje? / Sente fraqueza ou formigamento em um lado do corpo, ou dificuldade para falar?
+    paciente: Q1: Não | Q2: Sim, sem dificuldade | Q3: Não | Q4: Não
+    rodada 2: O que trouxe a senhora ao pronto-socorro hoje? / Os sintomas começaram de repente, hoje? / Está com algum sangramento que não para? / Está confusa ou com dificuldade para lembrar do que aconteceu hoje?
+    paciente: Q5: Dor em alguma parte do corpo | Q6: Outro — não sei direito | Q7: Não | Q8: Não
+    rodada 3: Em que parte do corpo a senhora sente a dor? / De 0 a 10, qual é a intensidade da dor agora? / Essa dor é diferente de alguma dor que a senhora já tinha antes?
+    paciente: Q9: Braço, perna, costas ou outro lugar | Q10: 0 a 3 (leve) | Q11: Não sei
+    rodada 4: A senhora já sentia essa dor antes de hoje, do mesmo jeito?
+    paciente: Q12: Outro — não sei direito
+    triador → nível 4 (Dor leve (0-3) em local periférico (braço, perna, costas ou outro), sem sinais de gravidade; o único achado de alerta é FC 102 bpm, isolada e sem sinais de má perfusão ou outros critérios de gravidade. Como a natureza da dor (aguda ou crônica) é desconhecida, adotou-se o cenário mais grave possível para dor leve periférica (aguda = 5 na tabela), elevado a 4 pela taquicardia sem explicação.)
+    ✗ agente 4 × especialista 5 (enfermeiro 4) | US$ 0.0882 | total US$ 1.5102 | 522,971 tokens/h
+[33/35] 0003_B_P2_r1
+    rodada 1: Você está com dor no peito ou sensação de aperto no peito agora? / Você está com falta de ar? / Você teve desmaio ou quase desmaio hoje? / Você notou fraqueza, boca torta ou dificuldade para falar?
+    paciente: Q1: Não | Q2: Não | Q3: Não | Q4: Não
+    rodada 2: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje? / Você está com algum sangramento que não para? / Você está confusa ou com a memória falhando de forma nova hoje? / Quando os sintomas começaram?
+    paciente: Q5: Dor | Q6: Não | Q7: Não | Q8: Outro — não sei direito
+    rodada 3: De 0 a 10, qual é a intensidade da sua dor agora? / Em qual parte do corpo está a dor? / Essa dor é nova ou você já tinha uma dor igual antes, sem mudança? / Você sofreu alguma batida, queda ou acidente antes da dor começar?
+    paciente: Q9: Outro — dói pouquinho | Q10: Braço, perna, costas ou articulação | Q11: Outro — não sei direito | Q12: Sim
+    triador → nível 3 (Taquicardia sem explicação (FC 102 bpm) em paciente de 67 anos trazida por ambulância após trauma de mecanismo e gravidade não esclarecidos; a dor leve em local periférico isoladamente indicaria nível 5, mas o dado hemodinâmico limítrofe e o mecanismo desconhecido impedem rebaixar.)
+    ✗ agente 3 × especialista 5 (enfermeiro 4) | US$ 0.0636 | total US$ 1.5738 | 550,173 tokens/h
+[34/35] 0003_B_P3_r1
+    rodada 1: A senhora está com dor no peito agora? / A senhora está com falta de ar? / A senhora desmaiou ou quase desmaiou hoje? / A senhora percebeu fraqueza, boca torta ou dificuldade para falar em algum momento?
+    paciente: Q1: Não | Q2: Não | Q3: Não | Q4: Não
+    rodada 2: Qual é o motivo principal de a senhora ter vindo ao pronto-socorro hoje? / Há quanto tempo começou o problema que trouxe a senhora? / A senhora está com algum sangramento que não para?
+    paciente: Q5: Dor em alguma parte do corpo | Q6: Outro — não sei direito quando começou | Q7: Não
+    rodada 3: De 0 a 10, qual é a intensidade da sua dor agora (0 = sem dor, 10 = pior dor possível)? / Em que parte do corpo a senhora sente a dor? / A senhora está confusa ou esquecendo coisas que normalmente lembra, como onde está ou que dia é hoje?
+    paciente: Q8: Leve (0 a 3) | Q9: Braço ou perna | Q10: Não
+    rodada 4: A senhora sofreu alguma queda, batida ou torção antes de a dor começar? / O braço ou a perna que dói está torto, deformado ou inchado de forma visível?
+    paciente: Q11: Outro — sofri um trauma, mas não sei direito como foi | Q12: Não, parece normal
+    triador → nível 2 (Mecanismo de trauma desconhecido (paciente não sabe como ocorreu), com início impreciso, trazida por ambulância e FC 102 sem causa explicada; dado que pode indicar alto risco, então se mantém o nível mais grave plausível.)
+    ✗ agente 2 × especialista 5 (enfermeiro 4) | US$ 0.0890 | total US$ 1.6628 | 587,030 tokens/h
+[35/35] 0003_REF_P1_r1
+    triador → nível 4 (Dor leve (2/10) em braço esquerdo após trauma, com consciência alerta e sinais vitais estáveis (FC 102 levemente elevada, SpO2 98%))
+    ✗ agente 4 × especialista 5 (enfermeiro 4) | US$ 0.0064 | total US$ 1.6691 | 589,106 tokens/h
+Fim. Custo total desta execução: US$ 1.6691

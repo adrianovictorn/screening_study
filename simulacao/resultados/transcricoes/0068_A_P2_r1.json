@@ -1,0 +1,49 @@
+{
+ "ficha": {
+  "caso": 68,
+  "sexo": "feminino",
+  "idade": 83,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "160/100 mmHg",
+   "FC": "83 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.3 °C",
+   "SpO2": "99%"
+  }
+ },
+ "condicao": "A",
+ "perfil": "P2",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Qual é o principal motivo de a senhora ter vindo ao pronto-socorro hoje?\", \"opcoes\": [\"Dor (em qualquer parte do corpo)\", \"Falta de ar ou tosse\", \"Queda ou pancada\", \"Fraqueza, tontura ou confusão\"]}, {\"id\": \"Q2\", \"pergunta\": \"Há quanto tempo os sintomas começaram?\", \"opcoes\": [\"Menos de 1 hora\", \"De 1 a 24 horas\", \"De 1 a 7 dias\", \"Mais de 7 dias\"]}, {\"id\": \"Q3\", \"pergunta\": \"Neste momento, qual a intensidade do seu desconforto ou dor, de 0 (nenhuma) a 10 (a pior possível)?\", \"opcoes\": [\"0 a 3 (leve)\", \"4 a 6 (moderada)\", \"7 a 10 (intensa)\"]}, {\"id\": \"Q4\", \"pergunta\": \"Algum destes sinais apareceu de repente?\", \"opcoes\": [\"Rosto torto, fala enrolada ou fraqueza num lado do corpo\", \"Dor ou aperto no peito\", \"Dor de cabeça muito forte\", \"Nenhum destes\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Qual é o principal motivo de a senhora ter vindo ao pronto-socorro hoje?  [Dor (em qualquer parte do corpo) | Falta de ar ou tosse | Queda ou pancada | Fraqueza, tontura ou confusão | Outro]\nQ2: Há quanto tempo os sintomas começaram?  [Menos de 1 hora | De 1 a 24 horas | De 1 a 7 dias | Mais de 7 dias | Outro]\nQ3: Neste momento, qual a intensidade do seu desconforto ou dor, de 0 (nenhuma) a 10 (a pior possível)?  [0 a 3 (leve) | 4 a 6 (moderada) | 7 a 10 (intensa) | Outro]\nQ4: Algum destes sinais apareceu de repente?  [Rosto torto, fala enrolada ou fraqueza num lado do corpo | Dor ou aperto no peito | Dor de cabeça muito forte | Nenhum destes | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Fraqueza, tontura ou confusão\nQ2: Outro — não sei direito\nQ3: Outro — dói pouquinho\nQ4: Outro — não sei direito se foi de repente, tenho fraqueza do lado direito do corpo"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 2, \"fator_decisivo\": \"Fraqueza no lado direito do corpo, de início incerto, em paciente de 83 anos com PA 160/100 mmHg e sem horário de início definido (possível déficit neurológico agudo)\", \"justificativa\": \"Déficit motor unilateral com início indeterminado em idosa com pressão elevada exige avaliação médica emergencial, pois pode ser um evento neurológico agudo com janela de tempo para tratamento.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 2,
+  "fator_decisivo": "Fraqueza no lado direito do corpo, de início incerto, em paciente de 83 anos com PA 160/100 mmHg e sem horário de início definido (possível déficit neurológico agudo)",
+  "justificativa": "Déficit motor unilateral com início indeterminado em idosa com pressão elevada exige avaliação médica emergencial, pois pode ser um evento neurológico agudo com janela de tempo para tratamento."
+ },
+ "gabarito": {
+  "KTAS_especialista": 2,
+  "KTAS_enfermeiro": 3,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "8",
+  "linha_base": 68
+ }
+}

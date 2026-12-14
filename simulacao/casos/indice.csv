@@ -1,0 +1,39 @@
+﻿caso;KTAS_especialista;KTAS_enfermeiro;erro_enfermeiro;queixa;idade;sexo
+133;1;2;subtriagem;dyspnea;82;masculino
+1193;1;1;correta;mental change;83;feminino
+68;2;3;subtriagem;right hemiparesis;83;feminino
+118;2;3;subtriagem;headache;32;masculino
+141;2;3;subtriagem;dyspnea;72;masculino
+215;2;2;correta;Discomfort, Chest;69;feminino
+380;2;2;correta;ant. chest pain;62;feminino
+408;2;2;correta;general weakness;72;feminino
+1056;2;2;correta;hematemesis;65;feminino
+1127;2;2;correta;dizziness;74;feminino
+1233;2;2;correta;ant. chest pain;73;masculino
+82;3;4;subtriagem;upper abdominal pain;56;masculino
+102;3;4;subtriagem;Abd. pain;80;feminino
+117;3;4;subtriagem;leg pain left;24;feminino
+522;3;3;correta;pain, abdominal;59;feminino
+731;3;3;correta;abd pain;20;feminino
+829;3;3;correta;post seizure;16;feminino
+970;3;3;correta;whirling type vertigo;51;feminino
+1064;3;3;correta;rotatory vertigo;67;feminino
+1237;3;3;correta;Vaginal Bleeding;30;feminino
+70;4;5;subtriagem;left wrist swelling;77;masculino
+138;4;5;subtriagem;weakness;60;feminino
+159;4;5;subtriagem;Catheter removal;72;feminino
+389;4;4;correta;상복부;66;feminino
+459;4;4;correta;Ankle Injury;19;feminino
+563;4;4;correta;Femur Lesion;85;masculino
+647;4;4;correta;Ankle Injury;68;feminino
+914;4;4;correta;anxiety;39;feminino
+1226;4;4;correta;abd pain;31;feminino
+3;5;4;supertriagem;arm pain, Lt;67;feminino
+9;5;4;supertriagem;LBP - Low back pain;32;masculino
+44;5;4;supertriagem;throat pain;36;masculino
+210;5;5;correta;Ankle Injury;57;masculino
+880;5;5;correta;erythematous papule;29;feminino
+1030;5;5;correta;skin rash;61;feminino
+1069;5;5;correta;Urticarial rash;67;masculino
+1119;5;5;correta;right motor weakness;73;masculino
+1121;5;5;correta;itching sensation;73;masculino

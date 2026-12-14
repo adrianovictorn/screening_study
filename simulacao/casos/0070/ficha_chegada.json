@@ -1,0 +1,14 @@
+{
+  "caso": 70,
+  "sexo": "masculino",
+  "idade": 77,
+  "chegada": "carro próprio",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+    "PA": "144/86 mmHg",
+    "FC": "81 bpm",
+    "FR": "16 irpm",
+    "temperatura": "36.8 °C",
+    "SpO2": "não medida"
+  }
+}

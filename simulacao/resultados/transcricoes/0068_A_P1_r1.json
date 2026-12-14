@@ -1,0 +1,61 @@
+{
+ "ficha": {
+  "caso": 68,
+  "sexo": "feminino",
+  "idade": 83,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "160/100 mmHg",
+   "FC": "83 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.3 °C",
+   "SpO2": "99%"
+  }
+ },
+ "condicao": "A",
+ "perfil": "P1",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?\", \"opcoes\": [\"Dor (peito, barriga, cabeça ou outra)\", \"Falta de ar ou tosse\", \"Queda ou pancada\", \"Fraqueza, tontura ou confusão\"]}, {\"id\": \"Q2\", \"pergunta\": \"Há quanto tempo começou o problema?\", \"opcoes\": [\"Menos de 1 hora\", \"Entre 1 e 24 horas\", \"Mais de 1 dia\", \"Há vários dias ou semanas\"]}, {\"id\": \"Q3\", \"pergunta\": \"Você está com algum destes sintomas agora?\", \"opcoes\": [\"Dor forte no peito\", \"Rosto torto, fraqueza em um lado do corpo ou fala enrolada\", \"Sangramento\", \"Nenhum destes\"]}, {\"id\": \"Q4\", \"pergunta\": \"Em uma escala de 0 a 10, quanto é a sua dor agora?\", \"opcoes\": [\"Sem dor (0)\", \"Leve (1 a 3)\", \"Moderada (4 a 6)\", \"Forte (7 a 10)\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?  [Dor (peito, barriga, cabeça ou outra) | Falta de ar ou tosse | Queda ou pancada | Fraqueza, tontura ou confusão | Outro]\nQ2: Há quanto tempo começou o problema?  [Menos de 1 hora | Entre 1 e 24 horas | Mais de 1 dia | Há vários dias ou semanas | Outro]\nQ3: Você está com algum destes sintomas agora?  [Dor forte no peito | Rosto torto, fraqueza em um lado do corpo ou fala enrolada | Sangramento | Nenhum destes | Outro]\nQ4: Em uma escala de 0 a 10, quanto é a sua dor agora?  [Sem dor (0) | Leve (1 a 3) | Moderada (4 a 6) | Forte (7 a 10) | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Fraqueza, tontura ou confusão\nQ2: Outro — não sei direito\nQ3: Rosto torto, fraqueza em um lado do corpo ou fala enrolada\nQ4: Leve (1 a 3)"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"Quando foi a última vez que você (ou um acompanhante) viu você completamente normal, sem esses sintomas?\", \"opcoes\": [\"Há menos de 4 horas\", \"Entre 4 e 24 horas\", \"Mais de 24 horas\", \"Não sei\"]}, {\"id\": \"Q6\", \"pergunta\": \"Os sintomas (rosto torto, fraqueza de um lado ou fala enrolada) continuam agora?\", \"opcoes\": [\"Sim, continuam\", \"Melhoraram, mas ainda há algum\", \"Passaram completamente\", \"Não sei\"]}, {\"id\": \"Q7\", \"pergunta\": \"Você usa remédio para afinar o sangue (anticoagulante) ou teve queda ou batida na cabeça recentemente?\", \"opcoes\": [\"Uso anticoagulante\", \"Bati a cabeça recentemente\", \"Os dois\", \"Nenhum\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: Quando foi a última vez que você (ou um acompanhante) viu você completamente normal, sem esses sintomas?  [Há menos de 4 horas | Entre 4 e 24 horas | Mais de 24 horas | Não sei | Outro]\nQ6: Os sintomas (rosto torto, fraqueza de um lado ou fala enrolada) continuam agora?  [Sim, continuam | Melhoraram, mas ainda há algum | Passaram completamente | Não sei | Outro]\nQ7: Você usa remédio para afinar o sangue (anticoagulante) ou teve queda ou batida na cabeça recentemente?  [Uso anticoagulante | Bati a cabeça recentemente | Os dois | Nenhum | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Não sei\nQ6: Sim, continuam\nQ7: Nenhum"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 2, \"fator_decisivo\": \"Sinais neurológicos focais (rosto torto, fraqueza unilateral ou fala enrolada) ainda presentes, com início não determinado, em paciente de 83 anos com PA 160/100 e confusão\", \"justificativa\": \"Suspeita de AVC em curso exige avaliação médica em até 15 minutos, pois o horário de início é desconhecido e a janela de tratamento pode estar correndo.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 2,
+  "fator_decisivo": "Sinais neurológicos focais (rosto torto, fraqueza unilateral ou fala enrolada) ainda presentes, com início não determinado, em paciente de 83 anos com PA 160/100 e confusão",
+  "justificativa": "Suspeita de AVC em curso exige avaliação médica em até 15 minutos, pois o horário de início é desconhecido e a janela de tratamento pode estar correndo."
+ },
+ "gabarito": {
+  "KTAS_especialista": 2,
+  "KTAS_enfermeiro": 3,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "8",
+  "linha_base": 68
+ }
+}

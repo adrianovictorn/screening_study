@@ -1,0 +1,10 @@
+{
+  "queixa_registrada": "upper abdominal pain",
+  "trauma": false,
+  "dor": true,
+  "nota_dor_0a10": 4,
+  "consciencia": "alerta",
+  "idade": 56,
+  "sexo": "masculino",
+  "regra": "Qualquer sintoma, fato ou detalhe que não esteja acima não aconteceu: responda que não tem."
+}

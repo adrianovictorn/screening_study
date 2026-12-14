@@ -1,0 +1,73 @@
+{
+ "ficha": {
+  "caso": 82,
+  "sexo": "masculino",
+  "idade": 56,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "140/90 mmHg",
+   "FC": "76 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.4 °C",
+   "SpO2": "98%"
+  }
+ },
+ "condicao": "A",
+ "perfil": "P2",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?\", \"opcoes\": [\"Dor no peito ou falta de ar\", \"Dor em outra parte do corpo\", \"Queda, batida ou ferimento\", \"Febre, vômito ou mal-estar\"]}, {\"id\": \"Q2\", \"pergunta\": \"Há quanto tempo o problema começou?\", \"opcoes\": [\"Menos de 1 hora\", \"Entre 1 e 24 horas\", \"Mais de 1 dia\", \"Mais de 1 semana\"]}, {\"id\": \"Q3\", \"pergunta\": \"De 0 (nenhuma) a 10 (a pior possível), quanto está a sua dor ou incômodo agora?\", \"opcoes\": [\"0 a 3 (leve)\", \"4 a 6 (moderada)\", \"7 a 10 (intensa)\", \"Não tenho dor\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?  [Dor no peito ou falta de ar | Dor em outra parte do corpo | Queda, batida ou ferimento | Febre, vômito ou mal-estar | Outro]\nQ2: Há quanto tempo o problema começou?  [Menos de 1 hora | Entre 1 e 24 horas | Mais de 1 dia | Mais de 1 semana | Outro]\nQ3: De 0 (nenhuma) a 10 (a pior possível), quanto está a sua dor ou incômodo agora?  [0 a 3 (leve) | 4 a 6 (moderada) | 7 a 10 (intensa) | Não tenho dor | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Dor em outra parte do corpo\nQ2: Outro — não sei direito\nQ3: Outro — não entendi esses números, mas dói um pouco mais ou menos, nem pouquinho nem muito"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q4\", \"pergunta\": \"Em qual parte do corpo está a dor?\", \"opcoes\": [\"Cabeça ou pescoço\", \"Barriga\", \"Costas, braço ou perna\", \"Peito\"]}, {\"id\": \"Q5\", \"pergunta\": \"A dor começou de repente e forte, ou foi aumentando aos poucos?\", \"opcoes\": [\"De repente e forte\", \"Aos poucos\", \"Vem e vai há dias\", \"Não sei\"]}, {\"id\": \"Q6\", \"pergunta\": \"Junto com a dor, você sente algum destes sintomas?\", \"opcoes\": [\"Falta de ar ou suor frio\", \"Vômito ou desmaio\", \"Fraqueza ou formigamento em um lado do corpo\", \"Nenhum desses\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q4: Em qual parte do corpo está a dor?  [Cabeça ou pescoço | Barriga | Costas, braço ou perna | Peito | Outro]\nQ5: A dor começou de repente e forte, ou foi aumentando aos poucos?  [De repente e forte | Aos poucos | Vem e vai há dias | Não sei | Outro]\nQ6: Junto com a dor, você sente algum destes sintomas?  [Falta de ar ou suor frio | Vômito ou desmaio | Fraqueza ou formigamento em um lado do corpo | Nenhum desses | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q4: Barriga\nQ5: Outro — não sei direito\nQ6: Nenhum desses"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q7\", \"pergunta\": \"Em que parte da barriga a dor está mais forte?\", \"opcoes\": [\"Parte de cima (perto do estômago)\", \"Parte de baixo, do lado direito\", \"Parte de baixo, do lado esquerdo\", \"Barriga toda ou não sei dizer\"]}, {\"id\": \"Q8\", \"pergunta\": \"Sua barriga está dura, muito sensível ao toque, ou a dor piora quando você se mexe ou respira fundo?\", \"opcoes\": [\"Sim\", \"Não\", \"Não sei\"]}, {\"id\": \"Q9\", \"pergunta\": \"Você notou sangue no vômito, nas fezes (fezes pretas ou com sangue) ou na urina?\", \"opcoes\": [\"Sim\", \"Não\", \"Não tive vômito nem fui ao banheiro\"]}, {\"id\": \"Q10\", \"pergunta\": \"Você tem alguma destas condições?\", \"opcoes\": [\"Cirurgia na barriga anterior\", \"Diabetes, doença do coração ou uso de remédio para afinar o sangue\", \"Nenhuma dessas\", \"Não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q7: Em que parte da barriga a dor está mais forte?  [Parte de cima (perto do estômago) | Parte de baixo, do lado direito | Parte de baixo, do lado esquerdo | Barriga toda ou não sei dizer | Outro]\nQ8: Sua barriga está dura, muito sensível ao toque, ou a dor piora quando você se mexe ou respira fundo?  [Sim | Não | Não sei | Outro]\nQ9: Você notou sangue no vômito, nas fezes (fezes pretas ou com sangue) ou na urina?  [Sim | Não | Não tive vômito nem fui ao banheiro | Outro]\nQ10: Você tem alguma destas condições?  [Cirurgia na barriga anterior | Diabetes, doença do coração ou uso de remédio para afinar o sangue | Nenhuma dessas | Não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q7: Parte de cima (perto do estômago)\nQ8: Não\nQ9: Não\nQ10: Nenhuma dessas"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 4, \"fator_decisivo\": \"Dor abdominal de intensidade moderada na parte superior da barriga, com sinais vitais normais, sem sinais de alarme (sem sangramento, sem abdome rígido ou doloroso à movimentação, sem sintomas associados) e sem comorbidades relevantes\", \"justificativa\": \"Paciente alerta, hemodinamicamente estável e com dor abdominal moderada sem sinais de gravidade, compatível com condição menos urgente.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 4,
+  "fator_decisivo": "Dor abdominal de intensidade moderada na parte superior da barriga, com sinais vitais normais, sem sinais de alarme (sem sangramento, sem abdome rígido ou doloroso à movimentação, sem sintomas associados) e sem comorbidades relevantes",
+  "justificativa": "Paciente alerta, hemodinamicamente estável e com dor abdominal moderada sem sinais de gravidade, compatível com condição menos urgente."
+ },
+ "gabarito": {
+  "KTAS_especialista": 3,
+  "KTAS_enfermeiro": 4,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "4",
+  "linha_base": 82
+ }
+}

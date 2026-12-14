@@ -1,0 +1,14 @@
+{
+  "caso": 1226,
+  "sexo": "feminino",
+  "idade": 31,
+  "chegada": "carro próprio",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+    "PA": "110/36 mmHg",
+    "FC": "100 bpm",
+    "FR": "24 irpm",
+    "temperatura": "36.5 °C",
+    "SpO2": "100%"
+  }
+}

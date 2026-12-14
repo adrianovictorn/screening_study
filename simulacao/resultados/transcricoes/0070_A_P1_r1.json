@@ -1,0 +1,73 @@
+{
+ "ficha": {
+  "caso": 70,
+  "sexo": "masculino",
+  "idade": 77,
+  "chegada": "carro próprio",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "144/86 mmHg",
+   "FC": "81 bpm",
+   "FR": "16 irpm",
+   "temperatura": "36.8 °C",
+   "SpO2": "não medida"
+  }
+ },
+ "condicao": "A",
+ "perfil": "P1",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?\", \"opcoes\": [\"Dor no peito ou falta de ar\", \"Fraqueza, fala enrolada ou tontura\", \"Dor em outra parte do corpo\", \"Ferimento ou queda\"]}, {\"id\": \"Q2\", \"pergunta\": \"Há quanto tempo os sintomas começaram?\", \"opcoes\": [\"Menos de 1 hora\", \"Entre 1 e 6 horas\", \"Entre 6 horas e 1 dia\", \"Mais de 1 dia\"]}, {\"id\": \"Q3\", \"pergunta\": \"De 0 a 10, qual a intensidade da sua dor ou desconforto agora?\", \"opcoes\": [\"Sem dor (0)\", \"Leve (1 a 3)\", \"Moderada (4 a 6)\", \"Forte (7 a 10)\"]}, {\"id\": \"Q4\", \"pergunta\": \"Você está com falta de ar agora?\", \"opcoes\": [\"Não\", \"Um pouco, ao se mexer\", \"Sim, mesmo parado\", \"Sim, e não consigo falar frases completas\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?  [Dor no peito ou falta de ar | Fraqueza, fala enrolada ou tontura | Dor em outra parte do corpo | Ferimento ou queda | Outro]\nQ2: Há quanto tempo os sintomas começaram?  [Menos de 1 hora | Entre 1 e 6 horas | Entre 6 horas e 1 dia | Mais de 1 dia | Outro]\nQ3: De 0 a 10, qual a intensidade da sua dor ou desconforto agora?  [Sem dor (0) | Leve (1 a 3) | Moderada (4 a 6) | Forte (7 a 10) | Outro]\nQ4: Você está com falta de ar agora?  [Não | Um pouco, ao se mexer | Sim, mesmo parado | Sim, e não consigo falar frases completas | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Dor em outra parte do corpo\nQ2: Outro — não sei direito\nQ3: Moderada (4 a 6)\nQ4: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"Em qual parte do corpo está a dor?\", \"opcoes\": [\"Barriga (abdome)\", \"Cabeça ou pescoço\", \"Costas, braço ou perna\", \"Outro\"]}, {\"id\": \"Q6\", \"pergunta\": \"A dor começou de repente, de forma muito intensa?\", \"opcoes\": [\"Sim, de repente\", \"Não, foi piorando aos poucos\", \"Não sei\"]}, {\"id\": \"Q7\", \"pergunta\": \"Você teve algum destes sintomas junto com a dor?\", \"opcoes\": [\"Vômitos\", \"Suor frio ou desmaio\", \"Sangramento (nas fezes, vômito ou urina)\", \"Nenhum destes\"]}, {\"id\": \"Q8\", \"pergunta\": \"Você está confuso ou com dificuldade de lembrar as coisas hoje, diferente do seu normal?\", \"opcoes\": [\"Não\", \"Um pouco\", \"Sim, bastante\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: Em qual parte do corpo está a dor?  [Barriga (abdome) | Cabeça ou pescoço | Costas, braço ou perna | Outro | Outro]\nQ6: A dor começou de repente, de forma muito intensa?  [Sim, de repente | Não, foi piorando aos poucos | Não sei | Outro]\nQ7: Você teve algum destes sintomas junto com a dor?  [Vômitos | Suor frio ou desmaio | Sangramento (nas fezes, vômito ou urina) | Nenhum destes | Outro]\nQ8: Você está confuso ou com dificuldade de lembrar as coisas hoje, diferente do seu normal?  [Não | Um pouco | Sim, bastante | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Outro — no pulso esquerdo, que está inchado\nQ6: Não sei\nQ7: Nenhum destes\nQ8: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q9\", \"pergunta\": \"Como foi que o pulso começou a doer e inchar?\", \"opcoes\": [\"Depois de uma queda ou batida\", \"Sem ter se machucado\", \"Torci ou fiz força nele\", \"Não sei\"]}, {\"id\": \"Q10\", \"pergunta\": \"Você consegue mexer os dedos e a mão, e sente a mão normalmente (sem dormência ou formigamento)?\", \"opcoes\": [\"Sim, normal\", \"Mexo, mas com muita dor\", \"Sinto dormência ou formigamento\", \"Não consigo mexer, ou a mão está fria ou arroxeada\"]}, {\"id\": \"Q11\", \"pergunta\": \"O pulso está com alguma destas alterações?\", \"opcoes\": [\"Deformado ou torto\", \"Vermelho e quente\", \"Ferida aberta ou osso aparente\", \"Só inchado, sem estas alterações\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q9: Como foi que o pulso começou a doer e inchar?  [Depois de uma queda ou batida | Sem ter se machucado | Torci ou fiz força nele | Não sei | Outro]\nQ10: Você consegue mexer os dedos e a mão, e sente a mão normalmente (sem dormência ou formigamento)?  [Sim, normal | Mexo, mas com muita dor | Sinto dormência ou formigamento | Não consigo mexer, ou a mão está fria ou arroxeada | Outro]\nQ11: O pulso está com alguma destas alterações?  [Deformado ou torto | Vermelho e quente | Ferida aberta ou osso aparente | Só inchado, sem estas alterações | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q9: Sem ter se machucado\nQ10: Sim, normal\nQ11: Só inchado, sem estas alterações"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 4, \"fator_decisivo\": \"Dor moderada (4-6) em pulso esquerdo inchado, sem trauma, sem alteração neurovascular, sem deformidade, sinais vitais estáveis, alerta e sem falta de ar\", \"justificativa\": \"Queixa localizada e estável em pulso, com dor moderada e sem sinais de gravidade, compatível com menos urgente (KTAS 4).\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 4,
+  "fator_decisivo": "Dor moderada (4-6) em pulso esquerdo inchado, sem trauma, sem alteração neurovascular, sem deformidade, sinais vitais estáveis, alerta e sem falta de ar",
+  "justificativa": "Queixa localizada e estável em pulso, com dor moderada e sem sinais de gravidade, compatível com menos urgente (KTAS 4)."
+ },
+ "gabarito": {
+  "KTAS_especialista": 4,
+  "KTAS_enfermeiro": 5,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "4",
+  "linha_base": 70
+ }
+}

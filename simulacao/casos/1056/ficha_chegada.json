@@ -1,0 +1,14 @@
+{
+  "caso": 1056,
+  "sexo": "feminino",
+  "idade": 65,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+    "PA": "130/80 mmHg",
+    "FC": "90 bpm",
+    "FR": "22 irpm",
+    "temperatura": "36.9 °C",
+    "SpO2": "97%"
+  }
+}

@@ -1,0 +1,73 @@
+{
+ "ficha": {
+  "caso": 3,
+  "sexo": "feminino",
+  "idade": 67,
+  "chegada": "ambulância do serviço de emergência (119)",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "130/80 mmHg",
+   "FC": "102 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.6 °C",
+   "SpO2": "98%"
+  }
+ },
+ "condicao": "A",
+ "perfil": "P1",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Qual é o principal motivo de a senhora ter vindo hoje?\", \"opcoes\": [\"Dor no peito ou falta de ar\", \"Fraqueza, fala enrolada ou dormência em um lado do corpo\", \"Queda ou trauma/acidente\", \"Dor de barriga, vômito ou diarreia\"]}, {\"id\": \"Q2\", \"pergunta\": \"Há quanto tempo os sintomas começaram?\", \"opcoes\": [\"Menos de 1 hora\", \"De 1 a 6 horas\", \"De 6 a 24 horas\", \"Mais de 1 dia\"]}, {\"id\": \"Q3\", \"pergunta\": \"Qual é a intensidade da sua dor ou mal-estar agora, de 0 a 10?\", \"opcoes\": [\"Sem dor (0)\", \"Leve (1 a 3)\", \"Moderada (4 a 6)\", \"Forte (7 a 10)\"]}, {\"id\": \"Q4\", \"pergunta\": \"A senhora teve algum destes sintomas hoje?\", \"opcoes\": [\"Desmaio ou quase desmaio\", \"Suor frio ou palpitações\", \"Sangramento\", \"Nenhum destes\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Qual é o principal motivo de a senhora ter vindo hoje?  [Dor no peito ou falta de ar | Fraqueza, fala enrolada ou dormência em um lado do corpo | Queda ou trauma/acidente | Dor de barriga, vômito ou diarreia | Outro]\nQ2: Há quanto tempo os sintomas começaram?  [Menos de 1 hora | De 1 a 6 horas | De 6 a 24 horas | Mais de 1 dia | Outro]\nQ3: Qual é a intensidade da sua dor ou mal-estar agora, de 0 a 10?  [Sem dor (0) | Leve (1 a 3) | Moderada (4 a 6) | Forte (7 a 10) | Outro]\nQ4: A senhora teve algum destes sintomas hoje?  [Desmaio ou quase desmaio | Suor frio ou palpitações | Sangramento | Nenhum destes | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Queda ou trauma/acidente\nQ2: Outro — não sei direito\nQ3: Leve (1 a 3)\nQ4: Nenhum destes"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"A senhora bateu a cabeça ou perdeu a consciência durante a queda ou o acidente?\", \"opcoes\": [\"Bateu a cabeça, mas não desmaiou\", \"Bateu a cabeça e desmaiou\", \"Não bateu a cabeça\", \"Não lembro\"]}, {\"id\": \"Q6\", \"pergunta\": \"Onde está a dor ou o machucado principal?\", \"opcoes\": [\"Cabeça ou pescoço\", \"Quadril, perna ou braço\", \"Costas ou barriga\", \"Peito ou costelas\"]}, {\"id\": \"Q7\", \"pergunta\": \"A senhora consegue se movimentar ou apoiar o peso na região machucada?\", \"opcoes\": [\"Consigo normalmente\", \"Consigo com dificuldade\", \"Não consigo\", \"Há deformidade ou inchaço evidente\"]}, {\"id\": \"Q8\", \"pergunta\": \"A senhora usa remédio para afinar o sangue (anticoagulante, AAS, clopidogrel)?\", \"opcoes\": [\"Sim\", \"Não\", \"Não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: A senhora bateu a cabeça ou perdeu a consciência durante a queda ou o acidente?  [Bateu a cabeça, mas não desmaiou | Bateu a cabeça e desmaiou | Não bateu a cabeça | Não lembro | Outro]\nQ6: Onde está a dor ou o machucado principal?  [Cabeça ou pescoço | Quadril, perna ou braço | Costas ou barriga | Peito ou costelas | Outro]\nQ7: A senhora consegue se movimentar ou apoiar o peso na região machucada?  [Consigo normalmente | Consigo com dificuldade | Não consigo | Há deformidade ou inchaço evidente | Outro]\nQ8: A senhora usa remédio para afinar o sangue (anticoagulante, AAS, clopidogrel)?  [Sim | Não | Não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Não bateu a cabeça\nQ6: Quadril, perna ou braço\nQ7: Outro — não sei direito\nQ8: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q9\", \"pergunta\": \"Como foi o acidente ou a queda?\", \"opcoes\": [\"Queda da própria altura (tropeção, escorregão)\", \"Queda de escada ou de lugar alto\", \"Acidente de carro, moto ou atropelamento\", \"Outro tipo de trauma\"]}, {\"id\": \"Q10\", \"pergunta\": \"A região machucada (quadril, perna ou braço) está com algum destes sinais?\", \"opcoes\": [\"Inchaço ou roxo\", \"Formigamento, dormência ou cor pálida/arroxeada\", \"Perna ou braço torto ou encurtado\", \"Nenhum destes\"]}, {\"id\": \"Q11\", \"pergunta\": \"A senhora consegue mexer os dedos e sentir o toque na região machucada?\", \"opcoes\": [\"Sim, normalmente\", \"Sinto menos que o normal\", \"Não consigo mexer ou não sinto\", \"Não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q9: Como foi o acidente ou a queda?  [Queda da própria altura (tropeção, escorregão) | Queda de escada ou de lugar alto | Acidente de carro, moto ou atropelamento | Outro tipo de trauma | Outro]\nQ10: A região machucada (quadril, perna ou braço) está com algum destes sinais?  [Inchaço ou roxo | Formigamento, dormência ou cor pálida/arroxeada | Perna ou braço torto ou encurtado | Nenhum destes | Outro]\nQ11: A senhora consegue mexer os dedos e sentir o toque na região machucada?  [Sim, normalmente | Sinto menos que o normal | Não consigo mexer ou não sinto | Não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q9: Outro — não sei direito\nQ10: Nenhum destes\nQ11: Sim, normalmente"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 3, \"fator_decisivo\": \"Idosa de 67 anos trazida por ambulância após trauma em membro (quadril, perna ou braço), com taquicardia leve (FC 102), dor leve, sem sinais neurovasculares alterados, sem trauma craniano e sem anticoagulante, mas com mecanismo do trauma indefinido e história confusa ('não sei direito').\", \"justificativa\": \"Trauma de membro com dor leve e sem déficit neurovascular seria nível 4, mas a idade, a chegada por ambulância, a FC levemente elevada e o mecanismo de trauma e a história pouco claros justificam elevar para nível 3.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 3,
+  "fator_decisivo": "Idosa de 67 anos trazida por ambulância após trauma em membro (quadril, perna ou braço), com taquicardia leve (FC 102), dor leve, sem sinais neurovasculares alterados, sem trauma craniano e sem anticoagulante, mas com mecanismo do trauma indefinido e história confusa ('não sei direito').",
+  "justificativa": "Trauma de membro com dor leve e sem déficit neurovascular seria nível 4, mas a idade, a chegada por ambulância, a FC levemente elevada e o mecanismo de trauma e a história pouco claros justificam elevar para nível 3."
+ },
+ "gabarito": {
+  "KTAS_especialista": 5,
+  "KTAS_enfermeiro": 4,
+  "erro_enfermeiro": "supertriagem",
+  "motivo_erro": "4",
+  "linha_base": 3
+ }
+}

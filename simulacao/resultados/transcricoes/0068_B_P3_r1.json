@@ -1,0 +1,73 @@
+{
+ "ficha": {
+  "caso": 68,
+  "sexo": "feminino",
+  "idade": 83,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "160/100 mmHg",
+   "FC": "83 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.3 °C",
+   "SpO2": "99%"
+  }
+ },
+ "condicao": "B",
+ "perfil": "P3",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Você está com dor no peito agora?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q2\", \"pergunta\": \"Você sente falta de ar, a ponto de ter dificuldade para falar frases inteiras?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q3\", \"pergunta\": \"Você teve desmaio ou ficou confusa de repente hoje?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q4\", \"pergunta\": \"Você notou fraqueza ou formigamento em um lado do corpo, ou dificuldade para falar?\", \"opcoes\": [\"Sim\", \"Não\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Você está com dor no peito agora?  [Sim | Não | Outro]\nQ2: Você sente falta de ar, a ponto de ter dificuldade para falar frases inteiras?  [Sim | Não | Outro]\nQ3: Você teve desmaio ou ficou confusa de repente hoje?  [Sim | Não | Outro]\nQ4: Você notou fraqueza ou formigamento em um lado do corpo, ou dificuldade para falar?  [Sim | Não | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Não\nQ2: Não\nQ3: Não\nQ4: Outro — Sim, o lado direito do corpo está fraco, parece sem força. Formigamento e dificuldade para falar eu não tenho, não."
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"Quando a fraqueza no lado direito começou?\", \"opcoes\": [\"Há menos de 4 horas\", \"Entre 4 e 24 horas atrás\", \"Há mais de 1 dia\", \"Não sei dizer\"]}, {\"id\": \"Q6\", \"pergunta\": \"A fraqueza apareceu de repente ou foi piorando aos poucos?\", \"opcoes\": [\"De repente\", \"Aos poucos, em dias\", \"Não sei dizer\"]}, {\"id\": \"Q7\", \"pergunta\": \"Você sente dor de cabeça forte agora?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q8\", \"pergunta\": \"Você caiu ou bateu a cabeça nos últimos dias?\", \"opcoes\": [\"Sim\", \"Não\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: Quando a fraqueza no lado direito começou?  [Há menos de 4 horas | Entre 4 e 24 horas atrás | Há mais de 1 dia | Não sei dizer | Outro]\nQ6: A fraqueza apareceu de repente ou foi piorando aos poucos?  [De repente | Aos poucos, em dias | Não sei dizer | Outro]\nQ7: Você sente dor de cabeça forte agora?  [Sim | Não | Outro]\nQ8: Você caiu ou bateu a cabeça nos últimos dias?  [Sim | Não | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Não sei dizer\nQ6: Não sei dizer\nQ7: Não\nQ8: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q9\", \"pergunta\": \"Quando foi a última vez que você se sentiu totalmente bem, sem fraqueza no lado direito?\", \"opcoes\": [\"Hoje, há menos de 4 horas\", \"Hoje, entre 4 e 24 horas atrás\", \"Ontem ou mais de 1 dia atrás\", \"Não sei dizer\"]}, {\"id\": \"Q10\", \"pergunta\": \"Alguém que mora com você ou veio com você sabe dizer quando a fraqueza começou?\", \"opcoes\": [\"Sim, começou há menos de 4 horas\", \"Sim, começou há mais de 4 horas\", \"Não há ninguém que saiba\", \"Não sei dizer\"]}, {\"id\": \"Q11\", \"pergunta\": \"Você acordou com a fraqueza no lado direito?\", \"opcoes\": [\"Sim, acordei assim\", \"Não, percebi depois de acordada\", \"Não sei dizer\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q9: Quando foi a última vez que você se sentiu totalmente bem, sem fraqueza no lado direito?  [Hoje, há menos de 4 horas | Hoje, entre 4 e 24 horas atrás | Ontem ou mais de 1 dia atrás | Não sei dizer | Outro]\nQ10: Alguém que mora com você ou veio com você sabe dizer quando a fraqueza começou?  [Sim, começou há menos de 4 horas | Sim, começou há mais de 4 horas | Não há ninguém que saiba | Não sei dizer | Outro]\nQ11: Você acordou com a fraqueza no lado direito?  [Sim, acordei assim | Não, percebi depois de acordada | Não sei dizer | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q9: Não sei dizer\nQ10: Não sei dizer\nQ11: Não sei dizer"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 2, \"fator_decisivo\": \"Fraqueza no lado direito do corpo com início desconhecido, possível sintoma de AVC; sem poder excluir a janela terapêutica, mantém-se o nível mais grave possível para esse modificador\", \"justificativa\": \"Paciente de 83 anos com déficit motor unilateral e horário de início não esclarecido (PA 160/100 e demais sinais vitais estáveis), então o dado desconhecido é tratado como possível dentro da janela terapêutica, o que define nível 2.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 2,
+  "fator_decisivo": "Fraqueza no lado direito do corpo com início desconhecido, possível sintoma de AVC; sem poder excluir a janela terapêutica, mantém-se o nível mais grave possível para esse modificador",
+  "justificativa": "Paciente de 83 anos com déficit motor unilateral e horário de início não esclarecido (PA 160/100 e demais sinais vitais estáveis), então o dado desconhecido é tratado como possível dentro da janela terapêutica, o que define nível 2."
+ },
+ "gabarito": {
+  "KTAS_especialista": 2,
+  "KTAS_enfermeiro": 3,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "8",
+  "linha_base": 68
+ }
+}

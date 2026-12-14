@@ -1,0 +1,14 @@
+{
+  "caso": 389,
+  "sexo": "feminino",
+  "idade": 66,
+  "chegada": "carro próprio",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+    "PA": "127/63 mmHg",
+    "FC": "97 bpm",
+    "FR": "20 irpm",
+    "temperatura": "37.5 °C",
+    "SpO2": "não medida"
+  }
+}

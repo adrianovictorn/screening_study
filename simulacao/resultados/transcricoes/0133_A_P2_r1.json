@@ -1,0 +1,37 @@
+{
+ "ficha": {
+  "caso": 133,
+  "sexo": "masculino",
+  "idade": 82,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "150/100 mmHg",
+   "FC": "116 bpm",
+   "FR": "26 irpm",
+   "temperatura": "37.0 °C",
+   "SpO2": "68%"
+  }
+ },
+ "condicao": "A",
+ "perfil": "P2",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 1, \"fator_decisivo\": \"SpO2 de 68% com FR de 26 irpm e FC de 116 bpm, indicando hipoxemia grave e insuficiência respiratória\", \"justificativa\": \"Saturação criticamente baixa com taquipneia e taquicardia em paciente de 82 anos exige atendimento imediato, mesmo estando alerta.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 1,
+  "fator_decisivo": "SpO2 de 68% com FR de 26 irpm e FC de 116 bpm, indicando hipoxemia grave e insuficiência respiratória",
+  "justificativa": "Saturação criticamente baixa com taquipneia e taquicardia em paciente de 82 anos exige atendimento imediato, mesmo estando alerta."
+ },
+ "gabarito": {
+  "KTAS_especialista": 1,
+  "KTAS_enfermeiro": 2,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "1",
+  "linha_base": 133
+ }
+}

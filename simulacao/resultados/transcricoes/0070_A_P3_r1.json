@@ -1,0 +1,61 @@
+{
+ "ficha": {
+  "caso": 70,
+  "sexo": "masculino",
+  "idade": 77,
+  "chegada": "carro próprio",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "144/86 mmHg",
+   "FC": "81 bpm",
+   "FR": "16 irpm",
+   "temperatura": "36.8 °C",
+   "SpO2": "não medida"
+  }
+ },
+ "condicao": "A",
+ "perfil": "P3",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?\", \"opcoes\": [\"Dor no peito ou falta de ar\", \"Fraqueza, fala enrolada ou tontura\", \"Dor em outra parte do corpo\", \"Ferimento ou queda\"]}, {\"id\": \"Q2\", \"pergunta\": \"Há quanto tempo os sintomas começaram?\", \"opcoes\": [\"Menos de 1 hora\", \"Entre 1 e 6 horas\", \"Entre 6 horas e 1 dia\", \"Mais de 1 dia\"]}, {\"id\": \"Q3\", \"pergunta\": \"Em uma escala de 0 a 10, qual é a intensidade do seu desconforto ou dor agora?\", \"opcoes\": [\"0 a 3 (leve)\", \"4 a 6 (moderado)\", \"7 a 10 (forte)\"]}, {\"id\": \"Q4\", \"pergunta\": \"Você sente agora algum destes sintomas?\", \"opcoes\": [\"Falta de ar\", \"Suor frio ou desmaio\", \"Vômitos ou sangramento\", \"Nenhum desses\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?  [Dor no peito ou falta de ar | Fraqueza, fala enrolada ou tontura | Dor em outra parte do corpo | Ferimento ou queda | Outro]\nQ2: Há quanto tempo os sintomas começaram?  [Menos de 1 hora | Entre 1 e 6 horas | Entre 6 horas e 1 dia | Mais de 1 dia | Outro]\nQ3: Em uma escala de 0 a 10, qual é a intensidade do seu desconforto ou dor agora?  [0 a 3 (leve) | 4 a 6 (moderado) | 7 a 10 (forte) | Outro]\nQ4: Você sente agora algum destes sintomas?  [Falta de ar | Suor frio ou desmaio | Vômitos ou sangramento | Nenhum desses | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Outro — meu pulso esquerdo está inchado, e também dói\nQ2: Outro — não sei direito, perdi a conta do tempo\nQ3: 4 a 6 (moderado)\nQ4: Nenhum desses"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"O que aconteceu com o pulso? Houve queda ou batida?\", \"opcoes\": [\"Caí ou bati o pulso\", \"Começou sem nenhuma batida\", \"Não lembro\"]}, {\"id\": \"Q6\", \"pergunta\": \"Como está a mão esquerda, abaixo do inchaço?\", \"opcoes\": [\"Cor normal e sinto os dedos normalmente\", \"Dormência ou formigamento\", \"Mão pálida, roxa ou fria\", \"Não consigo mexer os dedos\"]}, {\"id\": \"Q7\", \"pergunta\": \"Como está o aspecto do pulso?\", \"opcoes\": [\"Só inchado\", \"Deformado ou torto\", \"Vermelho e quente\", \"Há ferida aberta ou osso aparente\"]}, {\"id\": \"Q8\", \"pergunta\": \"Você toma algum remédio para afinar o sangue (anticoagulante)?\", \"opcoes\": [\"Sim\", \"Não\", \"Não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: O que aconteceu com o pulso? Houve queda ou batida?  [Caí ou bati o pulso | Começou sem nenhuma batida | Não lembro | Outro]\nQ6: Como está a mão esquerda, abaixo do inchaço?  [Cor normal e sinto os dedos normalmente | Dormência ou formigamento | Mão pálida, roxa ou fria | Não consigo mexer os dedos | Outro]\nQ7: Como está o aspecto do pulso?  [Só inchado | Deformado ou torto | Vermelho e quente | Há ferida aberta ou osso aparente | Outro]\nQ8: Você toma algum remédio para afinar o sangue (anticoagulante)?  [Sim | Não | Não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Começou sem nenhuma batida\nQ6: Cor normal e sinto os dedos normalmente\nQ7: Só inchado\nQ8: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 4, \"fator_decisivo\": \"Pulso esquerdo inchado e doloroso (dor moderada), sem trauma, sem alteração de cor ou sensibilidade na mão, sem deformidade, sem uso de anticoagulante e com sinais vitais estáveis\", \"justificativa\": \"Queixa localizada em membro, com dor moderada e perfusão e sensibilidade preservadas, sem sinais de gravidade, o que corresponde a menos urgente (KTAS 4).\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 4,
+  "fator_decisivo": "Pulso esquerdo inchado e doloroso (dor moderada), sem trauma, sem alteração de cor ou sensibilidade na mão, sem deformidade, sem uso de anticoagulante e com sinais vitais estáveis",
+  "justificativa": "Queixa localizada em membro, com dor moderada e perfusão e sensibilidade preservadas, sem sinais de gravidade, o que corresponde a menos urgente (KTAS 4)."
+ },
+ "gabarito": {
+  "KTAS_especialista": 4,
+  "KTAS_enfermeiro": 5,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "4",
+  "linha_base": 70
+ }
+}

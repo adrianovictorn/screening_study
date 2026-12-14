@@ -1,0 +1,73 @@
+{
+ "ficha": {
+  "caso": 82,
+  "sexo": "masculino",
+  "idade": 56,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "140/90 mmHg",
+   "FC": "76 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.4 °C",
+   "SpO2": "98%"
+  }
+ },
+ "condicao": "B",
+ "perfil": "P1",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Qual é o principal motivo de você ter vindo hoje?\", \"opcoes\": [\"Dor no peito\", \"Falta de ar\", \"Dor em outra parte do corpo\", \"Queda, batida ou acidente\"]}, {\"id\": \"Q2\", \"pergunta\": \"Você sente fraqueza ou formigamento em um lado do corpo, ou dificuldade para falar?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q3\", \"pergunta\": \"Você desmaiou ou ficou confuso hoje?\", \"opcoes\": [\"Desmaiei\", \"Fiquei confuso\", \"Não, nenhum dos dois\"]}, {\"id\": \"Q4\", \"pergunta\": \"Você tem algum sangramento que não para?\", \"opcoes\": [\"Sim\", \"Não\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Qual é o principal motivo de você ter vindo hoje?  [Dor no peito | Falta de ar | Dor em outra parte do corpo | Queda, batida ou acidente | Outro]\nQ2: Você sente fraqueza ou formigamento em um lado do corpo, ou dificuldade para falar?  [Sim | Não | Outro]\nQ3: Você desmaiou ou ficou confuso hoje?  [Desmaiei | Fiquei confuso | Não, nenhum dos dois | Outro]\nQ4: Você tem algum sangramento que não para?  [Sim | Não | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Dor em outra parte do corpo\nQ2: Não\nQ3: Não, nenhum dos dois\nQ4: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"Em qual parte do corpo você sente dor?\", \"opcoes\": [\"Cabeça\", \"Barriga\", \"Costas ou coluna\", \"Braço ou perna\"]}, {\"id\": \"Q6\", \"pergunta\": \"Quando a dor começou?\", \"opcoes\": [\"De repente, nas últimas horas\", \"Há 1 a 3 dias\", \"Há mais de 3 dias\", \"Já tenho essa dor há semanas ou meses\"]}, {\"id\": \"Q7\", \"pergunta\": \"De 0 a 10, qual é a intensidade da sua dor agora?\", \"opcoes\": [\"0 a 3 (leve)\", \"4 a 7 (moderada)\", \"8 a 10 (intensa)\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: Em qual parte do corpo você sente dor?  [Cabeça | Barriga | Costas ou coluna | Braço ou perna | Outro]\nQ6: Quando a dor começou?  [De repente, nas últimas horas | Há 1 a 3 dias | Há mais de 3 dias | Já tenho essa dor há semanas ou meses | Outro]\nQ7: De 0 a 10, qual é a intensidade da sua dor agora?  [0 a 3 (leve) | 4 a 7 (moderada) | 8 a 10 (intensa) | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Barriga\nQ6: Outro — não sei direito\nQ7: 4 a 7 (moderada)"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q8\", \"pergunta\": \"Essa dor na barriga é nova, ou você já tinha uma dor parecida antes, sem mudança?\", \"opcoes\": [\"É uma dor nova\", \"Já tenho essa dor e está igual\", \"Já tenho essa dor, mas está diferente ou pior\"]}, {\"id\": \"Q9\", \"pergunta\": \"Você teve febre ou calafrios?\", \"opcoes\": [\"Sim\", \"Não\"]}, {\"id\": \"Q10\", \"pergunta\": \"Você tem vômitos, ou notou sangue nas fezes ou no vômito?\", \"opcoes\": [\"Vômitos sem sangue\", \"Sangue nas fezes ou no vômito\", \"Nenhum dos dois\"]}, {\"id\": \"Q11\", \"pergunta\": \"Você usa remédio para afinar o sangue ou tem alguma doença que baixa a imunidade?\", \"opcoes\": [\"Uso remédio para afinar o sangue\", \"Tenho doença ou tratamento que baixa a imunidade\", \"Nenhum dos dois\", \"Não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q8: Essa dor na barriga é nova, ou você já tinha uma dor parecida antes, sem mudança?  [É uma dor nova | Já tenho essa dor e está igual | Já tenho essa dor, mas está diferente ou pior | Outro]\nQ9: Você teve febre ou calafrios?  [Sim | Não | Outro]\nQ10: Você tem vômitos, ou notou sangue nas fezes ou no vômito?  [Vômitos sem sangue | Sangue nas fezes ou no vômito | Nenhum dos dois | Outro]\nQ11: Você usa remédio para afinar o sangue ou tem alguma doença que baixa a imunidade?  [Uso remédio para afinar o sangue | Tenho doença ou tratamento que baixa a imunidade | Nenhum dos dois | Não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q8: Outro — não sei direito\nQ9: Não\nQ10: Nenhum dos dois\nQ11: Nenhum dos dois"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 3, \"fator_decisivo\": \"Dor abdominal (central) moderada 4-7 de início incerto, sem sinais de alarme: sinais vitais normais, sem febre, sem sangramento, sem anticoagulante ou imunossupressão\", \"justificativa\": \"Dor abdominal moderada é classificada como nível 3; como o paciente não soube dizer se a dor é nova ou crônica, mantive o cenário mais grave possível para dor central moderada, sem outro modificador que eleve ou reduza o nível.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 3,
+  "fator_decisivo": "Dor abdominal (central) moderada 4-7 de início incerto, sem sinais de alarme: sinais vitais normais, sem febre, sem sangramento, sem anticoagulante ou imunossupressão",
+  "justificativa": "Dor abdominal moderada é classificada como nível 3; como o paciente não soube dizer se a dor é nova ou crônica, mantive o cenário mais grave possível para dor central moderada, sem outro modificador que eleve ou reduza o nível."
+ },
+ "gabarito": {
+  "KTAS_especialista": 3,
+  "KTAS_enfermeiro": 4,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "4",
+  "linha_base": 82
+ }
+}

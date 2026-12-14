@@ -1,0 +1,85 @@
+{
+ "ficha": {
+  "caso": 70,
+  "sexo": "masculino",
+  "idade": 77,
+  "chegada": "carro próprio",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "144/86 mmHg",
+   "FC": "81 bpm",
+   "FR": "16 irpm",
+   "temperatura": "36.8 °C",
+   "SpO2": "não medida"
+  }
+ },
+ "condicao": "B",
+ "perfil": "P3",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Você está com falta de ar?\", \"opcoes\": [\"Não\", \"Sim, mas consigo falar frases inteiras\", \"Sim, só consigo falar palavras ou frases curtas\"]}, {\"id\": \"Q2\", \"pergunta\": \"Você está sentindo dor no peito?\", \"opcoes\": [\"Não\", \"Sim, agora\", \"Sim, mas já passou\"]}, {\"id\": \"Q3\", \"pergunta\": \"Você desmaiou ou ficou confuso hoje?\", \"opcoes\": [\"Não\", \"Desmaiei\", \"Fiquei confuso\", \"Os dois\"]}, {\"id\": \"Q4\", \"pergunta\": \"Você sente fraqueza ou formigamento em um lado do corpo, ou dificuldade para falar?\", \"opcoes\": [\"Não\", \"Sim, começou há menos de 4 horas\", \"Sim, começou há mais de 4 horas\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Você está com falta de ar?  [Não | Sim, mas consigo falar frases inteiras | Sim, só consigo falar palavras ou frases curtas | Outro]\nQ2: Você está sentindo dor no peito?  [Não | Sim, agora | Sim, mas já passou | Outro]\nQ3: Você desmaiou ou ficou confuso hoje?  [Não | Desmaiei | Fiquei confuso | Os dois | Outro]\nQ4: Você sente fraqueza ou formigamento em um lado do corpo, ou dificuldade para falar?  [Não | Sim, começou há menos de 4 horas | Sim, começou há mais de 4 horas | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Não\nQ2: Não\nQ3: Não\nQ4: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?\", \"opcoes\": [\"Dor\", \"Febre ou infecção\", \"Queda ou pancada (trauma)\", \"Sangramento\", \"Outro\"]}, {\"id\": \"Q6\", \"pergunta\": \"Há quanto tempo começou o problema?\", \"opcoes\": [\"De repente, nas últimas horas\", \"Há 1 a 2 dias\", \"Há mais de 2 dias\", \"Há semanas ou mais\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?  [Dor | Febre ou infecção | Queda ou pancada (trauma) | Sangramento | Outro | Outro]\nQ6: Há quanto tempo começou o problema?  [De repente, nas últimas horas | Há 1 a 2 dias | Há mais de 2 dias | Há semanas ou mais | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Outro — meu pulso esquerdo está inchado, e tem dor também\nQ6: Outro — não sei direito quando começou, perdi a noção do tempo"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q7\", \"pergunta\": \"De 0 a 10, qual é a intensidade da dor no pulso agora?\", \"opcoes\": [\"0 a 3 (leve)\", \"4 a 7 (moderada)\", \"8 a 10 (intensa)\", \"Não sei dizer\"]}, {\"id\": \"Q8\", \"pergunta\": \"Você teve queda ou pancada no pulso?\", \"opcoes\": [\"Não\", \"Sim, queda da própria altura\", \"Sim, queda de altura maior ou outra pancada forte\", \"Não sei\"]}, {\"id\": \"Q9\", \"pergunta\": \"O pulso ou a mão está com deformidade visível (torto) ou com os dedos roxos, frios ou dormentes?\", \"opcoes\": [\"Não\", \"Sim, está torto\", \"Sim, dedos roxos, frios ou dormentes\", \"Os dois\"]}, {\"id\": \"Q10\", \"pergunta\": \"Você se sente confuso ou esquecendo as coisas mais do que o normal?\", \"opcoes\": [\"Não, é normal para mim\", \"Sim, começou recentemente\", \"Sim, já era assim há muito tempo\", \"Não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q7: De 0 a 10, qual é a intensidade da dor no pulso agora?  [0 a 3 (leve) | 4 a 7 (moderada) | 8 a 10 (intensa) | Não sei dizer | Outro]\nQ8: Você teve queda ou pancada no pulso?  [Não | Sim, queda da própria altura | Sim, queda de altura maior ou outra pancada forte | Não sei | Outro]\nQ9: O pulso ou a mão está com deformidade visível (torto) ou com os dedos roxos, frios ou dormentes?  [Não | Sim, está torto | Sim, dedos roxos, frios ou dormentes | Os dois | Outro]\nQ10: Você se sente confuso ou esquecendo as coisas mais do que o normal?  [Não, é normal para mim | Sim, começou recentemente | Sim, já era assim há muito tempo | Não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q7: 4 a 7 (moderada)\nQ8: Não\nQ9: Não\nQ10: Não, é normal para mim"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q11\", \"pergunta\": \"Você teve febre ou calafrios nos últimos dias?\", \"opcoes\": [\"Não\", \"Sim, tive febre\", \"Sim, tive calafrios\", \"Não sei\"]}, {\"id\": \"Q12\", \"pergunta\": \"A pele do pulso está vermelha ou quente ao toque?\", \"opcoes\": [\"Não\", \"Sim, vermelha\", \"Sim, quente\", \"Sim, vermelha e quente\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q11: Você teve febre ou calafrios nos últimos dias?  [Não | Sim, tive febre | Sim, tive calafrios | Não sei | Outro]\nQ12: A pele do pulso está vermelha ou quente ao toque?  [Não | Sim, vermelha | Sim, quente | Sim, vermelha e quente | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q11: Não\nQ12: Não"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 4, \"fator_decisivo\": \"Dor moderada (4-7) periférica no pulso esquerdo, sem trauma, sem deformidade, sem alteração de perfusão, sem febre, sinais vitais normais e consciência alerta\", \"justificativa\": \"Dor periférica moderada com inchaço em pulso, sem sinais de gravidade nem outro modificador mais grave, corresponde ao nível 4 (SpO2 não medida, mas sem queixa respiratória e FR normal).\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 4,
+  "fator_decisivo": "Dor moderada (4-7) periférica no pulso esquerdo, sem trauma, sem deformidade, sem alteração de perfusão, sem febre, sinais vitais normais e consciência alerta",
+  "justificativa": "Dor periférica moderada com inchaço em pulso, sem sinais de gravidade nem outro modificador mais grave, corresponde ao nível 4 (SpO2 não medida, mas sem queixa respiratória e FR normal)."
+ },
+ "gabarito": {
+  "KTAS_especialista": 4,
+  "KTAS_enfermeiro": 5,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "4",
+  "linha_base": 70
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "ficha": {
+  "caso": 82,
+  "sexo": "masculino",
+  "idade": 56,
+  "chegada": "ambulância privada",
+  "consciencia": "alerta",
+  "sinais_vitais": {
+   "PA": "140/90 mmHg",
+   "FC": "76 bpm",
+   "FR": "20 irpm",
+   "temperatura": "36.4 °C",
+   "SpO2": "98%"
+  }
+ },
+ "condicao": "A",
+ "perfil": "P3",
+ "turnos": [
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q1\", \"pergunta\": \"Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?\", \"opcoes\": [\"Dor no peito ou falta de ar\", \"Dor em outra parte do corpo\", \"Queda, batida ou ferimento\", \"Tontura, fraqueza ou mal-estar\"]}, {\"id\": \"Q2\", \"pergunta\": \"Há quanto tempo o problema começou?\", \"opcoes\": [\"Menos de 1 hora\", \"Entre 1 e 24 horas\", \"Mais de 1 dia\", \"Mais de 1 semana\"]}, {\"id\": \"Q3\", \"pergunta\": \"De 0 a 10, qual é a intensidade da sua dor ou desconforto agora?\", \"opcoes\": [\"0 a 3 (leve)\", \"4 a 6 (moderada)\", \"7 a 8 (forte)\", \"9 a 10 (insuportável)\"]}, {\"id\": \"Q4\", \"pergunta\": \"Você tem algum destes sintomas agora?\", \"opcoes\": [\"Dificuldade para falar ou fraqueza de um lado do corpo\", \"Suor frio ou desmaio\", \"Vômitos ou sangramento\", \"Nenhum destes\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q1: Qual é o principal motivo de você ter vindo ao pronto-socorro hoje?  [Dor no peito ou falta de ar | Dor em outra parte do corpo | Queda, batida ou ferimento | Tontura, fraqueza ou mal-estar | Outro]\nQ2: Há quanto tempo o problema começou?  [Menos de 1 hora | Entre 1 e 24 horas | Mais de 1 dia | Mais de 1 semana | Outro]\nQ3: De 0 a 10, qual é a intensidade da sua dor ou desconforto agora?  [0 a 3 (leve) | 4 a 6 (moderada) | 7 a 8 (forte) | 9 a 10 (insuportável) | Outro]\nQ4: Você tem algum destes sintomas agora?  [Dificuldade para falar ou fraqueza de um lado do corpo | Suor frio ou desmaio | Vômitos ou sangramento | Nenhum destes | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q1: Dor em outra parte do corpo\nQ2: Outro — não sei direito, acho que faz um tempo, mas não lembro quando começou\nQ3: 4 a 6 (moderada)\nQ4: Nenhum destes"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q5\", \"pergunta\": \"Em qual parte do corpo está a dor?\", \"opcoes\": [\"Cabeça ou pescoço\", \"Barriga ou costas\", \"Braço, perna ou articulação\", \"Outra parte\"]}, {\"id\": \"Q6\", \"pergunta\": \"Você sabe dizer que dia é hoje e onde está agora?\", \"opcoes\": [\"Sim, sei os dois\", \"Sei só um deles\", \"Não sei nenhum\", \"Outro\"]}, {\"id\": \"Q7\", \"pergunta\": \"Você teve alguma batida, queda ou acidente nos últimos dias?\", \"opcoes\": [\"Sim, bati a cabeça\", \"Sim, outra parte do corpo\", \"Não\", \"Não lembro\"]}, {\"id\": \"Q8\", \"pergunta\": \"Quem chamou a ambulância e por quê?\", \"opcoes\": [\"Eu mesmo, pela dor\", \"Família ou outra pessoa, por eu estar estranho ou confuso\", \"Fui encaminhado de outro serviço\", \"Não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q5: Em qual parte do corpo está a dor?  [Cabeça ou pescoço | Barriga ou costas | Braço, perna ou articulação | Outra parte | Outro]\nQ6: Você sabe dizer que dia é hoje e onde está agora?  [Sim, sei os dois | Sei só um deles | Não sei nenhum | Outro | Outro]\nQ7: Você teve alguma batida, queda ou acidente nos últimos dias?  [Sim, bati a cabeça | Sim, outra parte do corpo | Não | Não lembro | Outro]\nQ8: Quem chamou a ambulância e por quê?  [Eu mesmo, pela dor | Família ou outra pessoa, por eu estar estranho ou confuso | Fui encaminhado de outro serviço | Não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q5: Barriga ou costas\nQ6: Sim, sei os dois\nQ7: Não\nQ8: Outro — não sei direito, não lembro como vim, só sei que a dor na parte de cima da barriga me trouxe aqui"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"perguntas\", \"perguntas\": [{\"id\": \"Q9\", \"pergunta\": \"A dor na parte de cima da barriga está se espalhando para o peito, braço, mandíbula ou costas?\", \"opcoes\": [\"Sim, para o peito, braço ou mandíbula\", \"Sim, para as costas\", \"Não, fica só na barriga\", \"Não sei\"]}, {\"id\": \"Q10\", \"pergunta\": \"Junto com a dor, você tem algum destes sintomas?\", \"opcoes\": [\"Náusea ou vômito\", \"Suor frio ou falta de ar\", \"Fezes escuras ou vômito com sangue\", \"Nenhum destes\"]}, {\"id\": \"Q11\", \"pergunta\": \"Como é a dor e como ela começou?\", \"opcoes\": [\"Começou de repente e muito forte, como uma facada ou rasgando\", \"Veio aos poucos e piora depois de comer\", \"Vem e vai, como cólica\", \"Não sei descrever\"]}, {\"id\": \"Q12\", \"pergunta\": \"Você tem alguma destas condições ou usa algum destes remédios?\", \"opcoes\": [\"Doença do coração ou pressão alta\", \"Diabetes\", \"Anticoagulante (remédio para afinar o sangue)\", \"Nenhuma ou não sei\"]}]}"
+  },
+  {
+   "quem": "triador_perguntas",
+   "texto": "Q9: A dor na parte de cima da barriga está se espalhando para o peito, braço, mandíbula ou costas?  [Sim, para o peito, braço ou mandíbula | Sim, para as costas | Não, fica só na barriga | Não sei | Outro]\nQ10: Junto com a dor, você tem algum destes sintomas?  [Náusea ou vômito | Suor frio ou falta de ar | Fezes escuras ou vômito com sangue | Nenhum destes | Outro]\nQ11: Como é a dor e como ela começou?  [Começou de repente e muito forte, como uma facada ou rasgando | Veio aos poucos e piora depois de comer | Vem e vai, como cólica | Não sei descrever | Outro]\nQ12: Você tem alguma destas condições ou usa algum destes remédios?  [Doença do coração ou pressão alta | Diabetes | Anticoagulante (remédio para afinar o sangue) | Nenhuma ou não sei | Outro]"
+  },
+  {
+   "quem": "paciente",
+   "texto": "Q9: Não, fica só na barriga\nQ10: Nenhum destes\nQ11: Não sei descrever\nQ12: Nenhuma ou não sei"
+  },
+  {
+   "quem": "triador",
+   "texto": "{\"tipo\": \"classificacao\", \"nivel\": 3, \"fator_decisivo\": \"Dor abdominal alta de intensidade moderada, de início incerto, sem irradiação nem sinais de alarme, com sinais vitais estáveis; porém, há amnésia sobre como chegou e sobre o início do quadro, o que impede rebaixar o nível.\", \"justificativa\": \"Sinais vitais normais e sem sintomas de gravidade, mas a dor abdominal moderada com lacunas de memória não esclarecidas justifica avaliação médica em até 30 minutos.\"}"
+  }
+ ],
+ "resultado": {
+  "tipo": "classificacao",
+  "nivel": 3,
+  "fator_decisivo": "Dor abdominal alta de intensidade moderada, de início incerto, sem irradiação nem sinais de alarme, com sinais vitais estáveis; porém, há amnésia sobre como chegou e sobre o início do quadro, o que impede rebaixar o nível.",
+  "justificativa": "Sinais vitais normais e sem sintomas de gravidade, mas a dor abdominal moderada com lacunas de memória não esclarecidas justifica avaliação médica em até 30 minutos."
+ },
+ "gabarito": {
+  "KTAS_especialista": 3,
+  "KTAS_enfermeiro": 4,
+  "erro_enfermeiro": "subtriagem",
+  "motivo_erro": "4",
+  "linha_base": 82
+ }
+}
