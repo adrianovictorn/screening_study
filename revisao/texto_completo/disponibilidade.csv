@@ -1,0 +1,45 @@
+﻿rid;bloco;base;id;doi;fonte;caracteres;texto_completo;titulo
+10;B1;EuropePMC;PPR1340953;10.21203/rs.3.rs-11140640/v1;Research Square PDF;105598;sim;A Systematic Literature Review of Large Language Models in Clinical Triage from Risk Stratification to Human Escalation
+60;B1;PubMed;41840524;10.1186/s12873-026-01521-y;ja baixado;40207;sim;Accuracy of the large language model ChatGPT in adult emergency department triage: a systematic review and meta-analysis.
+115;B1;PubMed;42298434;10.1186/s12873-026-01639-z;ja baixado;43982;sim;Diagnostic accuracy of large language models for emergency department triage: a systematic review and meta-analysis.
+44;B1;PubMed;41731097;10.1038/s41591-026-04297-7;ja baixado;35776;sim;ChatGPT Health performance in a structured test of triage recommendations.
+18;B1;EuropePMC;PPR1284131;10.64898/2026.07.21.26358588;medRxiv JATS XML (api.biorxiv.org);39501;sim;Conversational multi-turn interaction does not ensure triage-disposition alignment in ChatGPT Health in real and synthetic patient encounters
+20;B1;EuropePMC;PPR1291808;10.64898/2026.08.04.26359651;medRxiv JATS XML (api.biorxiv.org);54272;sim;MTS-Bench: A Manchester Triage System Benchmark for Language Model Triage Safety
+188;B1;PubMed;43083916;10.2196/91442;ja baixado;73639;sim;Evaluating Human and AI-Based Triage Performance in the Emergency Department: Real-World Cohort Study.
+210;B1;PubMed;42612553;10.1016/j.ijmedinf.2026.106652;sem versão aberta (Europe PMC, DOI, Semantic Scholar OA);0;nao;ED-triage-agent: a multi-agent framework for human-in-the-loop emergency triage.
+179;B1;PubMed;41587455;10.2196/82026;ja baixado;69809;sim;Multi-Evidence Clinical Reasoning With Retrieval-Augmented Generation for Emergency Triage: Retrospective Evaluation Study.
+67;B1;PubMed;38206515;10.1007/s43678-023-00616-w;sem versão aberta (Europe PMC, DOI, Semantic Scholar OA);0;nao;Repeatability, reproducibility, and diagnostic accuracy of a commercial large language model (ChatGPT) to perform emergency department triage using the Canadian triage and acuity scale.
+192;B1;PubMed;42976270;10.2196/104801;ja baixado;69787;sim;Generating Population-Linked Case Vignettes From Nationwide Triage Data: Framework Development and Validation Study.
+39;B1;EuropePMC;PPR1195090;10.22541/au.176918690.00843764/v1;EuropePMC PPR1195090 | sem versão aberta (Europe PMC, DOI, Semantic Scholar OA);0;nao;Persona system prompts reshape simulated clinical reasoning: a 2×2 factorial in-silico experiment decomposing time pressure and safety priority
+347;B2;PubMed;42902219;10.1186/s12873-026-01704-7;ja baixado;39884;sim;Performance of GPT-5.5 thinking for Manchester Triage System-based emergency department triage: agreement with an expert reference standard and prediction of short-term outcomes.
+301;B2;PubMed;24613653;10.1016/j.ijnurstu.2014.01.013;sem versão aberta (Europe PMC, DOI, Semantic Scholar OA);0;nao;A systematic review on the validity and reliability of an emergency department triage scale, the Manchester Triage System.
+270;B2;PubMed;27792290;10.1111/jebm.12231;sem versão aberta (Europe PMC, DOI, Semantic Scholar OA);0;nao;The reliability of the Manchester Triage System (MTS): a meta-analysis.
+257;B2;PubMed;28751363;10.1136/emermed-2016-206295;sem versão aberta (Europe PMC, DOI, Semantic Scholar OA);0;nao;Five-level emergency triage systems: variation in assessment of validity.
+275;B2;PubMed;30020337;10.1590/1518-8345.2205.3005;ja baixado;34616;sim;Reliability analysis of the Manchester Triage System: inter-observer and intra-observer agreement.
+364;B2;PubMed;33111760;10.1590/1983-1447.2020.20190327;SciELO HTML;28846;sim;The accuracy of the Manchester Triage System in an emergency service.
+298;B2;PubMed;42762657;10.1016/j.ienj.2026.101907;sem versão aberta (Europe PMC, DOI, Semantic Scholar OA);0;nao;"""Validity and accuracy of Manchester triage system with vignettes cases: A multicentric study""."
+307;B2;PubMed;40050005;10.1136/emermed-2024-214213;Repositório UEA (manuscrito aceito, via Semantic Scholar OA);43321;sim;Reproducibility of the Manchester Triage System: a multicentre vignette study.
+475;B3;arXiv;2505.17818v2;;arXiv 2505.17818v2;53042;sim;PatientSim: A Persona-Driven Simulator for Realistic Doctor-Patient Interactions
+478;B3;arXiv;2604.10441v2;;arXiv 2604.10441v2;128281;sim;VeriSim: A Configurable Framework for Stress-Testing Medical AI Under Patient Communication Noise
+455;B3;arXiv;2606.17441v3;;arXiv 2606.17441v3;111174;sim;Patients With Personality: Realistic Patient Simulation through Controlled Diversity and Selective Disclosure
+450;B3;arXiv;2605.22047v1;;arXiv 2605.22047v1;82809;sim;Active Evidence-Seeking and Diagnostic Reasoning in Large Language Models for Clinical Decision Support
+562;B3;PubMed;41663592;10.1038/s41591-025-04074-y;EuropePMC PMC12920132;54921;sim;Reliability of LLMs as medical assistants for the general public: a randomized preregistered study.
+773;B3;PubMed;42832766;10.2196/100772;EuropePMC PMC13638073;70470;sim;A Patient Simulation Framework for Risk Assessment of Conversational Health Care AI: Development and Evaluation Study.
+498;B3;arXiv;2611.11679v1;;arXiv 2611.11679v1;290729;sim;The Average Patient: Do Simulated Psychiatric Patients Answer Like Real People?
+416;B3;arXiv;2506.04032v1;;arXiv 2506.04032v1;32342;sim;AI Agents for Conversational Patient Triage: Preliminary Simulation-Based Evaluation with Real-World EHR Data
+928;B4;PubMed;26157077;10.1136/bmj.h3480;EuropePMC PMC4496786;29931;sim;Evaluation of symptom checkers for self diagnosis and triage: audit study.
+945;B4;PubMed;38820578;10.2196/49907;EuropePMC PMC11179013;42959;sim;Controlling Inputter Variability in Vignette Studies Assessing Web-Based Symptom Checkers: Evaluation of Current Practice and Recommendations for Isolated Accuracy Metrics.
+965;B4;PubMed;23616499;10.1136/emermed-2013-202352;sem versão aberta (Europe PMC, DOI, Semantic Scholar OA);0;nao;Evaluating the construct of triage acuity against a set of reference vignettes developed via modified Delphi method.
+1005;B4;PubMed;16713524;10.1016/j.jclinepi.2005.11.003;sem versão aberta (Europe PMC, DOI, Semantic Scholar OA);0;nao;Interactive triage simulator revealed important variability in both process and outcome of emergency triage.
+975;B4;PubMed;43036447;10.1177/20552076261487359;EuropePMC PMC13769915;27743;sim;Symptom checkers: Gaps in their evidence base and suggestions for accuracy evaluation.
+949;B4;PubMed;39715767;10.1038/s41598-024-83844-z;EuropePMC PMC11666565;51517;sim;The RepVig framework for designing use-case specific representative vignettes and evaluating triage accuracy of laypeople and symptom assessment applications.
+1048;B5;PubMed;38909273;10.1186/s13643-024-02580-7;EuropePMC PMC11193260;62532;sim;Factors affecting communication during telephone triage in medical call centres: a mixed methods systematic review.
+1106;B5;PubMed;11867973;10.1067/mem.2002.121524;sem versão aberta (Europe PMC, DOI, Semantic Scholar OA);0;nao;Effect of vital signs on triage decisions.
+1142;B6;arXiv;2511.12439v2;;arXiv 2511.12439v2;200834;sim;Multi-agent Self-triage System with Medical Flowcharts
+1156;B6;arXiv;2608.11888v1;;arXiv 2608.11888v1;87799;sim;Agent Skills Can Be Harmful: An Empirical Study of Skill-Induced Failures in LLM Agents
+1195;B6;arXiv;2610.30412v1;;arXiv 2610.30412v1;68230;sim;SIM-UT: A User Simulation based Evaluation Framework for Medical Triage Chatbots
+1201;B6;arXiv;2609.34112v1;;arXiv 2609.34112v1;25514;sim;Unknown is not normal: separating language-model extraction from rule-based decision logic for clinical risk scores
+1264;B6;arXiv;2611.22241v1;;arXiv 2611.22241v1;98160;sim;Where Does Hindsight Enter Clinical Agent Benchmarks? An Audit of Simulators and Case Construction
+1389;B6;PubMed;41571141;10.1016/j.amjmed.2025.12.027;medRxiv PDF (versão preprint, via Semantic Scholar OA);42295;sim;Impact of patient communication style on agentic AI-generated clinical advice in E-medicine.
+1414;B7;PubMed;36302776;10.1038/s41597-022-01782-9;EuropePMC PMC9610299;31125;sim;Benchmarking emergency department prediction models with machine learning and public electronic health records.
+1424;B7;PubMed;31777674;10.4258/hir.2019.25.4.305;EuropePMC PMC6859273;19096;sim;Machine Learning-Based Prediction of Korean Triage and Acuity Scale Level in Emergency Department Patients.

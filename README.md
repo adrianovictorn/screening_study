@@ -14,6 +14,7 @@ revisao/                         literature review and source data
 ├── buscar.py                    runs the searches (PubMed, Europe PMC, arXiv)
 ├── deduplicar.py, listar.py     merges duplicates and lists records for screening
 ├── obter_texto.py, baixar_pdfs.py   open-access full-text retrieval
+├── texto_completo/disponibilidade.csv   full-text availability of the 44 eligible articles
 ├── resultados/                  raw search results and counts per block
 ├── decisoes_titulo.json         title-screening decisions
 ├── decisoes_resumo.json         abstract-screening decisions
@@ -37,12 +38,14 @@ simulacao/                       experiment
 │   ├── paciente.md              patient agent prompt
 │   └── perfis.json              communication profiles P1-P3
 ├── orquestrador.py              runs the sessions (triage agent x patient agent)
-├── analisar.py                  measures: accuracy, under/overtriage, weighted kappa, interview content
+├── analisar.py                  all measures reported in the paper: accuracy, under/overtriage, weighted kappa,
+│                                McNemar test, question order, interview limits, "Other" answers, cost
 ├── gerar_excel.py               spreadsheet with all sessions and summary
 └── resultados/
     ├── sessoes.csv              one row per session (35)
     ├── transcricoes/            full transcript of each session (35 JSON files)
     ├── analise.md               output of analisar.py
+    ├── outro.csv                every "Other" answer, with a suggested category (output of analisar.py)
     ├── resultados_piloto.xlsx   output of gerar_excel.py
     └── piloto.log               execution log
 ```
@@ -58,9 +61,13 @@ Requirements: Python 3.11+ and `pip install -r requirements.txt`. All scripts we
 3. **Run the sessions.** The default engine calls the installed Claude Code CLI (`claude -p`) with no tools, project files, or MCP servers; `--motor api` uses the Anthropic SDK and reads `ANTHROPIC_API_KEY` from the environment. No key is stored in the code.
    - flow test at zero cost: `python orquestrador.py --simular`
    - pilot (first case of each level, conditions A/B/REF x P1-P3): `python orquestrador.py --casos 5 --reps 1`
-   - full set of cases: `python orquestrador.py --casos 0 --reps 3`
+   - full set of cases: `python orquestrador.py --casos 0 --reps 1` (38 cases x 7 sessions = 266 sessions); with `--reps 3`, conditions A and B are repeated three times and REF once (722 sessions)
    The run stops at the budget given by `--orcamento-usd` (default US$ 5). The pilot cost about US$ 1.69.
 4. **Analyze**: `python analisar.py` (writes `resultados/analise.md`) and `python gerar_excel.py` (writes `resultados/resultados_piloto.xlsx`).
+
+**Change after the pilot.** In 18 of the 244 pilot questions, the triage agent itself listed "Other" among the options and the orchestrator appended a second "Other". `orquestrador.py` now drops the agent's own "Other" before appending it; the pilot transcripts were produced before this fix (the count is reported by `analisar.py`).
+
+**"Other" answers.** `analisar.py` suggests a category for each "Other" answer by keywords (did not know, pain without a number, outside the options) and writes them to `resultados/outro.csv`. In the paper, the final categorization was reviewed by reading each answer, so the suggested counts may differ slightly from the reported ones.
 
 LLM outputs are not deterministic, so a new run will not reproduce the transcripts word for word; the transcripts of the reported pilot are in `simulacao/resultados/transcricoes/`.
 

@@ -4,7 +4,7 @@ Executa as strings de busca da revisão e salva os resultados brutos.
 
 Bases: PubMed (E-utilities), Europe PMC (preprints e literatura em português), arXiv.
 Uso:  python buscar.py            -> resultados/<bloco>_<base>.json + resultados/contagens.csv
-As strings estão em strings.json (fonte única, também transcrita em PROTOCOLO_BUSCA.md).
+As strings estão em strings.json (fonte única; versão resumida na Tabela 1 do artigo).
 """
 import csv
 import json

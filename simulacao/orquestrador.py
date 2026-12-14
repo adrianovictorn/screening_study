@@ -8,8 +8,12 @@ Motor "api" (opcional): o SDK lê ANTHROPIC_API_KEY ou o login do `ant auth logi
 
 Uso:
   python orquestrador.py --simular                       # teste do fluxo sem API, custo zero
-  python orquestrador.py --casos 5 --reps 1              # piloto: 1 caso por nível, A/B/REF × P1–P3
-  python orquestrador.py --casos 0 --reps 3              # grade completa (todos os casos)
+  python orquestrador.py --casos 5 --reps 1              # piloto: 1º caso de cada nível, A/B × P1–P3 + REF = 35 sessões
+  python orquestrador.py --casos 0 --reps 1              # grade completa: 38 casos × 7 sessões = 266 sessões
+  python orquestrador.py --casos 0 --reps 3              # idem com 3 repetições de A e B (REF uma vez) = 722 sessões
+Cada caso gera 7 sessões por repetição: condições A e B com os perfis P1, P2 e P3, mais 1 sessão REF
+(caso completo, sem entrevista e sem paciente). Os casos do piloto são o 1º de cada nível na ordem de
+casos/indice.csv, que segue a ordem da base; por isso todos têm erro do enfermeiro.
 Paradas: orçamento em US$ (--orcamento-usd) e 50% da capacidade de tokens por hora,
 calculada pelos cabeçalhos de limite da API.
 """
@@ -209,9 +213,13 @@ def extrair_json(texto):
 
 
 def formatar_perguntas(pergs):
+    """Formata as perguntas do triador para o paciente; a opção "Outro" é sempre acrescentada aqui.
+    Correção posterior ao piloto: se o próprio triador já incluiu "Outro" entre as opções, essa opção é
+    descartada para não aparecer duas vezes. No piloto (35 sessões), isso ocorreu em 18 de 244 perguntas."""
     linhas = []
     for p in pergs:
-        ops = " | ".join(p.get("opcoes", [])) + " | Outro"
+        opcoes = [o for o in p.get("opcoes", []) if str(o).strip().lower() != "outro"]
+        ops = " | ".join(opcoes) + " | Outro"
         linhas.append(f"{p.get('id')}: {p.get('pergunta')}  [{ops}]")
     return "\n".join(linhas)
 

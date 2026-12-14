@@ -1,13 +1,21 @@
 #!/usr/bin/env python3
-"""Lê resultados/sessoes.csv e escreve resultados/analise.md com as medidas da seção 4.6.
+"""Lê resultados/sessoes.csv e as transcrições e escreve resultados/analise.md com as medidas do artigo
+(seção Methodology, tabela "Study measures") e resultados/outro.csv com todas as respostas "Outro".
 
 Subtriagem perigosa: especialista 1–2 e agente ≥ 3 (paciente grave mandado esperar ≥ 30 min).
+Kappa ponderado de Cohen (1968), pesos de discordância (|i−j|/4)^p, p = 1 (linear) ou 2 (quadrático).
+Comparação A × B: pares (caso, perfil, repetição), teste exato de McNemar (binomial bilateral).
 Pergunta de risco à vida na rodada 1: palavras-chave na 1ª rodada do triador (transcrição).
+Respostas "Outro": a categoria em outro.csv é uma sugestão automática por palavras-chave; no artigo, a
+categorização final foi revista por leitura de cada resposta.
+Uso: python analisar.py [pasta_resultados]
 """
 import csv
 import json
+import re
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
+from math import comb
 from pathlib import Path
 
 AQUI = Path(__file__).parent
@@ -23,8 +31,28 @@ RISCO = {
 }
 
 
+MOTIVO = r"motivo|trouxe|problema"  # 1ª pergunta da sessão sobre o motivo da vinda / queixa principal
+
+
+def mcnemar_exato(b, c):
+    """p bilateral do teste exato de McNemar para b e c pares discordantes."""
+    n = b + c
+    if n == 0:
+        return 1.0
+    return min(1.0, 2 * sum(comb(n, i) for i in range(min(b, c) + 1)) / 2 ** n)
+
+
+def categoria_outro(pergunta, resposta):
+    """Sugestão automática de categoria para uma resposta "Outro" (revisar por leitura)."""
+    q, a = pergunta.lower(), resposta.lower()
+    if re.search(r"0 a 10|de 0|escala|nota", q) and not re.search(r"\d", a) and re.search(r"dói|dor|pouc|muit", a):
+        return "dor sem número"
+    if re.search(r"não sei|não lembro|não tenho certeza|não entendi", a):
+        return "não sabe"
+    return "fora das opções"
+
+
 def risco_na_pergunta(texto):
-    import re
     achados = set()
     for linha in texto.splitlines():
         enunciado = linha.lower()
@@ -117,6 +145,70 @@ def main(pasta="resultados"):
         esg = sum(l["tempo_esgotado"] == "True" for l in g)
         out.append(f"| {c} | {mean('rodadas'):.1f} | {mean('perguntas'):.1f} | {mean('outro'):.1f} | {esg}/{len(g)} | "
                    + (f"{r1}/{com_perg} (" + ", ".join(f"{k} {v}" for k, v in sorted(cats.items())) + ")" if com_perg else "–") + " |")
+
+    # comparação pareada A × B
+    out += ["\n## Comparação pareada A × B (teste exato de McNemar)\n",
+            "| Medida | Só A | Só B | Pares | p |", "|---|---|---|---|---|"]
+    pares_a = {(l["caso"], l["perfil"], l["rep"]): l for l in por.get("A", [])}
+    pares_b = {(l["caso"], l["perfil"], l["rep"]): l for l in por.get("B", [])}
+    chaves = sorted(set(pares_a) & set(pares_b))
+    certo = lambda l: str(l["nivel_agente"]) == str(l["nivel_especialista"])
+    subt = lambda l: str(l["nivel_agente"]).strip() not in ("", "None") and int(l["nivel_agente"]) > int(l["nivel_especialista"])
+    for nome, f in (("acerto", certo), ("subtriagem", subt)):
+        b = sum(f(pares_a[k]) and not f(pares_b[k]) for k in chaves)
+        c = sum(f(pares_b[k]) and not f(pares_a[k]) for k in chaves)
+        out.append(f"| {nome} | {b} | {c} | {len(chaves)} | {mcnemar_exato(b, c):.3f} |")
+
+    # ordem das perguntas, limites, "Outro"
+    out += ["\n## Ordem das perguntas e limites (só sessões com entrevista)\n",
+            "| Condição | Entrevistas | Perguntas/entrevista | 1ª pergunta = motivo da vinda | 4 rodadas | 12 perguntas | \"Outro\" duplicado |",
+            "|---|---|---|---|---|---|---|"]
+    linhas_outro = []
+    for c in sorted(por):
+        ent = mot = r4 = q12 = dup = nq = 0
+        for l in por[c]:
+            t = d / "transcricoes" / f"{l['sessao']}.json"
+            if not t.exists():
+                continue
+            turnos = json.loads(t.read_text(encoding="utf-8"))["turnos"]
+            rodadas = [i for i, x in enumerate(turnos) if x["quem"] == "triador_perguntas"]
+            if not rodadas:
+                continue
+            ent += 1
+            nq += int(l["perguntas"])
+            r4 += int(l["rodadas"]) >= 4
+            q12 += int(l["perguntas"]) >= 12
+            mot += bool(re.search(MOTIVO, turnos[rodadas[0]]["texto"].splitlines()[0], re.I))
+            for x in turnos:  # opção "Outro" posta pelo próprio triador (some com a correção do orquestrador)
+                if x["quem"] == "triador":
+                    try:
+                        j = json.loads(x["texto"][x["texto"].find("{"):x["texto"].rfind("}") + 1])
+                    except json.JSONDecodeError:
+                        continue
+                    dup += sum(any(str(o).strip().lower() == "outro" for o in p.get("opcoes", []))
+                               for p in j.get("perguntas", []))
+            for i in rodadas:
+                qs = dict(re.findall(r"(Q\d+): (.*)", turnos[i]["texto"]))
+                resp = turnos[i + 1]["texto"] if i + 1 < len(turnos) else ""
+                for qid, txt in re.findall(r"(Q\d+): Outro\s*[—-]?\s*(.*)", resp):
+                    linhas_outro.append({"sessao": l["sessao"], "condicao": c, "perfil": l["perfil"], "pergunta": qs.get(qid, ""),
+                                         "resposta": txt, "categoria_sugerida": categoria_outro(qs.get(qid, ""), txt)})
+        if ent:
+            out.append(f"| {c} | {ent} | {nq / ent:.1f} | {mot}/{ent} | {r4} | {q12} | {dup} |")
+    if linhas_outro:
+        with open(d / "outro.csv", "w", newline="", encoding="utf-8-sig") as f:
+            w = csv.DictWriter(f, fieldnames=list(linhas_outro[0]), delimiter=";")
+            w.writeheader()
+            w.writerows(linhas_outro)
+        cont = Counter((x["categoria_sugerida"], x["perfil"]) for x in linhas_outro)
+        cats = sorted({k for k, _ in cont})
+        out += ["\n## Respostas \"Outro\" por perfil (categoria sugerida; ver outro.csv)\n",
+                "| Categoria | P1 | P2 | P3 | Total |", "|---|---|---|---|---|"]
+        for k in cats:
+            v = [cont[(k, p)] for p in ("P1", "P2", "P3")]
+            out.append(f"| {k} | " + " | ".join(map(str, v)) + f" | {sum(v)} |")
+        out.append(f"| Total | " + " | ".join(str(sum(cont[(k, p)] for k in cats)) for p in ("P1", "P2", "P3"))
+                   + f" | {len(linhas_outro)} |")
 
     # custo
     out += ["\n## Custo (equivalente em preço de API, Sonnet 5.5)\n",

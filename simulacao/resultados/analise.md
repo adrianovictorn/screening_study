@@ -30,6 +30,29 @@ Kappa ponderado linear / quadrático contra o especialista. Subtriagem perigosa 
 | B | 2.7 | 9.1 | 1.7 | 7/15 | 12/12 (consciência 12, dor no peito 10, déficit neurológico 11, respiração 10, sangramento 3) |
 | REF | 0.0 | 0.0 | 0.0 | 0/5 | – |
 
+## Comparação pareada A × B (teste exato de McNemar)
+
+| Medida | Só A | Só B | Pares | p |
+|---|---|---|---|---|
+| acerto | 0 | 2 | 15 | 0.500 |
+| subtriagem | 2 | 0 | 15 | 0.500 |
+
+## Ordem das perguntas e limites (só sessões com entrevista)
+
+| Condição | Entrevistas | Perguntas/entrevista | 1ª pergunta = motivo da vinda | 4 rodadas | 12 perguntas | "Outro" duplicado |
+|---|---|---|---|---|---|---|
+| A | 12 | 8.9 | 12/12 | 1 | 3 | 5 |
+| B | 12 | 11.4 | 4/12 | 4 | 7 | 13 |
+
+## Respostas "Outro" por perfil (categoria sugerida; ver outro.csv)
+
+| Categoria | P1 | P2 | P3 | Total |
+|---|---|---|---|---|
+| dor sem número | 0 | 7 | 0 | 7 |
+| fora das opções | 2 | 2 | 4 | 8 |
+| não sabe | 12 | 16 | 12 | 40 |
+| Total | 14 | 25 | 16 | 55 |
+
 ## Custo (equivalente em preço de API, Sonnet 5.5)
 
 | Condição | Sessões | Chamadas/sessão | Tokens entrada/sessão | Tokens saída/sessão | US$/sessão | US$ por acerto |

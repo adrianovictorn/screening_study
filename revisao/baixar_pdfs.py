@@ -2,7 +2,8 @@
 """
 Baixa o PDF de cada artigo lido na íntegra (texto_completo/disponibilidade.csv,
 texto_completo = sim) e salva em artigos/<NN> - <título>/artigo.pdf, onde NN é
-o número da referência no artigo (Vancouver). Junto do PDF vai a ficha de leitura.
+a posição do registro na lista REF abaixo (ordem de citação em uma versão anterior do texto).
+Junto do PDF vai a ficha de leitura. PDFs e textos não são redistribuídos no repositório (direitos autorais).
 
 Fontes tentadas, nesta ordem, até vir um arquivo que comece com %PDF:
   1. arXiv / medRxiv / Research Square (PDF do próprio servidor de preprints)
@@ -28,7 +29,7 @@ AQUI = Path(__file__).parent
 DEST = AQUI / "artigos"
 UA = {"User-Agent": "revisao-literatura-script/1.0", "Accept": "application/pdf,*/*"}
 
-# número da referência no artigo -> rid
+# rids dos 34 artigos lidos na íntegra (ver texto_completo/disponibilidade.csv)
 REF = [364, 307, 60, 115, 10, 44, 562, 347, 188, 450, 18, 179, 20, 1142, 1156, 975, 1389,
        1195, 498, 275, 1414, 1424, 928, 945, 949, 192, 416, 1201, 475, 455, 478, 1264, 773, 1048]
 
